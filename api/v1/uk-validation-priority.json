@@ -125,7 +125,18 @@
           "make": "Ford",
           "model": "Transit Custom",
           "registered_vehicles_2025": 554581,
-          "validation_status": "not-started"
+          "validation_status": "evidence-found-needs-ECU-variant-confirmation",
+          "research_note": "A UK vehicle-specific source identifies Continental SID212 on the 2019–2023 2.0 TDCi EU6 170 bhp Transit Custom. ECUFILES lists YNFS and multiple possible ECU families (Bosch MD1CS027 and Continental SID211/SID212/SID213 variants). Exact ECU must be read from the vehicle; do not assume the variants are interchangeable.",
+          "sources": [
+            {
+              "title": "Celtic Tuning — Ford Transit Custom 2.0 TDCi EU6 170 bhp (2019–2023)",
+              "url": "https://www.celtictuning.co.uk/services/performance-stats/ford/transit-custom-2019-2023/diesel/2-0-tdci-eu6-170-bhp-2019-2023-ECU-remap-chiptuning/eco"
+            },
+            {
+              "title": "ECUFILES — Ford Transit Custom 2.0 EcoBlue 170 hp (2019–2023)",
+              "url": "https://ecufiles.com/chip-tuning/cars/ford/transit-transit-custom/2019-2023/20-ecoblue/20175/"
+            }
+          ]
         },
         {
           "rank": 2,
