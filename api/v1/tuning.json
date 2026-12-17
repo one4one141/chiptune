@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "generated_at": "2026-12-17",
   "data_status": "source-listed-tuning-data-available",
-  "count": 6,
+  "count": 9,
   "data": [
     {
       "id": "uk-vw-golf-mk7-2013-20-tdi-150-edc17c64",
@@ -168,7 +168,88 @@
         "url": "https://www.celtictuning.co.uk/services/performance-stats/saab/9-3-mk2-2002-2012/diesel/1-9-ttid-177-bhp-2007-2012-ECU-remap-chiptuning/stage-1"
       },
       "notes": "Published tuner catalogue figures; verify exact ECU software, vehicle condition and dyno setup. Not independently verified."
+    },
+    {
+      "id": "uk-landrover-discovery-sport-l550-2015-20-20td4-177-edc17cp55",
+      "vehicle": {
+        "make_id": "land-rover",
+        "make": "Land Rover",
+        "model": "Discovery Sport",
+        "generation": "Discovery Sport L550",
+        "year_from": 2015,
+        "year_to": 2020,
+        "engine_label": "2.0 TD4 (177 HP)"
+      },
+      "stock": {
+        "power_hp": 177,
+        "torque_nm": 430
+      },
+      "stage1": {
+        "power_hp": 206,
+        "torque_nm": 477
+      },
+      "stage2": null,
+      "status": "source-listed",
+      "source": {
+        "name": "Celtic Tuning UK — Discovery Sport 2.0 TD4 177 Stage 1",
+        "url": "https://www.celtictuning.co.uk/services/performance-stats/land-rover/discovery-sport-2015/diesel/2-0-td4-177-bhp-2015-ECU-remap-chiptuning/stage-1"
+      },
+      "notes": "Published UK tuner Stage 1 figures. Torque converted from lb-ft to Nm; confirm exact ECU software and vehicle condition. Not independently verified."
+    },
+    {
+      "id": "uk-bmw-3series-g20-2019-26-320d-mhev-187-md1cs001",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series G20",
+        "year_from": 2019,
+        "year_to": 2026,
+        "engine_label": "320d mild hybrid (187 HP)"
+      },
+      "stock": {
+        "power_hp": 187,
+        "torque_nm": 400
+      },
+      "stage1": {
+        "power_hp": 239,
+        "torque_nm": 504
+      },
+      "stage2": null,
+      "status": "source-listed",
+      "source": {
+        "name": "Celtic Tuning UK — BMW G20 320d MH 187 Stage 1",
+        "url": "https://www.celtictuning.co.uk/services/performance-stats/bmw/3-series-g20-2019/diesel/320d-mh-187-bhp-2019-ECU-remap-chiptuning/stage-1"
+      },
+      "notes": "Published UK tuner Stage 1 figures. Torque converted from lb-ft to Nm; confirm exact ECU software and vehicle condition. Not independently verified."
+    },
+    {
+      "id": "uk-dacia-duster-2018-26-15dci-110-edc17c84",
+      "vehicle": {
+        "make_id": "dacia",
+        "make": "Dacia",
+        "model": "Duster",
+        "generation": "Duster II",
+        "year_from": 2018,
+        "year_to": 2026,
+        "engine_label": "1.5 dCi (110 HP)"
+      },
+      "stock": {
+        "power_hp": 110,
+        "torque_nm": 260
+      },
+      "stage1": {
+        "power_hp": 135,
+        "torque_nm": 298
+      },
+      "stage2": null,
+      "status": "source-listed",
+      "source": {
+        "name": "Celtic Tuning UK — Dacia Duster 1.5 dCi 110 Stage 1",
+        "url": "https://www.celtictuning.co.uk/services/performance-stats/dacia/duster-2018/diesel/1-5-dci-110-bhp-2018-ECU-remap-chiptuning/stage-1"
+      },
+      "notes": "Published UK tuner Stage 1 figures. Torque converted from lb-ft to Nm; confirm exact ECU software and vehicle condition. Not independently verified."
     }
   ],
-  "note": "Tuning outputs are transcribed from linked UK tuner listings. They are source-listed reference figures, not guaranteed results or independently verified dyno results. Confirm exact vehicle, ECU software, condition and hardware."
+  "note": "Tuning outputs are transcribed from linked UK tuner listings. They are source-listed reference figures, not guaranteed results or independently verified dyno results. Torque values shown in Nm are converted from source lb-ft where applicable."
 }
