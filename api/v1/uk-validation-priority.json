@@ -68,7 +68,8 @@
           "make": "Ford",
           "model": "Focus",
           "registered_vehicles_2025": 948212,
-          "validation_status": "not-started"
+          "validation_status": "blocked-catalogue-coverage-gap",
+          "research_note": "ECU references have been found for Focus MkII/MkIII applications, but the current upstream Ford engine shard contains no standard Ford Focus model rows (only Focus CC, RS, ST and US-labelled entries). No vehicle-to-ECU records have been added because the UK Focus model/engine catalogue mapping cannot currently be made safely. Add a separately sourced UK Focus catalogue dataset before publishing fitment matches."
         },
         {
           "rank": 5,
