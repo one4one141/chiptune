@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "generated_at": "2026-12-17T19:20:00+00:00",
   "data_status": "curated_source_listed_fitments",
-  "count": 82,
+  "count": 87,
   "note": "Source-listed applications are not interchangeable-part guarantees. Confirm VIN, ECU label, OEM part number, Bosch number, HW and SW identifiers before programming, cloning or replacing an ECU. Engine code is required only where the source establishes it; null means the cited source did not specify one.",
   "match_status_values": [
     "verified",
@@ -2893,6 +2893,176 @@
         {
           "title": "Rapid Racing — Audi A4 ECU support list",
           "url": "https://www.rapidracing.pro/supported-tunes/audi/a4",
+          "source_type": "tuning_tool_compatibility_list",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "audi-a4-b7-25tdi-163-bdg-edc15vmplus",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A4",
+        "generation": "A4 (2004)",
+        "year_from": 2004,
+        "year_to": 2007,
+        "engine_code": "BDG",
+        "engine_label": "2.5L TDI 6MT FWD (163 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC15VM+",
+        "variant": "EDC15VM+ 8Mbit",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech lists the 2004 Audi A4 B7 2.5 TDI BDG at 163 HP with Bosch EDC15VM+ 8Mbit. The catalogue contains a matching 2.5L TDI 163 HP manual variant. Confirm the ECU label and software before relying on this application.",
+      "sources": [
+        {
+          "title": "Alientech supported vehicle list — Audi A4 B7 (8E)",
+          "url": "https://alientech-japan.com/wp/wp-content/uploads/2017/03/Supported-Vehicle-List.pdf#page=19",
+          "source_type": "tuning_tool_compatibility_list",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "audi-a4-b7-25tdi-163-bdg-edc15vmplus-cvt",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A4",
+        "generation": "A4 (2004)",
+        "year_from": 2004,
+        "year_to": 2007,
+        "engine_code": "BDG",
+        "engine_label": "2.5L TDI CVT FWD (163 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC15VM+",
+        "variant": "EDC15VM+ 8Mbit",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech lists the Audi A4 B7 2.5 TDI BDG at 163 HP and also records a Multitronic application. This catalogue entry is the matching 2.5L TDI 163 HP CVT variant. Confirm the ECU label and software before relying on this application.",
+      "sources": [
+        {
+          "title": "Alientech supported vehicle list — Audi A4 B7 (8E)",
+          "url": "https://alientech-japan.com/wp/wp-content/uploads/2017/03/Supported-Vehicle-List.pdf#page=19",
+          "source_type": "tuning_tool_compatibility_list",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "audi-a4-b7-27tdi-180-bpp-edc16cp34-cvt",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A4",
+        "generation": "A4 (2004)",
+        "year_from": 2004,
+        "year_to": 2007,
+        "engine_code": "BPP",
+        "engine_label": "2.7L TDI CVT FWD (180 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16CP34",
+        "variant": "EDC16CP34",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech lists the Audi A4 B7 2.7 TDI BPP at 180 HP with Bosch EDC16CP34, including Multitronic applications. This is a source-listed match to the catalogue's 2.7L TDI CVT 180 HP variant; verify the ECU label and software.",
+      "sources": [
+        {
+          "title": "Alientech supported vehicle list — Audi A4 B7 (8E)",
+          "url": "https://alientech-japan.com/wp/wp-content/uploads/2017/03/Supported-Vehicle-List.pdf#page=19",
+          "source_type": "tuning_tool_compatibility_list",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "audi-a4-b7-30tdi-204-bkn-edc16cp34-tiptronic",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A4",
+        "generation": "A4 (2004)",
+        "year_from": 2004,
+        "year_to": 2007,
+        "engine_code": "BKN",
+        "engine_label": "3.0L TDI quattro 5AT AWD (204 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16CP34",
+        "variant": "EDC16CP34",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech lists the Audi A4 B7 3.0 TDI quattro BKN at 204 HP with Bosch EDC16CP34, including a Tiptronic application. This matches the catalogue's 3.0L TDI quattro 5AT 204 HP variant; verify the ECU label and software.",
+      "sources": [
+        {
+          "title": "Alientech KSuite 4.73 vehicle list — Audi A4 B7 (8E), page 86",
+          "url": "https://www.turmax.com/alientech/files/img_news/ksuite-list_4.73.pdf#page=86",
+          "source_type": "tuning_tool_compatibility_list",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "audi-a4-b7-30tdi-233-asb-edc16cp34-tiptronic",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A4",
+        "generation": "A4 (2004)",
+        "year_from": 2004,
+        "year_to": 2007,
+        "engine_code": "ASB",
+        "engine_label": "3.0L TDI quattro 5AT AWD (233 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16CP34",
+        "variant": "EDC16CP34",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech lists the Audi A4 B7 3.0 TDI quattro ASB at 233 HP with Bosch EDC16CP34, including Tiptronic applications. This matches the catalogue's 3.0L TDI quattro 5AT 233 HP variant; verify the ECU label and software.",
+      "sources": [
+        {
+          "title": "Alientech KSuite 4.73 vehicle list — Audi A4 B7 (8E), page 86",
+          "url": "https://www.turmax.com/alientech/files/img_news/ksuite-list_4.73.pdf#page=86",
           "source_type": "tuning_tool_compatibility_list",
           "accessed_at": "2026-12-17"
         }
