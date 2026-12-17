@@ -7463,8 +7463,8 @@
         "year_from": 2016,
         "year_to": 2026,
         "engine_code": null,
-        "engine_label": null,
-        "fuel_type": "2.2 JTD (180 HP)"
+        "engine_label": "2.2 JTD (180 HP)",
+        "fuel_type": "Diesel"
       },
       "ecu": {
         "manufacturer": "Bosch",
@@ -7480,13 +7480,13 @@
       "evidence_summary": "Celtic Tuning UK lists Giulia 2.2 Multijet II 180 bhp with Bosch EDC17C69.",
       "sources": [
         {
-          "title": 180,
-          "url": "Celtic Tuning UK — Giulia 2.2 Multijet II 180",
+          "title": "Celtic Tuning UK — Giulia 2.2 Multijet II 180",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/alfa-romeo/giulia-2016/diesel/2-2-multijet-ii-180-bhp-2016-ECU-remap-chiptuning/stage-1",
           "source_type": "UK_vehicle_application_listing",
           "accessed_at": "2026-12-17"
         }
       ],
-      "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/alfa-romeo/giulia-2016/diesel/2-2-multijet-ii-180-bhp-2016-ECU-remap-chiptuning/stage-1"
+      "market_scope": "UK listing identifies Giulia 2.2 Multijet II 180 bhp, 2143 cc and Bosch EDC17C69."
     },
     {
       "id": "uk-porsche-macan-95b-2014-18-30tdi-258-edc17cp44-ecu",
