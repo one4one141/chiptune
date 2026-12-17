@@ -5363,6 +5363,181 @@
         }
       ],
       "market_scope": "UK application listing identifies Astra J 2.0 CDTi 165 hp A20DTH with Bosch EDC17C59."
+    },
+    {
+      "id": "uk-vw-polo-6r-2015-10-tsi-95-med17521-ecu",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Polo",
+        "generation": "Polo 6R facelift",
+        "year_from": 2015,
+        "year_to": 2018,
+        "engine_code": null,
+        "engine_label": "1.0 TSI (95 HP)",
+        "fuel_type": "Petrol"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MED17",
+        "variant": "MED17.5.21",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning lists Polo 6R 1.0 TSI 95 hp with Bosch MED17.5.21. Confirm ECU label and calibration.",
+      "sources": [
+        {
+          "title": "Celtic Tuning — Polo 1.0 TSI 95",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/volkswagen/polo-6r-2009/petrol/1-0-tsi-95-bhp-2015-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_specific_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK vehicle-specific listing identifies Polo 6R 1.0 TSI 95 hp, 999 cc and Bosch MED17.5.21."
+    },
+    {
+      "id": "uk-vw-polo-6r-2015-10-tsi-108-med17521-ecu",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Polo",
+        "generation": "Polo 6R facelift",
+        "year_from": 2015,
+        "year_to": 2018,
+        "engine_code": null,
+        "engine_label": "1.0 TSI (108 HP)",
+        "fuel_type": "Petrol"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MED17",
+        "variant": "MED17.5.21",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning lists Polo 6R 1.0 TSI 108 hp with Bosch MED17.5.21. Confirm ECU label and calibration.",
+      "sources": [
+        {
+          "title": "Celtic Tuning — Polo 1.0 TSI 108",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/volkswagen/polo-6r-2009/petrol/1-0-tsi-108-bhp-2015-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_specific_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK vehicle-specific listing identifies Polo 6R 1.0 TSI 108 hp, 999 cc and Bosch MED17.5.21."
+    },
+    {
+      "id": "uk-vw-polo-6r-2015-10-tsi-110-med17521-ecu",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Polo",
+        "generation": "Polo 6R facelift",
+        "year_from": 2015,
+        "year_to": 2018,
+        "engine_code": null,
+        "engine_label": "1.0 TSI (110 HP)",
+        "fuel_type": "Petrol"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MED17",
+        "variant": "MED17.5.21",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning lists Polo 6R 1.0 TSI 110 hp with Bosch MED17.5.21. Confirm ECU label and calibration.",
+      "sources": [
+        {
+          "title": "Celtic Tuning — Polo 1.0 TSI 110",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/volkswagen/polo-6r-2009/petrol/1-0-tsi-110-bhp-2015-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_specific_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK vehicle-specific listing identifies Polo 6R 1.0 TSI 110 hp, 999 cc and Bosch MED17.5.21."
+    },
+    {
+      "id": "uk-vw-golf-mk7-2012-17-16tdi-105-edc17c64-ecu",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Golf",
+        "generation": "Golf Mk7 (5G)",
+        "year_from": 2012,
+        "year_to": 2017,
+        "engine_code": null,
+        "engine_label": "1.6 TDI (105 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch / Siemens-Continental",
+        "family": "EDC17 / PCR",
+        "variant": "EDC17C64 / Simos PCR2.1",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ECUFILES lists Golf VII 1.6 TDI 105 hp with Bosch EDC17C64 and Siemens/Continental PCR2.1 alternatives. Verify exact hardware and software.",
+      "sources": [
+        {
+          "title": "ECUFILES — Volkswagen Golf diesel applications",
+          "url": "https://ecufiles.com/chip-tuning/solutions/hardcut-popcorn-limiter-for-diesel/volkswagen/golf/",
+          "source_type": "UK_vehicle_specific_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "ECUFILES lists Golf VII 1.6 TDI 105 hp with Bosch EDC17C64 and Siemens/Continental Simos PCR2.1 alternatives."
+    },
+    {
+      "id": "uk-vw-golf-mk7-2013-17-16tdi-110-edc17c64-ecu",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Golf",
+        "generation": "Golf Mk7 (5G)",
+        "year_from": 2013,
+        "year_to": 2017,
+        "engine_code": null,
+        "engine_label": "1.6 TDI (110 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch / Delphi",
+        "family": "EDC17 / DCM",
+        "variant": "EDC17C64 / EDC17C74 / DCM6.2 / DCM6.2V",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ECUFILES lists Golf VII 1.6 TDI 110 hp with several Bosch and Delphi ECU alternatives. Verify exact ECU label and calibration.",
+      "sources": [
+        {
+          "title": "ECUFILES — Volkswagen Golf diesel applications",
+          "url": "https://ecufiles.com/chip-tuning/solutions/hardcut-popcorn-limiter-for-diesel/volkswagen/golf/",
+          "source_type": "UK_vehicle_specific_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "ECUFILES lists Golf VII 1.6 TDI 110 hp with Bosch EDC17C64 / EDC17C74 and Delphi DCM6.2 / DCM6.2V alternatives."
     }
   ]
 }
