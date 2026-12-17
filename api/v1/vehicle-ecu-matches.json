@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "generated_at": "2026-12-17",
   "data_status": "curated_source_listed_fitments",
-  "count": 4,
+  "count": 17,
   "note": "Source-listed applications are not interchangeable-part guarantees. Confirm VIN, ECU label, OEM part number, Bosch number, HW and SW identifiers before programming, cloning or replacing an ECU. Exact engine code is required in the lookup.",
   "match_status_values": [
     "verified",
@@ -175,6 +175,448 @@
         {
           "title": "ATC Drivetrain — VW Golf Diesel ECU",
           "url": "https://www.atcdrivetrain.co.uk/c/vw-golf-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "audi-a3-bkd-0281011905",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A3",
+        "generation": "A3 (2003)",
+        "year_from": 2003,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016FF",
+        "manufacturer_part_number": "0281011905",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists the A3 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — Audi A3 Diesel ECU",
+          "url": "https://www.atcdrivetrain.co.uk/c/audi-a3-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "audi-a3-bkd-0281011891",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A3",
+        "generation": "A3 (2003)",
+        "year_from": 2003,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016EA",
+        "manufacturer_part_number": "0281011891",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists the A3 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — Audi A3 Diesel ECU",
+          "url": "https://www.atcdrivetrain.co.uk/c/audi-a3-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "audi-a3-bkd-0281011453",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A3",
+        "generation": "A3 (2003)",
+        "year_from": 2003,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016AT",
+        "manufacturer_part_number": "0281011453",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists the A3 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — Audi A3 Diesel ECU",
+          "url": "https://www.atcdrivetrain.co.uk/c/audi-a3-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "audi-a3-bkd-0281011892",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A3",
+        "generation": "A3 (2003)",
+        "year_from": 2003,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016DT",
+        "manufacturer_part_number": "0281011892",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists the A3 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — Audi A3 Diesel ECU",
+          "url": "https://www.atcdrivetrain.co.uk/c/audi-a3-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "audi-a3-bkd-0281011905",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A3",
+        "generation": "A3 Sportback (2004)",
+        "year_from": 2004,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016FF",
+        "manufacturer_part_number": "0281011905",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists the A3 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — Audi A3 Diesel ECU",
+          "url": "https://www.atcdrivetrain.co.uk/c/audi-a3-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "audi-a3-bkd-0281011891",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A3",
+        "generation": "A3 Sportback (2004)",
+        "year_from": 2004,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016EA",
+        "manufacturer_part_number": "0281011891",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists the A3 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — Audi A3 Diesel ECU",
+          "url": "https://www.atcdrivetrain.co.uk/c/audi-a3-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "audi-a3-bkd-0281011453",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A3",
+        "generation": "A3 Sportback (2004)",
+        "year_from": 2004,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016AT",
+        "manufacturer_part_number": "0281011453",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists the A3 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — Audi A3 Diesel ECU",
+          "url": "https://www.atcdrivetrain.co.uk/c/audi-a3-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "audi-a3-bkd-0281011892",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A3",
+        "generation": "A3 Sportback (2004)",
+        "year_from": 2004,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016DT",
+        "manufacturer_part_number": "0281011892",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists the A3 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — Audi A3 Diesel ECU",
+          "url": "https://www.atcdrivetrain.co.uk/c/audi-a3-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "seat-toledo-bkd-0281011909",
+      "vehicle": {
+        "make_id": "seat",
+        "make": "SEAT",
+        "model": "Toledo",
+        "generation": "Toledo (2004)",
+        "year_from": 2004,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016FH",
+        "manufacturer_part_number": "0281011909",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists the Toledo 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — SEAT Toledo Diesel ECU",
+          "url": "https://atcdrivetrain.co.uk/c/seat-toledo-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "seat-toledo-bkd-0281012290",
+      "vehicle": {
+        "make_id": "seat",
+        "make": "SEAT",
+        "model": "Toledo",
+        "generation": "Toledo (2004)",
+        "year_from": 2004,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016HD",
+        "manufacturer_part_number": "0281012290",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists the Toledo 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — SEAT Toledo Diesel ECU",
+          "url": "https://atcdrivetrain.co.uk/c/seat-toledo-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "seat-toledo-bkd-0281012278",
+      "vehicle": {
+        "make_id": "seat",
+        "make": "SEAT",
+        "model": "Toledo",
+        "generation": "Toledo (2004)",
+        "year_from": 2004,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016HM",
+        "manufacturer_part_number": "0281012278",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists the Toledo 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — SEAT Toledo Diesel ECU",
+          "url": "https://atcdrivetrain.co.uk/c/seat-toledo-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "seat-toledo-bkd-0281011950",
+      "vehicle": {
+        "make_id": "seat",
+        "make": "SEAT",
+        "model": "Toledo",
+        "generation": "Toledo (2004)",
+        "year_from": 2004,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016EG",
+        "manufacturer_part_number": "0281011950",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists the Toledo 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — SEAT Toledo Diesel ECU",
+          "url": "https://atcdrivetrain.co.uk/c/seat-toledo-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "seat-toledo-bkd-0281012291",
+      "vehicle": {
+        "make_id": "seat",
+        "make": "SEAT",
+        "model": "Toledo",
+        "generation": "Toledo (2004)",
+        "year_from": 2004,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016HE",
+        "manufacturer_part_number": "0281012291",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists the Toledo 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — SEAT Toledo Diesel ECU",
+          "url": "https://atcdrivetrain.co.uk/c/seat-toledo-diesel-ecu",
           "source_type": "reputable_repair_reference",
           "accessed_at": "2026-12-17"
         }
