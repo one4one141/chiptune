@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-17T20:00:00+00:00",
+  "generated_at": "2026-12-17T20:10:00+00:00",
   "data_status": "curated_source_listed_fitments",
-  "count": 97,
+  "count": 102,
   "note": "Source-listed applications are not interchangeable-part guarantees. Confirm VIN, ECU label, OEM part number, Bosch number, HW and SW identifiers before programming, cloning or replacing an ECU. Engine code is required only where the source establishes it; null means the cited source did not specify one.",
   "match_status_values": [
     "verified",
@@ -3558,6 +3558,229 @@
         }
       ],
       "market_scope": "UK model/application candidate; source-listed ECU only. Confirm UK VIN, build date, engine code, ECU manufacturer, complete HW and SW identifiers before any programming."
+    },
+    {
+      "id": "uk-vauxhall-vivaro-c-2019-15-turbo-d-102-md1cs003-ecu",
+      "vehicle": {
+        "make_id": "vauxhall",
+        "make": "Vauxhall",
+        "model": "Vivaro",
+        "generation": "Vivaro C (2019)",
+        "year_from": 2019,
+        "year_to": 2025,
+        "engine_code": null,
+        "engine_label": "1.5L Turbo D (102 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MD1",
+        "variant": "Bosch MD1CS003",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "BRPROG lists Vivaro C 1.5 CDTi at this output with Bosch MD1CS003. Vauxhall's owner manual documents the 1.5 Turbo engine family and its identifiers/power outputs. The BRPROG engine alias is not assumed to map one-to-one to the manual code; verify VIN and ECU label.",
+      "sources": [
+        {
+          "title": "BRPROG — Vauxhall Vivaro ECU applications",
+          "url": "https://portal.brprog.fr/vehicles/vauxhall/vivaro",
+          "source_type": "ECU_application_catalogue",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "Vauxhall Vivaro owner manual — technical data (2020)",
+          "url": "https://www.vauxhall.co.uk/content/dam/vauxhall/Home/PDFs/owners/owners-manuals/new-vivaro/vivaro-owners-manual-june-2020.pdf",
+          "source_type": "manufacturer_owner_manual",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "Vauxhall UK owner manual documents the Vivaro C engine family; BRPROG lists 1.5 CDTi 102 hp with Bosch MD1CS003. The BRPROG engine alias is not assumed to be identical to the manual's D15DT/F15DT identifiers; confirm vehicle VIN and ECU label."
+    },
+    {
+      "id": "uk-vauxhall-vivaro-c-2019-15-turbo-d-120-md1cs003-ecu",
+      "vehicle": {
+        "make_id": "vauxhall",
+        "make": "Vauxhall",
+        "model": "Vivaro",
+        "generation": "Vivaro C (2019)",
+        "year_from": 2019,
+        "year_to": 2025,
+        "engine_code": null,
+        "engine_label": "1.5L Turbo D (120 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MD1",
+        "variant": "Bosch MD1CS003",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "BRPROG lists Vivaro C 1.5 CDTi at this output with Bosch MD1CS003. Vauxhall's owner manual documents the 1.5 Turbo engine family and its identifiers/power outputs. The BRPROG engine alias is not assumed to map one-to-one to the manual code; verify VIN and ECU label.",
+      "sources": [
+        {
+          "title": "BRPROG — Vauxhall Vivaro ECU applications",
+          "url": "https://portal.brprog.fr/vehicles/vauxhall/vivaro",
+          "source_type": "ECU_application_catalogue",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "Vauxhall Vivaro owner manual — technical data (2020)",
+          "url": "https://www.vauxhall.co.uk/content/dam/vauxhall/Home/PDFs/owners/owners-manuals/new-vivaro/vivaro-owners-manual-june-2020.pdf",
+          "source_type": "manufacturer_owner_manual",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "Vauxhall UK owner manual documents the Vivaro C engine family; BRPROG lists 1.5 CDTi 120 hp with Bosch MD1CS003. The BRPROG engine alias is not assumed to be identical to the manual's D15DTH/F15DTH identifiers; confirm vehicle VIN and ECU label."
+    },
+    {
+      "id": "uk-vauxhall-vivaro-c-2019-20-turbo-d-122-dcm71a-ecu",
+      "vehicle": {
+        "make_id": "vauxhall",
+        "make": "Vauxhall",
+        "model": "Vivaro",
+        "generation": "Vivaro C (2019)",
+        "year_from": 2019,
+        "year_to": 2025,
+        "engine_code": "D20DTL",
+        "engine_label": "2.0L Turbo D (122 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Delphi",
+        "family": "DCM",
+        "variant": "Delphi DCM7.1A (source-listed)",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Vauxhall's owner manual documents the Vivaro C 2.0 Turbo engine family, displacement and output. Dyno Files lists the corresponding 2.0d power class with Delphi DCM7.1A, and Snap-on UK coverage lists a Vivaro C 2.0L T-Diesel application with DCM7.1. This is a source-listed candidate, not a VIN-specific ECU confirmation.",
+      "sources": [
+        {
+          "title": "Vauxhall Vivaro owner manual — technical data (2020)",
+          "url": "https://www.vauxhall.co.uk/content/dam/vauxhall/Home/PDFs/owners/owners-manuals/new-vivaro/vivaro-owners-manual-june-2020.pdf",
+          "source_type": "manufacturer_owner_manual",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "Dyno Files — Opel Vivaro 2019+ engine and ECU listings",
+          "url": "https://dyno-files.org/tuningfile/opel/vivaro/2019",
+          "source_type": "vehicle_specific_tuning_reference",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "Snap-on UK Engine Management Systems — Vivaro C applications",
+          "url": "https://www.snapon.com/display/3791/Software-Releases/251/UK-25.4-Diesel.pdf",
+          "source_type": "diagnostic_vehicle_coverage",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "Vauxhall manual lists D20DTL 2.0 Turbo at 90 kW; Dyno Files lists the Vivaro 2.0d 122 hp with Delphi DCM7.1A. Match is source-listed only; confirm exact ECU label and software."
+    },
+    {
+      "id": "uk-vauxhall-vivaro-c-2019-20-turbo-d-150-dcm71a-ecu",
+      "vehicle": {
+        "make_id": "vauxhall",
+        "make": "Vauxhall",
+        "model": "Vivaro",
+        "generation": "Vivaro C (2019)",
+        "year_from": 2019,
+        "year_to": 2025,
+        "engine_code": "D20DTH",
+        "engine_label": "2.0L Turbo D (150 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Delphi",
+        "family": "DCM",
+        "variant": "Delphi DCM7.1A (source-listed)",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Vauxhall's owner manual documents the Vivaro C 2.0 Turbo engine family, displacement and output. Dyno Files lists the corresponding 2.0d power class with Delphi DCM7.1A, and Snap-on UK coverage lists a Vivaro C 2.0L T-Diesel application with DCM7.1. This is a source-listed candidate, not a VIN-specific ECU confirmation.",
+      "sources": [
+        {
+          "title": "Vauxhall Vivaro owner manual — technical data (2020)",
+          "url": "https://www.vauxhall.co.uk/content/dam/vauxhall/Home/PDFs/owners/owners-manuals/new-vivaro/vivaro-owners-manual-june-2020.pdf",
+          "source_type": "manufacturer_owner_manual",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "Dyno Files — Opel Vivaro 2019+ engine and ECU listings",
+          "url": "https://dyno-files.org/tuningfile/opel/vivaro/2019",
+          "source_type": "vehicle_specific_tuning_reference",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "Snap-on UK Engine Management Systems — Vivaro C applications",
+          "url": "https://www.snapon.com/display/3791/Software-Releases/251/UK-25.4-Diesel.pdf",
+          "source_type": "diagnostic_vehicle_coverage",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "Vauxhall manual lists A20DTH/D20DTH 2.0 Turbo at 110 kW; Dyno Files lists Vivaro 2.0d 150 hp with Delphi DCM7.1A. Confirm exact engine identifier, ECU label and software."
+    },
+    {
+      "id": "uk-vauxhall-vivaro-c-2019-20-turbo-d-177-dcm71a-ecu",
+      "vehicle": {
+        "make_id": "vauxhall",
+        "make": "Vauxhall",
+        "model": "Vivaro",
+        "generation": "Vivaro C (2019)",
+        "year_from": 2019,
+        "year_to": 2025,
+        "engine_code": "D20DTR",
+        "engine_label": "2.0L Turbo D (177 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Delphi",
+        "family": "DCM",
+        "variant": "Delphi DCM7.1A (source-listed)",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Vauxhall's owner manual documents the Vivaro C 2.0 Turbo engine family, displacement and output. Dyno Files lists the corresponding 2.0d power class with Delphi DCM7.1A, and Snap-on UK coverage lists a Vivaro C 2.0L T-Diesel application with DCM7.1. This is a source-listed candidate, not a VIN-specific ECU confirmation.",
+      "sources": [
+        {
+          "title": "Vauxhall Vivaro owner manual — technical data (2020)",
+          "url": "https://www.vauxhall.co.uk/content/dam/vauxhall/Home/PDFs/owners/owners-manuals/new-vivaro/vivaro-owners-manual-june-2020.pdf",
+          "source_type": "manufacturer_owner_manual",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "Dyno Files — Opel Vivaro 2019+ engine and ECU listings",
+          "url": "https://dyno-files.org/tuningfile/opel/vivaro/2019",
+          "source_type": "vehicle_specific_tuning_reference",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "Snap-on UK Engine Management Systems — Vivaro C applications",
+          "url": "https://www.snapon.com/display/3791/Software-Releases/251/UK-25.4-Diesel.pdf",
+          "source_type": "diagnostic_vehicle_coverage",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "Vauxhall manual lists D20DTR/F20DTR 2.0 Turbo at 130 kW; Dyno Files lists Vivaro 2.0d 177 hp with Delphi DCM7.1A. Confirm exact engine identifier, ECU label and software."
     }
   ]
 }
