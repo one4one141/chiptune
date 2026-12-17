@@ -5083,6 +5083,286 @@
         }
       ],
       "market_scope": "ECUFILES lists Fiesta VIII 2017–2021 1.5 TDCi 120 hp with Bosch EDC17C10 / EDC17C70 / MD1CS005 alternatives."
+    },
+    {
+      "id": "uk-vw-golf-mk7-2013-20-tdi-150-edc17c64-ecu",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Golf",
+        "generation": "Golf Mk7 (5G)",
+        "year_from": 2013,
+        "year_to": 2020,
+        "engine_code": null,
+        "engine_label": "2.0 TDI (150 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C64",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning lists Golf Mk7 2.0 TDI 150 hp with Bosch EDC17C64. Verify the full ECU label and calibration for the individual vehicle.",
+      "sources": [
+        {
+          "title": "Celtic Tuning — Golf Mk7 2.0 TDI 150",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/volkswagen/golf-mk7-5g-2013-2020/diesel/2-0-tdi-150-bhp-2013-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_specific_or_supported_vehicle_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK vehicle-specific listing identifies Golf Mk7 2.0 TDI 150 hp, 1968 cc, Bosch EDC17C64."
+    },
+    {
+      "id": "uk-vw-golf-mk7-2013-20-gtd-181-edc17c64-ecu",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Golf",
+        "generation": "Golf Mk7 (5G) GTD",
+        "year_from": 2013,
+        "year_to": 2020,
+        "engine_code": null,
+        "engine_label": "2.0 TDI GTD (181 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C64",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning lists Golf Mk7 GTD 2.0 TDI 181 hp with Bosch EDC17C64. Verify the full ECU label and calibration.",
+      "sources": [
+        {
+          "title": "Celtic Tuning — Golf Mk7 2.0 TDI GTD 181",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/volkswagen/golf-mk7-5g-2013-2020/diesel/2-0-tdi-gtd-181-bhp-2013-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_specific_or_supported_vehicle_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK vehicle-specific listing identifies Golf Mk7 GTD 2.0 TDI 181 hp and Bosch EDC17C64."
+    },
+    {
+      "id": "uk-audi-a3-8v-facelift-2016-20-16tdi-116-edc17c64-ecu",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A3",
+        "generation": "A3 8V facelift",
+        "year_from": 2016,
+        "year_to": 2020,
+        "engine_code": null,
+        "engine_label": "1.6 TDI (116 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch / Delphi",
+        "family": "EDC17 / DCM",
+        "variant": "EDC17C64 / DCM6.2 / DCM6.2V",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ECUFILES lists Audi A3 8V facelift 1.6 TDI 116 hp with Bosch EDC17C64 and Delphi DCM6.2 / DCM6.2V alternatives. These are not interchangeable; inspect ECU label.",
+      "sources": [
+        {
+          "title": "ECUFILES — Bosch EDC17C64 supported vehicles",
+          "url": "https://ecufiles.com/chip-tuning/ecu/bosch-edc17c64/",
+          "source_type": "UK_vehicle_specific_or_supported_vehicle_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "ECUFILES lists A3 8V facelift 1.6 TDI 116 hp with Bosch EDC17C64, Delphi DCM6.2 and DCM6.2V alternatives."
+    },
+    {
+      "id": "uk-audi-a3-8v-2012-16-20tdi-150-edc17c64-ecu",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A3",
+        "generation": "A3 8V",
+        "year_from": 2012,
+        "year_to": 2016,
+        "engine_code": null,
+        "engine_label": "2.0 TDI (150 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17 / MD1",
+        "variant": "EDC17C46 / EDC17C64 / EDC17C74 / MD1CP004 / MD1CS004",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ECUFILES lists multiple possible ECU families for A3 8V 2.0 TDI 150 hp. The family depends on build/software; verify VIN and ECU label.",
+      "sources": [
+        {
+          "title": "ECUFILES — Bosch EDC17C64 supported vehicles",
+          "url": "https://ecufiles.com/chip-tuning/ecu/bosch-edc17c64/",
+          "source_type": "UK_vehicle_specific_or_supported_vehicle_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "ECUFILES lists A3 8V 2.0 TDI 150 hp with EDC17C46 / EDC17C64 / EDC17C74 / MD1 alternatives."
+    },
+    {
+      "id": "uk-ford-puma-2019-10-ecoboost-123-mg1cs017-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Puma",
+        "generation": "Puma Mk I",
+        "year_from": 2019,
+        "year_to": 2026,
+        "engine_code": null,
+        "engine_label": "1.0 EcoBoost (123 HP)",
+        "fuel_type": "Petrol"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MG1",
+        "variant": "MG1CS017",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning lists Ford Puma 1.0 EcoBoost 123 hp with Bosch MG1CS017. Confirm exact variant, mild-hybrid status and software before any tuning decision.",
+      "sources": [
+        {
+          "title": "Celtic Tuning — Ford Puma 1.0 EcoBoost 123",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/ford/puma-2019/petrol/1-0-ecoboost-123-bhp-2019-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_specific_or_supported_vehicle_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK vehicle-specific listing identifies Puma 1.0 EcoBoost 123 hp, 999 cc, Bosch MG1CS017."
+    },
+    {
+      "id": "uk-vauxhall-astra-j-2011-17-cdti-110-a17dte-e87-ecu",
+      "vehicle": {
+        "make_id": "vauxhall",
+        "make": "Vauxhall",
+        "model": "Astra",
+        "generation": "Astra J",
+        "year_from": 2011,
+        "year_to": 2015,
+        "engine_code": "A17DTE",
+        "engine_label": "1.7 CDTi (110 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "AC Delco",
+        "family": "E87",
+        "variant": "E87",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "EcoPower Remaps lists Astra J 1.7 CDTi 110 hp A17DTE with AC Delco E87. Confirm complete ECU label and calibration.",
+      "sources": [
+        {
+          "title": "EcoPower Remaps — Vauxhall Astra applications",
+          "url": "https://ecopower-remaps.co.uk/product/639/vauxhall-astra-ecu-chip-tuning",
+          "source_type": "UK_vehicle_specific_or_supported_vehicle_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK application listing identifies Astra J 1.7 CDTi 110 hp A17DTE with AC Delco E87."
+    },
+    {
+      "id": "uk-vauxhall-astra-j-2011-15-cdti-131-a17dtf-e87-ecu",
+      "vehicle": {
+        "make_id": "vauxhall",
+        "make": "Vauxhall",
+        "model": "Astra",
+        "generation": "Astra J",
+        "year_from": 2011,
+        "year_to": 2015,
+        "engine_code": "A17DTF",
+        "engine_label": "1.7 CDTi (131 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "AC Delco",
+        "family": "E87",
+        "variant": "E87",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "EcoPower Remaps lists Astra J 1.7 CDTi 131 hp A17DTF with AC Delco E87. Confirm complete ECU label and calibration.",
+      "sources": [
+        {
+          "title": "EcoPower Remaps — Vauxhall Astra applications",
+          "url": "https://ecopower-remaps.co.uk/product/639/vauxhall-astra-ecu-chip-tuning",
+          "source_type": "UK_vehicle_specific_or_supported_vehicle_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK application listing identifies Astra J 1.7 CDTi 131 hp A17DTF with AC Delco E87."
+    },
+    {
+      "id": "uk-vauxhall-astra-j-2011-15-cdti-165-a20dth-edc17c59-ecu",
+      "vehicle": {
+        "make_id": "vauxhall",
+        "make": "Vauxhall",
+        "model": "Astra",
+        "generation": "Astra J",
+        "year_from": 2011,
+        "year_to": 2015,
+        "engine_code": "A20DTH",
+        "engine_label": "2.0 CDTi (165 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C59",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "EcoPower Remaps lists Astra J 2.0 CDTi 165 hp A20DTH with Bosch EDC17C59. Confirm complete ECU label and calibration.",
+      "sources": [
+        {
+          "title": "EcoPower Remaps — Vauxhall Astra applications",
+          "url": "https://ecopower-remaps.co.uk/product/639/vauxhall-astra-ecu-chip-tuning",
+          "source_type": "UK_vehicle_specific_or_supported_vehicle_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK application listing identifies Astra J 2.0 CDTi 165 hp A20DTH with Bosch EDC17C59."
     }
   ]
 }
