@@ -7242,6 +7242,41 @@
         }
       ],
       "market_scope": "UK Celtic Tuning listing identifies G20 320d mild hybrid 187 bhp, 1995 cc, Bosch MD1CS001."
+    },
+    {
+      "id": "uk-landrover-discovery-sport-l550-2015-20-20td4-177-edc17cp55-ecu",
+      "vehicle": {
+        "make_id": "land-rover",
+        "make": "Land Rover",
+        "model": "Discovery Sport",
+        "generation": "Discovery Sport L550",
+        "year_from": 2015,
+        "year_to": 2020,
+        "engine_code": null,
+        "engine_label": null,
+        "fuel_type": "2.0 TD4 (177 HP)"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17CP55",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning UK lists Discovery Sport 2.0 TD4 177 bhp with Bosch EDC17CP55.",
+      "sources": [
+        {
+          "title": 177,
+          "url": "Celtic Tuning UK — Discovery Sport 2.0 TD4 177",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/land-rover/discovery-sport-2015/diesel/2-0-td4-177-bhp-2015-ECU-remap-chiptuning/eco"
     }
   ]
 }
