@@ -15,19 +15,11 @@
           "model": "Fiesta",
           "registered_vehicles_2025": 1368335,
           "validation_status": "evidence-found-needs-UK-confirmation",
-          "research_note": "Two candidate Fiesta 1.4 TDCi applications now have source-listed Bosch EDC17C10 references for 2005–2008 (68 hp) and 2008–2012 (70 hp). Alternative ECU families are listed for related applications; VIN and ECU label verification remains essential.",
+          "research_note": "Added Fiesta Mk8 1.5 TDCi 85 and 120 hp candidates with Bosch ECU alternatives. Exact ECU and software varies by production build.",
           "sources": [
             {
-              "title": "ECUFILES — Ford Fiesta ECU applications",
-              "url": "https://ecufiles.com/chip-tuning/solutions/stage-1/ford/fiesta/"
-            },
-            {
-              "title": "Dyno-ChiptuningFiles — Original ECU files database",
-              "url": "https://www.dyno-chiptuningfiles.com/original-ecu-files-database/?producer=Ford"
-            },
-            {
-              "title": "ATFlash — Ford ECU & TCU tuning files",
-              "url": "https://www.atflash.co.uk/ford-tuning-files"
+              "title": "ECUFILES Ford Fiesta applications",
+              "url": "https://ecufiles.com/chip-tuning/solutions/stage-2-base/ford/fiesta/"
             }
           ]
         },
@@ -123,7 +115,14 @@
           "make": "MINI",
           "model": "MINI",
           "registered_vehicles_2025": 657110,
-          "validation_status": "not-started"
+          "validation_status": "evidence-found-needs-UK-confirmation",
+          "research_note": "Added Cooper F56 1.5 D 116 hp pre- and post-LCI candidates with EDC17C50 / MD1CS001 alternatives. Petrol Cooper variants require separate application verification.",
+          "sources": [
+            {
+              "title": "ECUFILES MINI Cooper applications",
+              "url": "https://ecufiles.com/chip-tuning/solutions/stage-1/mini/cooper/"
+            }
+          ]
         },
         {
           "rank": 8,
@@ -137,7 +136,14 @@
           "make": "Toyota",
           "model": "Yaris",
           "registered_vehicles_2025": 535551,
-          "validation_status": "not-started"
+          "validation_status": "evidence-found-needs-UK-confirmation",
+          "research_note": "Added XP130 and XP150 1.4 D-4D 90 hp diesel candidates with ECUFILES ECU-family alternatives. Petrol and hybrid Yaris applications remain separate; exact ECU fitment requires VIN and ECU label.",
+          "sources": [
+            {
+              "title": "ECUFILES Toyota Yaris applications",
+              "url": "https://ecufiles.com/chip-tuning/solutions/stage-2-base/toyota/yaris/"
+            }
+          ]
         },
         {
           "rank": 10,
