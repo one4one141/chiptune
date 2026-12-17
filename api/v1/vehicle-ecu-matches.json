@@ -6682,6 +6682,146 @@
         }
       ],
       "market_scope": "ECUFILES lists J11 facelift 1.2 DIG-T 115 hp with Siemens/Continental EMS3155."
+    },
+    {
+      "id": "uk-vauxhall-astra-k-2015-19-14turbo-150-b14xft-e80-ecu",
+      "vehicle": {
+        "make_id": "vauxhall",
+        "make": "Vauxhall",
+        "model": "Astra",
+        "generation": "Astra K",
+        "year_from": 2015,
+        "year_to": 2019,
+        "engine_code": "B14XFT",
+        "engine_label": "1.4 Turbo (150 HP)",
+        "fuel_type": "Petrol"
+      },
+      "ecu": {
+        "manufacturer": "AC Delco",
+        "family": "E80",
+        "variant": "E80",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "EcoPower Remaps lists Astra K 1.4T 150 hp B14XFT with AC Delco E80.",
+      "sources": [
+        {
+          "title": "EcoPower Remaps — Astra K 1.4T 150",
+          "url": "https://ecopower-remaps.co.uk/product/639/vauxhall-astra-ecu-chip-tuning",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK application listing identifies Astra K 1.4T 150 hp B14XFT with AC Delco E80."
+    },
+    {
+      "id": "uk-ford-focus-mk4-2018-25-10ecoboost-100-medg170-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Focus",
+        "generation": "Focus Mk IV",
+        "year_from": 2018,
+        "year_to": 2025,
+        "engine_code": null,
+        "engine_label": "1.0 EcoBoost (100 HP)",
+        "fuel_type": "Petrol"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MEDG17",
+        "variant": "MEDG17.0",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "AutoTuner vehicle list identifies 2018 Focus MkIV 1.0 EcoBoost 100 hp with Bosch MEDG17.0.",
+      "sources": [
+        {
+          "title": "AutoTuner vehicle list — Ford Focus MkIV 1.0 EcoBoost",
+          "url": "https://proremaps.co.uk/wp-content/uploads/2020/11/Autotuner_Vehicle_List_04_2020.pdf",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "AutoTuner vehicle list identifies 2018 Focus MkIV 1.0 EcoBoost 100 hp with Bosch MEDG17.0."
+    },
+    {
+      "id": "uk-ford-focus-mk4-2018-25-10ecoboost-125-medg170-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Focus",
+        "generation": "Focus Mk IV",
+        "year_from": 2018,
+        "year_to": 2025,
+        "engine_code": null,
+        "engine_label": "1.0 EcoBoost (125 HP)",
+        "fuel_type": "Petrol"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MEDG17",
+        "variant": "MEDG17.0",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "AutoTuner vehicle list identifies 2018 Focus MkIV 1.0 EcoBoost 125 hp with Bosch MEDG17.0.",
+      "sources": [
+        {
+          "title": "AutoTuner vehicle list — Ford Focus MkIV 1.0 EcoBoost",
+          "url": "https://proremaps.co.uk/wp-content/uploads/2020/11/Autotuner_Vehicle_List_04_2020.pdf",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "AutoTuner vehicle list identifies 2018 Focus MkIV 1.0 EcoBoost 125 hp with Bosch MEDG17.0."
+    },
+    {
+      "id": "uk-audi-a3-8y-2024-26-20tdi-150-md1cs104-ecu",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A3",
+        "generation": "A3 8Y facelift",
+        "year_from": 2024,
+        "year_to": 2026,
+        "engine_code": null,
+        "engine_label": "2.0 TDI (150 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MD1",
+        "variant": "MD1CS104",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "DC Remapping UK lists Audi A3 2.0 TDI 2024-on 150 hp with Bosch MD1CS104.",
+      "sources": [
+        {
+          "title": "DC Remapping UK — Audi/VW Bosch MD1/MD1CS104 applications",
+          "url": "https://www.dcremappinguk.com/audi-vw-ecu-unlocking",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK specialist coverage list identifies Audi A3 2.0 TDI 2024-on 150 hp with Bosch MD1CS104."
     }
   ]
 }
