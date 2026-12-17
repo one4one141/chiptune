@@ -6728,6 +6728,181 @@
         }
       ],
       "market_scope": "UK tuning catalogue lists Polo AW 1.6 TDI 93 hp, 1598 cc and Delphi DCM6.2."
+    },
+    {
+      "id": "uk-nissan-qashqai-j10-2007-13-15dci-110-ecu",
+      "vehicle": {
+        "make_id": "nissan",
+        "make": "Nissan",
+        "model": "Qashqai",
+        "generation": "Qashqai I (J10)",
+        "year_from": 2007,
+        "year_to": 2013,
+        "engine_code": null,
+        "engine_label": "1.5 dCi (110 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Siemens/Continental",
+        "family": "SID",
+        "variant": "SID301 / SID305",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "UK tuner sources differ: EcoPower lists SID301 while Celtic Tuning lists SID305 for the J10 1.5 dCi 110. Treat both as possible application references only; ECU label required.",
+      "sources": [
+        {
+          "title": "Celtic Tuning UK — Qashqai J10 1.5 dCi 110",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/nissan/qashqai-j10-2007-2013/diesel/1-5-dci-110-bhp-2007-2013-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK Celtic Tuning listing identifies J10 1.5 dCi 110 hp, 1461 cc. Other UK tuner source lists SID301; Celtic lists SID305, so both are retained as candidates."
+    },
+    {
+      "id": "uk-nissan-qashqai-j10-2007-13-20dci-131-ecu",
+      "vehicle": {
+        "make_id": "nissan",
+        "make": "Nissan",
+        "model": "Qashqai",
+        "generation": "Qashqai I (J10)",
+        "year_from": 2007,
+        "year_to": 2013,
+        "engine_code": null,
+        "engine_label": "2.0 dCi (131 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16",
+        "variant": "EDC16CP33",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "EcoPower Remaps lists Qashqai 2.0 dCi 131 hp M9R with Bosch EDC16CP33.",
+      "sources": [
+        {
+          "title": "Ecopower Remaps — Nissan Qashqai diesel applications",
+          "url": "https://www.ecopower-remaps.co.uk/product/467/nissan-qashqai-ecu-chip-tuning",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK tuning application lists Qashqai 2.0 dCi 131 hp M9R with Bosch EDC16CP33."
+    },
+    {
+      "id": "uk-nissan-qashqai-j11-2014-17-15dci-108-ecu",
+      "vehicle": {
+        "make_id": "nissan",
+        "make": "Nissan",
+        "model": "Qashqai",
+        "generation": "Qashqai II (J11)",
+        "year_from": 2014,
+        "year_to": 2017,
+        "engine_code": null,
+        "engine_label": "1.5 dCi (108 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Siemens/Continental",
+        "family": "SID",
+        "variant": "SID305",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning UK lists Qashqai J11 1.5 dCi 108 hp with Siemens SID305.",
+      "sources": [
+        {
+          "title": "Celtic Tuning UK — Qashqai J11 1.5 dCi 108",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/nissan/qashqai-j11-2014/diesel/1-5-dci-108-bhp-2014-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK tuning listing identifies J11 1.5 dCi 108 hp, 1461 cc, Siemens SID305."
+    },
+    {
+      "id": "uk-nissan-qashqai-j11-2014-17-16dci-130-ecu",
+      "vehicle": {
+        "make_id": "nissan",
+        "make": "Nissan",
+        "model": "Qashqai",
+        "generation": "Qashqai II (J11)",
+        "year_from": 2014,
+        "year_to": 2017,
+        "engine_code": null,
+        "engine_label": "1.6 dCi (130 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C42 / EDC17C84",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "E-Maps UK lists Qashqai J11 1.6 dCi 128 hp with Bosch EDC17C42; other application catalogues list EDC17C84 / SID310 alternatives. Verify exact unit.",
+      "sources": [
+        {
+          "title": "E-Maps UK Nissan applications",
+          "url": "https://www.e-maps.co.uk/nissan-listings/",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK tuning listing identifies Qashqai J11 1.6 dCi 128 hp and Bosch EDC17C42; application variants also list EDC17C84/SID310."
+    },
+    {
+      "id": "uk-nissan-qashqai-j11-2017-18-12digt-115-ecu",
+      "vehicle": {
+        "make_id": "nissan",
+        "make": "Nissan",
+        "model": "Qashqai",
+        "generation": "Qashqai II facelift (J11)",
+        "year_from": 2017,
+        "year_to": 2018,
+        "engine_code": null,
+        "engine_label": "1.2 DIG-T (115 HP)",
+        "fuel_type": "Petrol"
+      },
+      "ecu": {
+        "manufacturer": "Siemens/Continental",
+        "family": "EMS",
+        "variant": "EMS3155",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ECUFILES lists Qashqai J11 facelift 1.2 DIG-T 115 hp with EMS3155.",
+      "sources": [
+        {
+          "title": "ECUFILES Qashqai J11 facelift applications",
+          "url": "https://ecufiles.com/chip-tuning/solutions/stage-2-base/nissan/qashqai/",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "ECUFILES lists J11 facelift 1.2 DIG-T 115 hp with Siemens/Continental EMS3155."
     }
   ]
 }
