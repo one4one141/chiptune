@@ -8362,6 +8362,251 @@
         }
       ],
       "market_scope": "UK listing identifies Master 2.3 dCi 125 bhp, 2299 cc and Bosch EDC17C11/C42."
+    },
+    {
+      "id": "uk-ford-transit-custom-2012-16-22tdci-125-sid208-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Transit Custom",
+        "generation": "Transit Custom V362",
+        "year_from": 2012,
+        "year_to": 2016,
+        "engine_code": null,
+        "engine_label": "2.2 TDCi EU5 (125 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Siemens/Continental",
+        "family": "SID",
+        "variant": "SID208",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "UK listing identifies Transit Custom 2.2 TDCi EU5 125 bhp, 2198 cc and Siemens SID208.",
+      "sources": [
+        {
+          "title": "Celtic Tuning UK — Transit Custom 2.2 TDCi 125",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/ford/transit-custom-2012/diesel/2-2-tdci-eu5-125-bhp-2012-2016-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK listing identifies Transit Custom 2.2 TDCi EU5 125 bhp, 2198 cc and Siemens SID208."
+    },
+    {
+      "id": "uk-ford-transit-mk7-2011-13-22tdci-125-sid208-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Transit",
+        "generation": "Transit Mk7",
+        "year_from": 2011,
+        "year_to": 2013,
+        "engine_code": null,
+        "engine_label": "2.2 TDCi EU5 (125 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Siemens/Continental",
+        "family": "SID",
+        "variant": "SID208",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "UK listing identifies Transit Mk7 2.2 TDCi EU5 125 bhp, 2198 cc and Siemens SID208.",
+      "sources": [
+        {
+          "title": "Celtic Tuning UK — Transit Mk7 2.2 TDCi 125",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/ford/transit-mk7-2006-2013/diesel/2-2-tdci-eu5-125-bhp-2011-2013-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK listing identifies Transit Mk7 2.2 TDCi EU5 125 bhp, 2198 cc and Siemens SID208."
+    },
+    {
+      "id": "uk-ford-transit-mk8-2014-16-22tdci-125-sid208-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Transit",
+        "generation": "Transit Mk8",
+        "year_from": 2014,
+        "year_to": 2016,
+        "engine_code": null,
+        "engine_label": "2.2 TDCi EU5 (125 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Siemens/Continental",
+        "family": "SID",
+        "variant": "SID208",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "UK listing identifies Transit Mk8 2.2 TDCi EU5 125 bhp, 2198 cc and Siemens SID208.",
+      "sources": [
+        {
+          "title": "Celtic Tuning UK — Transit Mk8 2.2 TDCi 125",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/ford/transit-mk8-2014/diesel/2-2-tdci-eu5-125-bhp-2014-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK listing identifies Transit Mk8 2.2 TDCi EU5 125 bhp, 2198 cc and Siemens SID208."
+    },
+    {
+      "id": "uk-ford-transit-mk8-2014-26-20tdci-105-sid211-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Transit",
+        "generation": "Transit Mk8",
+        "year_from": 2014,
+        "year_to": 2026,
+        "engine_code": null,
+        "engine_label": "2.0 TDCi (105 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Siemens/Continental",
+        "family": "SID",
+        "variant": "SID211",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "UK application listing identifies Transit Mk8 2.0 TDCi 105 hp YLF with Siemens SID211.",
+      "sources": [
+        {
+          "title": "EcoPower Remaps UK — Transit Mk8 2.0 TDCi 105",
+          "url": "https://ecopower-remaps.co.uk/product/263/ford-transit-ecu-chip-tuning",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK application listing identifies Transit Mk8 2.0 TDCi 105 hp YLF with Siemens SID211."
+    },
+    {
+      "id": "uk-ford-transit-mk8-2014-26-20tdci-131-sid211-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Transit",
+        "generation": "Transit Mk8",
+        "year_from": 2014,
+        "year_to": 2026,
+        "engine_code": null,
+        "engine_label": "2.0 TDCi (131 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Siemens/Continental",
+        "family": "SID",
+        "variant": "SID211",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "UK application listing identifies Transit Mk8 2.0 TDCi 131 hp YMR with Siemens SID211.",
+      "sources": [
+        {
+          "title": "EcoPower Remaps UK — Transit Mk8 2.0 TDCi 131",
+          "url": "https://ecopower-remaps.co.uk/product/263/ford-transit-ecu-chip-tuning",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK application listing identifies Transit Mk8 2.0 TDCi 131 hp YMR with Siemens SID211."
+    },
+    {
+      "id": "uk-mercedes-sprinter-w906-2014-18-315-516cdi-163-crd2-ecu",
+      "vehicle": {
+        "make_id": "mercedes-benz",
+        "make": "Mercedes-Benz",
+        "model": "Sprinter",
+        "generation": "Sprinter W906",
+        "year_from": 2014,
+        "year_to": 2018,
+        "engine_code": null,
+        "engine_label": "315–516 CDI (163 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Delphi",
+        "family": "CRD",
+        "variant": "CRD2 / CRD3",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "UK listing identifies Sprinter W906 315–516 CDI 163 bhp, 2143 cc and Delphi CRD2/CRD3.",
+      "sources": [
+        {
+          "title": "Celtic Tuning UK — Sprinter W906 315–516 CDI 163",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/mercedes-benz/sprinter-w906-2014-2018/diesel/315-516-cdi-163-bhp-2014-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK listing identifies Sprinter W906 315–516 CDI 163 bhp, 2143 cc and Delphi CRD2/CRD3."
+    },
+    {
+      "id": "uk-vauxhall-vivaro-b-2016-19-16cdti-120-edc17c84-ecu",
+      "vehicle": {
+        "make_id": "vauxhall",
+        "make": "Vauxhall",
+        "model": "Vivaro",
+        "generation": "Vivaro B",
+        "year_from": 2016,
+        "year_to": 2019,
+        "engine_code": null,
+        "engine_label": "1.6 CDTi EU6 (120 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C84",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "UK listing identifies Vivaro 1.6 CDTi EU6 120 bhp, 1598 cc and Bosch EDC17C84.",
+      "sources": [
+        {
+          "title": "Celtic Tuning UK — Vivaro 1.6 CDTi EU6 120",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/vauxhall/vivaro-2015/diesel/1-6-cdti-eu6-120-bhp-2016-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK listing identifies Vivaro 1.6 CDTi EU6 120 bhp, 1598 cc and Bosch EDC17C84."
     }
   ]
 }
