@@ -7662,6 +7662,76 @@
         }
       ],
       "market_scope": "https://www.ecumap.com/page/vehicle-list/mg/zs-2001/8868-10-t-gdi-111hp"
+    },
+    {
+      "id": "uk-jeep-renegade-2015-18-20mjet-170-edc17c69-ecu",
+      "vehicle": {
+        "make_id": "jeep",
+        "make": "Jeep",
+        "model": "Renegade",
+        "generation": "Renegade BU",
+        "year_from": 2015,
+        "year_to": 2018,
+        "engine_code": null,
+        "engine_label": "2.0 Multijet (170 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C69",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "UK listing identifies Renegade 2.0 Multijet 170 bhp, 1956 cc and Bosch EDC17C69.",
+      "sources": [
+        {
+          "title": "Celtic Tuning UK — Renegade 2.0 Multijet 170",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/jeep/renegade-2015/diesel/2-0-multijet-170-bhp-2015-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK listing identifies Renegade 2.0 Multijet 170 bhp, 1956 cc and Bosch EDC17C69."
+    },
+    {
+      "id": "uk-jeep-wrangler-jk-2007-18-28crd-174-edc16cp31-ecu",
+      "vehicle": {
+        "make_id": "jeep",
+        "make": "Jeep",
+        "model": "Wrangler",
+        "generation": "Wrangler JK",
+        "year_from": 2007,
+        "year_to": 2018,
+        "engine_code": null,
+        "engine_label": "2.8 CRD (174 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16",
+        "variant": "EDC16CP31",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "UK listing identifies Wrangler JK 2.8 CRD 174 bhp, 2777 cc and Bosch EDC16CP31.",
+      "sources": [
+        {
+          "title": "Celtic Tuning UK — Wrangler JK 2.8 CRD 174",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/jeep/wrangler-jk-2007-2018/diesel/2-8-crd-174-bhp-2007-ECU-remap-chiptuning/eco",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK listing identifies Wrangler JK 2.8 CRD 174 bhp, 2777 cc and Bosch EDC16CP31."
     }
   ]
 }
