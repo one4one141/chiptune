@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
   "generated_at": "2026-12-17",
-  "data_status": "curated_fitment_records_only",
-  "count": 0,
-  "note": "Only source-backed exact ECU fitments belong here. Never infer ECU fitment from make/model/engine family alone. The current vehicle catalogue does not include engine codes; add them only when a source explicitly identifies them.",
+  "data_status": "curated_source_listed_fitments",
+  "count": 4,
+  "note": "Source-listed applications are not interchangeable-part guarantees. Confirm VIN, ECU label, OEM part number, Bosch number, HW and SW identifiers before programming, cloning or replacing an ECU. Exact engine code is required in the lookup.",
   "match_status_values": [
     "verified",
     "source-listed",
@@ -43,5 +43,142 @@
       }
     ]
   },
-  "data": []
+  "data": [
+    {
+      "id": "vw-golf5-bkd-edc16u1-0281011843",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Golf",
+        "generation": "Golf 5 Doors (2003)",
+        "year_from": 2003,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016ET",
+        "manufacturer_part_number": "0281011843",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists this Golf 2.0-litre TDI BKD application with Bosch EDC16U1 and the corresponding Bosch/OE reference. This is a source-listed application, not proof that every BKD vehicle or replacement ECU is interchangeable.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — VW Golf Diesel ECU",
+          "url": "https://www.atcdrivetrain.co.uk/c/vw-golf-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "vw-golf5-bkd-edc16u1-0281012253",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Golf",
+        "generation": "Golf 5 Doors (2003)",
+        "year_from": 2003,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016HJ",
+        "manufacturer_part_number": "0281012253",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists this Golf 2.0-litre TDI BKD application with Bosch EDC16U1 and the corresponding Bosch/OE reference. This is a source-listed application, not proof that every BKD vehicle or replacement ECU is interchangeable.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — VW Golf Diesel ECU",
+          "url": "https://www.atcdrivetrain.co.uk/c/vw-golf-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "vw-golf5-bkd-edc16u1-0281011672",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Golf",
+        "generation": "Golf 5 Doors (2003)",
+        "year_from": 2003,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016AP",
+        "manufacturer_part_number": "0281011672",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists this Golf 2.0-litre TDI BKD application with Bosch EDC16U1 and the corresponding Bosch/OE reference. This is a source-listed application, not proof that every BKD vehicle or replacement ECU is interchangeable.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — VW Golf Diesel ECU",
+          "url": "https://www.atcdrivetrain.co.uk/c/vw-golf-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "vw-golf5-bkd-edc16u1-0281011956",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Golf",
+        "generation": "Golf 5 Doors (2003)",
+        "year_from": 2003,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016DN",
+        "manufacturer_part_number": "0281011956",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists this Golf 2.0-litre TDI BKD application with Bosch EDC16U1 and the corresponding Bosch/OE reference. This is a source-listed application, not proof that every BKD vehicle or replacement ECU is interchangeable.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — VW Golf Diesel ECU",
+          "url": "https://www.atcdrivetrain.co.uk/c/vw-golf-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    }
+  ]
 }
