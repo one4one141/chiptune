@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "generated_at": "2026-12-17",
   "data_status": "curated_source_listed_fitments",
-  "count": 24,
+  "count": 28,
   "note": "Source-listed applications are not interchangeable-part guarantees. Confirm VIN, ECU label, OEM part number, Bosch number, HW and SW identifiers before programming, cloning or replacing an ECU. Engine code is required only where the source establishes it; null means the cited source did not specify one.",
   "match_status_values": [
     "verified",
@@ -856,6 +856,166 @@
           "title": "Bosch Electronic Service — EDC16C9 0281011912",
           "url": "https://www.bosch-repair-service.com/en/engine-control-unit/bosch/edc16c9-0281011912001/",
           "source_type": "manufacturer",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-f30-316d-2012-n47d20k1-edc17c50",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2012)",
+        "year_from": 2012,
+        "year_to": 2016,
+        "engine_code": "N47D20K1",
+        "engine_label": "316d 6MT RWD (116 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17C50",
+        "variant": "EDC17C50",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The source lists the 2012 BMW 3-Series F30 316d with N47D20K1 and Bosch EDC17C50. The catalogue variant is the 116 HP 6MT rear-wheel-drive application.",
+      "sources": [
+        {
+          "title": "Viezu — Alientech supported vehicle list, BMW F30 applications (page 55)",
+          "url": "https://viezu.com/supportedvehiclelist/alientech-supported-vehicles.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "Turmax — KESS/KTAG supported vehicles list, BMW F30 applications",
+          "url": "https://www.turmax.com/alientech/files/img_news/ksuite-list_2.41.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-f30-320d-2012-n47d2001-edc17c50-6mt",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2012)",
+        "year_from": 2012,
+        "year_to": 2016,
+        "engine_code": "N47D2001",
+        "engine_label": "320d 6MT RWD (184 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17C50",
+        "variant": "EDC17C50",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The source lists the 2012 BMW 3-Series F30 320d manual application with N47D2001 and Bosch EDC17C50. This record is limited to the matching 184 HP 6MT rear-wheel-drive catalogue variant.",
+      "sources": [
+        {
+          "title": "Viezu — Alientech supported vehicle list, BMW F30 applications (page 55)",
+          "url": "https://viezu.com/supportedvehiclelist/alientech-supported-vehicles.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "Turmax — KESS/KTAG supported vehicles list, BMW F30 applications",
+          "url": "https://www.turmax.com/alientech/files/img_news/ksuite-list_2.41.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-f30-320d-2012-n47d2001-edc17c50-8at",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2012)",
+        "year_from": 2012,
+        "year_to": 2016,
+        "engine_code": "N47D2001",
+        "engine_label": "320d 8AT RWD (184 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17C50",
+        "variant": "EDC17C50",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The source lists the 2012 BMW 3-Series F30 320d automatic application with N47D2001 and Bosch EDC17C50. This record is limited to the matching 184 HP 8AT rear-wheel-drive catalogue variant.",
+      "sources": [
+        {
+          "title": "Viezu — Alientech supported vehicle list, BMW F30 applications (page 55)",
+          "url": "https://viezu.com/supportedvehiclelist/alientech-supported-vehicles.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "Turmax — KESS/KTAG supported vehicles list, BMW F30 applications",
+          "url": "https://www.turmax.com/alientech/files/img_news/ksuite-list_2.41.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-f30-320d-xdrive-2012-n47d2001-edc17c50",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2012)",
+        "year_from": 2012,
+        "year_to": 2016,
+        "engine_code": "N47D2001",
+        "engine_label": "320d xDrive 6MT AWD (184 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17C50",
+        "variant": "EDC17C50",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The source lists the 2012 BMW 3-Series F30 320d xDrive manual application with N47D2001 and Bosch EDC17C50. This record is limited to the matching 184 HP 6MT all-wheel-drive catalogue variant.",
+      "sources": [
+        {
+          "title": "Viezu — Alientech supported vehicle list, BMW F30 applications (page 55)",
+          "url": "https://viezu.com/supportedvehiclelist/alientech-supported-vehicles.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "Turmax — KESS/KTAG supported vehicles list, BMW F30 applications",
+          "url": "https://www.turmax.com/alientech/files/img_news/ksuite-list_2.41.pdf",
+          "source_type": "other",
           "accessed_at": "2026-12-17"
         }
       ]
