@@ -52,8 +52,9 @@ for row in override_rows:
         errors.append(f"{rid}: missing HTTPS provenance URL")
     if row.get("provenance", {}).get("verification_status") != "source-listed":
         warnings.append(f"{rid}: provenance status is not source-listed")
-    if row.get("market_validation_status") != "UK application candidate · VIN/ECU confirmation required":
-        warnings.append(f"{rid}: expected explicit UK candidate warning")
+    status_text = row.get("market_validation_status", "").lower()
+    if "uk" not in status_text or "vin" not in status_text or "ecu" not in status_text:
+        errors.append(f"{rid}: market_validation_status must explicitly require UK, VIN and ECU confirmation")
     if row.get("year_from") and row.get("year_to") and row["year_from"] > row["year_to"]:
         errors.append(f"{rid}: year_from is after year_to")
     if row.get("power_hp") is not None and row["power_hp"] <= 0:
