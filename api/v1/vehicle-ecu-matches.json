@@ -4398,9 +4398,9 @@
         "fuel_type": "Diesel"
       },
       "ecu": {
-        "manufacturer": "Siemens",
+        "manufacturer": "Siemens / Continental",
         "family": "SID",
-        "variant": "SID301",
+        "variant": "SID301 / SID305",
         "oem_part_number": null,
         "manufacturer_part_number": null,
         "hardware_number": null,
@@ -4408,16 +4408,22 @@
       },
       "match_status": "source-listed",
       "confidence": "medium",
-      "evidence_summary": "EcoPower Remaps lists the J10 Qashqai 1.5 dCi 110 hp K9K with Siemens SID301. Confirm exact ECU label, hardware and software against VIN.",
+      "evidence_summary": "EcoPower lists SID301 while Celtic Tuning UK lists SID305 for the J10 1.5 dCi 110 hp. Conflicting source references are preserved; exact ECU must be confirmed from the vehicle label.",
       "sources": [
         {
           "title": "EcoPower Remaps — Qashqai 1.5 dCi 110 K9K",
           "url": "https://www.ecopower-remaps.co.uk/product/467/nissan-qashqai-ecu-chip-tuning",
           "source_type": "UK_vehicle_specific_tuning_reference",
           "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "Celtic Tuning UK — Qashqai J10 1.5 dCi 110",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/nissan/qashqai-j10-2007-2013/diesel/1-5-dci-110-bhp-2007-2013-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
         }
       ],
-      "market_scope": "UK remapping listing identifies J10 1.5 dCi 110 hp K9K with Siemens SID301."
+      "market_scope": "UK remapping listings identify J10 1.5 dCi 110 hp K9K. ECU evidence conflicts: EcoPower lists SID301 while Celtic Tuning lists SID305; confirm ECU label before identification."
     },
     {
       "id": "uk-nissan-qashqai-j10-2007-20-dci-131-m9r-ecu",
@@ -5010,6 +5016,12 @@
           "url": "https://ecufiles.com/chip-tuning/ecu/bosch-edc17c64/",
           "source_type": "UK_vehicle_specific_or_supported_vehicle_listing",
           "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "Celtic Tuning UK — Audi A3 8V 2.0 TDI 150",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/audi/a3-8v-2012-2019/diesel/2-0-tdi-150-bhp-2012-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
         }
       ],
       "market_scope": "ECUFILES lists A3 8V 2.0 TDI 150 hp with EDC17C46 / EDC17C64 / EDC17C74 / MD1 alternatives."
@@ -5430,6 +5442,12 @@
           "url": "https://www.presse-media.net/2026/12/02/fileservice-automatique-canton-tech/",
           "source_type": "vehicle_application_reference",
           "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "Celtic Tuning UK — Ranger 2.0 EcoBlue 170",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/ford/ranger-2016-2023/diesel/2-0-tdci-ecoblue-170-bhp-2019-2023-ECU-remap-chiptuning/stage-1",
+          "source_type": "vehicle_application_listing",
+          "accessed_at": "2026-12-17"
         }
       ],
       "market_scope": "Reference lists Ranger 2019 2.0 EcoBlue 170 hp with Continental SID212."
@@ -5464,6 +5482,12 @@
           "title": "Canton-Tech Ford ECU applications",
           "url": "https://www.presse-media.net/2026/12/02/fileservice-automatique-canton-tech/",
           "source_type": "vehicle_application_reference",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "Canton-Tech Ford Ranger ECU directory",
+          "url": "https://canton-tech.org/server/fileservice/annuaire/ford/ranger/?lang=en",
+          "source_type": "vehicle_application_listing",
           "accessed_at": "2026-12-17"
         }
       ],
@@ -6310,41 +6334,6 @@
       "market_scope": "UK vehicle-specific listing identifies Grandland 1.5 BlueHDi 130 hp DV5RC with Bosch MD1CS003."
     },
     {
-      "id": "uk-vw-golf-mk7-2013-19-20tdi-150-edc17c64-ecu",
-      "vehicle": {
-        "make_id": "volkswagen",
-        "make": "Volkswagen",
-        "model": "Golf",
-        "generation": "Golf VII (5G)",
-        "year_from": 2013,
-        "year_to": 2019,
-        "engine_code": null,
-        "engine_label": "2.0 TDI (150 HP)",
-        "fuel_type": "Diesel"
-      },
-      "ecu": {
-        "manufacturer": "Bosch",
-        "family": "EDC17",
-        "variant": "EDC17C64",
-        "oem_part_number": null,
-        "manufacturer_part_number": null,
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "Celtic Tuning UK lists Golf Mk7 2.0 TDI 150 hp with Bosch EDC17C64. Confirm complete ECU label and calibration.",
-      "sources": [
-        {
-          "title": "Celtic Tuning UK — Golf Mk7 2.0 TDI 150",
-          "url": "https://www.celtictuning.co.uk/services/performance-stats/volkswagen/golf-mk7-5g-2013-2020/diesel/2-0-tdi-150-bhp-2013-ECU-remap-chiptuning/stage-1",
-          "source_type": "UK_vehicle_application_listing",
-          "accessed_at": "2026-12-17"
-        }
-      ],
-      "market_scope": "UK market candidate based on UK tuning catalogue and Volkswagen manufacturer model specifications; confirm exact VIN and ECU."
-    },
-    {
       "id": "uk-vw-golf-mk8-2020-24-20tdi-150-md1cs004-ecu",
       "vehicle": {
         "make_id": "volkswagen",
@@ -6413,111 +6402,6 @@
         }
       ],
       "market_scope": "UK market candidate based on UK tuning catalogue and Volkswagen manufacturer model specifications; confirm exact VIN and ECU."
-    },
-    {
-      "id": "uk-vw-polo-6c-2015-18-10tsi-95-med17521-ecu",
-      "vehicle": {
-        "make_id": "volkswagen",
-        "make": "Volkswagen",
-        "model": "Polo",
-        "generation": "Polo 6C",
-        "year_from": 2015,
-        "year_to": 2018,
-        "engine_code": null,
-        "engine_label": "1.0 TSI (95 HP)",
-        "fuel_type": "Petrol"
-      },
-      "ecu": {
-        "manufacturer": "Bosch",
-        "family": "MED17",
-        "variant": "MED17.5.21",
-        "oem_part_number": null,
-        "manufacturer_part_number": null,
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "Celtic Tuning UK lists Polo 1.0 TSI 95 hp with Bosch MED17.5.21. Confirm vehicle ECU label.",
-      "sources": [
-        {
-          "title": "Celtic Tuning UK — Polo 1.0 TSI 95",
-          "url": "https://www.celtictuning.co.uk/services/performance-stats/volkswagen/polo-6r-2009/petrol/1-0-tsi-95-bhp-2015-ECU-remap-chiptuning/stage-1",
-          "source_type": "UK_vehicle_application_listing",
-          "accessed_at": "2026-12-17"
-        }
-      ],
-      "market_scope": "UK market candidate based on UK tuning catalogue and Volkswagen manufacturer model specifications; confirm exact VIN and ECU."
-    },
-    {
-      "id": "uk-vw-polo-6c-2015-18-10tsi-108-med17521-ecu",
-      "vehicle": {
-        "make_id": "volkswagen",
-        "make": "Volkswagen",
-        "model": "Polo",
-        "generation": "Polo 6C",
-        "year_from": 2015,
-        "year_to": 2018,
-        "engine_code": null,
-        "engine_label": "1.0 TSI (108 HP)",
-        "fuel_type": "Petrol"
-      },
-      "ecu": {
-        "manufacturer": "Bosch",
-        "family": "MED17",
-        "variant": "MED17.5.21",
-        "oem_part_number": null,
-        "manufacturer_part_number": null,
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "Celtic Tuning UK lists Polo 1.0 TSI 108 hp with Bosch MED17.5.21. Confirm vehicle ECU label.",
-      "sources": [
-        {
-          "title": "Celtic Tuning UK — Polo 1.0 TSI 108",
-          "url": "https://www.celtictuning.co.uk/services/performance-stats/volkswagen/polo-6r-2009/petrol/1-0-tsi-108-bhp-2015-ECU-remap-chiptuning/stage-1",
-          "source_type": "UK_vehicle_application_listing",
-          "accessed_at": "2026-12-17"
-        }
-      ],
-      "market_scope": "UK market candidate based on UK tuning catalogue and Volkswagen manufacturer model specifications; confirm exact VIN and ECU."
-    },
-    {
-      "id": "uk-audi-a3-8v-2012-19-20tdi-150-edc17c64-ecu",
-      "vehicle": {
-        "make_id": "audi",
-        "make": "Audi",
-        "model": "A3",
-        "generation": "A3 8V",
-        "year_from": 2012,
-        "year_to": 2019,
-        "engine_code": null,
-        "engine_label": "2.0 TDI (150 HP)",
-        "fuel_type": "Diesel"
-      },
-      "ecu": {
-        "manufacturer": "Bosch",
-        "family": "EDC17",
-        "variant": "EDC17C64",
-        "oem_part_number": null,
-        "manufacturer_part_number": null,
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "Celtic Tuning UK lists Audi A3 8V 2.0 TDI 150 hp with Bosch EDC17C64. Confirm complete ECU label and calibration.",
-      "sources": [
-        {
-          "title": "Celtic Tuning UK — Audi A3 8V 2.0 TDI 150",
-          "url": "https://www.celtictuning.co.uk/services/performance-stats/audi/a3-8v-2012-2019/diesel/2-0-tdi-150-bhp-2012-ECU-remap-chiptuning/stage-1",
-          "source_type": "UK_vehicle_application_listing",
-          "accessed_at": "2026-12-17"
-        }
-      ],
-      "market_scope": "UK tuning catalogue application; confirm exact VIN, build date and ECU software."
     },
     {
       "id": "uk-mini-f56-2014-20-15turbo-136-mevd172-ecu",
@@ -6625,76 +6509,6 @@
       "market_scope": "UK tuning catalogue application; confirm exact VIN, engine and ECU software."
     },
     {
-      "id": "uk-ford-ranger-2019-23-20ecoblue-170-sid212-ecu",
-      "vehicle": {
-        "make_id": "ford",
-        "make": "Ford",
-        "model": "Ranger",
-        "generation": "Ranger Mk3 facelift",
-        "year_from": 2019,
-        "year_to": 2023,
-        "engine_code": null,
-        "engine_label": "2.0 EcoBlue (170 HP)",
-        "fuel_type": "Diesel"
-      },
-      "ecu": {
-        "manufacturer": "Continental",
-        "family": "SID",
-        "variant": "SID212",
-        "oem_part_number": null,
-        "manufacturer_part_number": null,
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "Celtic Tuning UK identifies Ranger 2019–2023 2.0 EcoBlue 170 hp with Continental SID212.",
-      "sources": [
-        {
-          "title": "Celtic Tuning UK — Ranger 2.0 EcoBlue 170",
-          "url": "https://www.celtictuning.co.uk/services/performance-stats/ford/ranger-2016-2023/diesel/2-0-tdci-ecoblue-170-bhp-2019-2023-ECU-remap-chiptuning/stage-1",
-          "source_type": "UK_vehicle_application_listing",
-          "accessed_at": "2026-12-17"
-        }
-      ],
-      "market_scope": "UK Ranger 2019–2023 2.0 EcoBlue 170 hp, 1995 cc, Continental SID212."
-    },
-    {
-      "id": "uk-ford-ranger-2019-23-20ecoblue-213-dcu17pc43-ecu",
-      "vehicle": {
-        "make_id": "ford",
-        "make": "Ford",
-        "model": "Ranger",
-        "generation": "Ranger Mk3 facelift",
-        "year_from": 2019,
-        "year_to": 2023,
-        "engine_code": null,
-        "engine_label": "2.0 EcoBlue (213 HP)",
-        "fuel_type": "Diesel"
-      },
-      "ecu": {
-        "manufacturer": "Bosch",
-        "family": "DCU",
-        "variant": "DCU17PC43",
-        "oem_part_number": null,
-        "manufacturer_part_number": null,
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "Canton-Tech directory lists Ranger 2019 2.0 EcoBlue 213 hp with Bosch DCU17PC43. Verify vehicle-specific calibration and market fitment.",
-      "sources": [
-        {
-          "title": "Canton-Tech Ford Ranger ECU directory",
-          "url": "https://canton-tech.org/server/fileservice/annuaire/ford/ranger/?lang=en",
-          "source_type": "UK_vehicle_application_listing",
-          "accessed_at": "2026-12-17"
-        }
-      ],
-      "market_scope": "Directory lists 2019 Ford Ranger 2.0 EcoBlue 213 hp with Bosch DCU17PC43; exact UK build/ECU must be checked."
-    },
-    {
       "id": "uk-vw-polo-aw-2018-21-16tdi-93-dcm62-ecu",
       "vehicle": {
         "make_id": "volkswagen",
@@ -6728,41 +6542,6 @@
         }
       ],
       "market_scope": "UK tuning catalogue lists Polo AW 1.6 TDI 93 hp, 1598 cc and Delphi DCM6.2."
-    },
-    {
-      "id": "uk-nissan-qashqai-j10-2007-13-15dci-110-ecu",
-      "vehicle": {
-        "make_id": "nissan",
-        "make": "Nissan",
-        "model": "Qashqai",
-        "generation": "Qashqai I (J10)",
-        "year_from": 2007,
-        "year_to": 2013,
-        "engine_code": null,
-        "engine_label": "1.5 dCi (110 HP)",
-        "fuel_type": "Diesel"
-      },
-      "ecu": {
-        "manufacturer": "Siemens/Continental",
-        "family": "SID",
-        "variant": "SID301 / SID305",
-        "oem_part_number": null,
-        "manufacturer_part_number": null,
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "UK tuner sources differ: EcoPower lists SID301 while Celtic Tuning lists SID305 for the J10 1.5 dCi 110. Treat both as possible application references only; ECU label required.",
-      "sources": [
-        {
-          "title": "Celtic Tuning UK — Qashqai J10 1.5 dCi 110",
-          "url": "https://www.celtictuning.co.uk/services/performance-stats/nissan/qashqai-j10-2007-2013/diesel/1-5-dci-110-bhp-2007-2013-ECU-remap-chiptuning/stage-1",
-          "source_type": "UK_vehicle_application_listing",
-          "accessed_at": "2026-12-17"
-        }
-      ],
-      "market_scope": "UK Celtic Tuning listing identifies J10 1.5 dCi 110 hp, 1461 cc. Other UK tuner source lists SID301; Celtic lists SID305, so both are retained as candidates."
     },
     {
       "id": "uk-nissan-qashqai-j10-2007-13-20dci-131-ecu",
