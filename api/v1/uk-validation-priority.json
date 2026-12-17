@@ -15,7 +15,7 @@
           "model": "Fiesta",
           "registered_vehicles_2025": 1368335,
           "validation_status": "evidence-found-needs-UK-confirmation",
-          "research_note": "Added Fiesta Mk8 1.5 TDCi 85 and 120 hp candidates with Bosch ECU alternatives. Exact ECU and software varies by production build.",
+          "research_note": "Expanded Mk8 coverage with 2021–2023 1.0 EcoBoost 100/125 hp and 1.0 EcoBoost mHEV 155 hp. Bosch MED17/MEDG17/MG1 alternatives recorded; verify exact ECU and calibration by VIN.",
           "sources": [
             {
               "title": "ECUFILES Ford Fiesta applications",
@@ -29,7 +29,7 @@
           "model": "Corsa",
           "registered_vehicles_2025": 992919,
           "validation_status": "evidence-found-needs-UK-confirmation",
-          "research_note": "Added three Corsa E turbo petrol candidates: 1.4T A14NEL 100 hp and B14NEH 150 hp (AC Delco E78), plus 1.6T B16LER 207 hp (AC Delco E83). Corsa F 1.5 Turbo D source lists exist but exact ECU identification not sufficiently supported here.",
+          "research_note": "Added three Corsa E turbo petrol candidates: 1.4T A14NEL 100 hp and B14NEH 150 hp (AC Delco E78), plus 1.6T B16LER 207 hp (AC Delco E83). Corsa F 1.5 Turbo D source lists exist but exact ECU identification not sufficiently supported here. Added Corsa F 1.5 Turbo D 101 hp UK-market candidate; source did not identify ECU, so no match record is claimed.",
           "sources": [
             {
               "title": "EcoPower Remaps Vauxhall Corsa applications",
