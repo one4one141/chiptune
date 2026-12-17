@@ -7557,6 +7557,111 @@
         }
       ],
       "market_scope": "UK application listing identifies Forester 2.0D 147 bhp 2008–2017; Denso ECU alternatives are listed and require label confirmation."
+    },
+    {
+      "id": "uk-jeep-renegade-2015-18-16mjet-118-edc17c69-ecu",
+      "vehicle": {
+        "make_id": "jeep",
+        "make": "Jeep",
+        "model": "Renegade",
+        "generation": "Renegade BU",
+        "year_from": 2015,
+        "year_to": 2018,
+        "engine_code": null,
+        "engine_label": null,
+        "fuel_type": "1.6 Multijet (118 HP)"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C69",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning UK lists Renegade 1.6 Multijet 118 bhp with Bosch EDC17C69.",
+      "sources": [
+        {
+          "title": 118,
+          "url": "Celtic Tuning UK — Jeep Renegade 1.6 Multijet 118",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/jeep/renegade-2015/diesel/1-6-multijet-118-bhp-2015-ECU-remap-chiptuning/stage-1"
+    },
+    {
+      "id": "uk-jeep-renegade-2015-18-20mjet-140-edc17c69-ecu",
+      "vehicle": {
+        "make_id": "jeep",
+        "make": "Jeep",
+        "model": "Renegade",
+        "generation": "Renegade BU",
+        "year_from": 2015,
+        "year_to": 2018,
+        "engine_code": null,
+        "engine_label": null,
+        "fuel_type": "2.0 Multijet (140 HP)"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C69",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "E-Maps UK lists Renegade 2.0 Multijet 140 hp with Bosch EDC17C69.",
+      "sources": [
+        {
+          "title": 140,
+          "url": "E-Maps UK — Jeep Renegade 2.0 Multijet 140",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "https://www.e-maps.co.uk/jeep-listings/"
+    },
+    {
+      "id": "uk-mg-zs-2017-25-10tgdi-111-med17-ecu",
+      "vehicle": {
+        "make_id": "mg",
+        "make": "MG",
+        "model": "ZS",
+        "generation": "ZS I",
+        "year_from": 2017,
+        "year_to": 2025,
+        "engine_code": null,
+        "engine_label": null,
+        "fuel_type": "1.0 T-GDI (111 HP)"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MED17",
+        "variant": "MED17.0 / MED17.8.10",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "UK MG ZS 1.0 T-GDI 111 hp application lists Bosch MED17.0 / MED17.8.10 alternatives. Confirm the exact ECU label.",
+      "sources": [
+        {
+          "title": 111,
+          "url": "MG ZS UK tuning application and ECU reference",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "https://www.ecumap.com/page/vehicle-list/mg/zs-2001/8868-10-t-gdi-111hp"
     }
   ]
 }
