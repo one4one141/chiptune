@@ -8957,6 +8957,76 @@
         }
       ],
       "market_scope": "Supported engine data lists Genesis GV70 2.2 CRDi EU6 from 2016+ at 200–210 hp with Bosch EDC17C57 / MD1CS012 alternatives."
+    },
+    {
+      "id": "uk-maserati-ghibli-m157-2013-26-30v6d-275-edc17c79-ecu",
+      "vehicle": {
+        "make_id": "maserati",
+        "make": "Maserati",
+        "model": "Ghibli",
+        "generation": "Ghibli M157",
+        "year_from": 2013,
+        "year_to": 2026,
+        "engine_code": null,
+        "engine_label": null,
+        "fuel_type": "3.0 V6 Diesel (275 HP)"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C79",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "https://www.celtictuning.co.uk/services/performance-stats/maserati/ghibli-2013/diesel/3-0-v6-275-bhp-2013-ECU-remap-chiptuning/stage-1",
+      "sources": [
+        {
+          "title": 275,
+          "url": "Celtic Tuning UK — Ghibli 3.0 V6 275",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/maserati/ghibli-2013/diesel/3-0-v6-275-bhp-2013-ECU-remap-chiptuning/stage-1"
+    },
+    {
+      "id": "uk-bentley-continental-2018-26-40v8-542-mg1cs008-ecu",
+      "vehicle": {
+        "make_id": "bentley",
+        "make": "Bentley",
+        "model": "Continental",
+        "generation": "Continental GT III",
+        "year_from": 2018,
+        "year_to": 2026,
+        "engine_code": null,
+        "engine_label": null,
+        "fuel_type": "4.0 V8 Twin-Turbo (542 HP)"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MG1",
+        "variant": "MG1CS008",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "https://www.celtictuning.co.uk/services/performance-stats/bentley/continental-2018/petrol/4-0-v8-twin-turbo-542-bhp-2018-ECU-remap-chiptuning/stage-1",
+      "sources": [
+        {
+          "title": 542,
+          "url": "Celtic Tuning UK — Continental 4.0 V8 542",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/bentley/continental-2018/petrol/4-0-v8-twin-turbo-542-bhp-2018-ECU-remap-chiptuning/stage-1"
     }
   ]
 }
