@@ -157,7 +157,26 @@
           "make": "Vauxhall",
           "model": "Vivaro",
           "registered_vehicles_2025": 280298,
-          "validation_status": "not-started"
+          "validation_status": "evidence-found-needs-UK-confirmation",
+          "research_note": "Added five Vivaro C candidates: 1.5 Turbo D 102/120 hp with Bosch MD1CS003 source listings; 2.0 Turbo D 122/150/177 hp with Delphi DCM7.1A source listings. Vauxhall owner-manual engine identifiers and power outputs were used for the vehicle rows; ECU listings are third-party application references. Confirm exact VIN, engine code, ECU label and software before use.",
+          "sources": [
+            {
+              "title": "BRPROG — Vauxhall Vivaro ECU applications",
+              "url": "https://portal.brprog.fr/vehicles/vauxhall/vivaro"
+            },
+            {
+              "title": "Vauxhall Vivaro owner manual — technical data (2020)",
+              "url": "https://www.vauxhall.co.uk/content/dam/vauxhall/Home/PDFs/owners/owners-manuals/new-vivaro/vivaro-owners-manual-june-2020.pdf"
+            },
+            {
+              "title": "Dyno Files — Opel Vivaro 2019+ engine and ECU listings",
+              "url": "https://dyno-files.org/tuningfile/opel/vivaro/2019"
+            },
+            {
+              "title": "Snap-on UK Engine Management Systems — Vivaro C applications",
+              "url": "https://www.snapon.com/display/3791/Software-Releases/251/UK-25.4-Diesel.pdf"
+            }
+          ]
         },
         {
           "rank": 5,
