@@ -7277,6 +7277,216 @@
         }
       ],
       "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/land-rover/discovery-sport-2015/diesel/2-0-td4-177-bhp-2015-ECU-remap-chiptuning/eco"
+    },
+    {
+      "id": "uk-dacia-duster-2018-26-15dci-110-edc17c84-ecu",
+      "vehicle": {
+        "make_id": "dacia",
+        "make": "Dacia",
+        "model": "Duster",
+        "generation": "Duster II",
+        "year_from": 2018,
+        "year_to": 2026,
+        "engine_code": null,
+        "engine_label": null,
+        "fuel_type": "1.5 dCi (110 HP)"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C84",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning UK lists Dacia Duster 1.5 dCi 110 hp with Bosch EDC17C84.",
+      "sources": [
+        {
+          "title": 110,
+          "url": "Celtic Tuning UK — Duster 1.5 dCi 110",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/dacia/duster-2018/diesel/1-5-dci-110-bhp-2018-ECU-remap-chiptuning/stage-1"
+    },
+    {
+      "id": "uk-fiat-500-2008-15-12-69-iaw5sf-ecu",
+      "vehicle": {
+        "make_id": "fiat",
+        "make": "Fiat",
+        "model": "500",
+        "generation": "Fiat 500 (312)",
+        "year_from": 2008,
+        "year_to": 2015,
+        "engine_code": null,
+        "engine_label": null,
+        "fuel_type": "1.2 (69 HP)"
+      },
+      "ecu": {
+        "manufacturer": "Magneti Marelli",
+        "family": "IAW",
+        "variant": "IAW 5SF",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning UK lists Fiat 500 1.2 69 bhp with Magneti Marelli IAW 5SF.",
+      "sources": [
+        {
+          "title": 69,
+          "url": "Celtic Tuning UK — Fiat 500 1.2 69",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/fiat/500-2008/petrol/1-2-69-bhp-2008-2015-ECU-remap-chiptuning/stage-1"
+    },
+    {
+      "id": "uk-fiat-500-2016-20-12-68-iaw9gf-ecu",
+      "vehicle": {
+        "make_id": "fiat",
+        "make": "Fiat",
+        "model": "500",
+        "generation": "Fiat 500 facelift (312)",
+        "year_from": 2016,
+        "year_to": 2020,
+        "engine_code": null,
+        "engine_label": null,
+        "fuel_type": "1.2 (68 HP)"
+      },
+      "ecu": {
+        "manufacturer": "Magneti Marelli",
+        "family": "IAW",
+        "variant": "IAW 9GF",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning UK lists Fiat 500 1.2 68 bhp with Magneti Marelli IAW 9GF.",
+      "sources": [
+        {
+          "title": 68,
+          "url": "Celtic Tuning UK — Fiat 500 1.2 68",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/fiat/500-2008/petrol/1-2-68-bhp-2016-ECU-remap-chiptuning/stage-1"
+    },
+    {
+      "id": "uk-mitsubishi-outlander-2012-20-22did-150-ra6-ecu",
+      "vehicle": {
+        "make_id": "mitsubishi",
+        "make": "Mitsubishi",
+        "model": "Outlander",
+        "generation": "Outlander III",
+        "year_from": 2012,
+        "year_to": 2020,
+        "engine_code": null,
+        "engine_label": "4N14",
+        "fuel_type": "2.2 DI-D (150 HP)"
+      },
+      "ecu": {
+        "manufacturer": "Denso",
+        "family": "RA",
+        "variant": "RA6",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "EcoPower Remaps lists Outlander 2.2 DiD 150 hp 4N14 with Denso RA6.",
+      "sources": [
+        {
+          "title": 150,
+          "url": "EcoPower Remaps — Mitsubishi Outlander 2.2 DiD 150",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "https://www.ecopower-remaps.co.uk/product/443/mitsubishi-outlander-ecu-chip-tuning"
+    },
+    {
+      "id": "uk-mitsubishi-outlander-2010-15-22did-177-ra6-ecu",
+      "vehicle": {
+        "make_id": "mitsubishi",
+        "make": "Mitsubishi",
+        "model": "Outlander",
+        "generation": "Outlander II/III",
+        "year_from": 2010,
+        "year_to": 2015,
+        "engine_code": null,
+        "engine_label": "4N14",
+        "fuel_type": "2.2 DI-D (177 HP)"
+      },
+      "ecu": {
+        "manufacturer": "Denso",
+        "family": "RA",
+        "variant": "RA6",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "EcoPower Remaps lists Outlander 2.2 DiD 177 hp 4N14 with Denso RA6.",
+      "sources": [
+        {
+          "title": 177,
+          "url": "EcoPower Remaps — Mitsubishi Outlander 2.2 DiD 177",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "https://www.ecopower-remaps.co.uk/product/443/mitsubishi-outlander-ecu-chip-tuning"
+    },
+    {
+      "id": "uk-renault-megane-2016-18-15dci-109-sid307-ecu",
+      "vehicle": {
+        "make_id": "renault",
+        "make": "Renault",
+        "model": "Megane",
+        "generation": "Megane IV",
+        "year_from": 2016,
+        "year_to": 2018,
+        "engine_code": null,
+        "engine_label": null,
+        "fuel_type": "1.5 dCi (109 HP)"
+      },
+      "ecu": {
+        "manufacturer": "Siemens/Continental",
+        "family": "SID",
+        "variant": "SID307 / SID305 / SID310",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Pendle Performance describes 1.5 dCi applications using SID307/SID305/SID310. Treat as family alternatives only; confirm the exact Megane ECU label.",
+      "sources": [
+        {
+          "title": 109,
+          "url": "Pendle Performance UK — Renault Megane 1.5 dCi 110",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "https://pendleperformance.com/vehicle/renault-megane-1-5-dci-110hp3-ph3-2013-2015/"
     }
   ]
 }
