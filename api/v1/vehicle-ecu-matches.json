@@ -9097,6 +9097,41 @@
         }
       ],
       "market_scope": "UK listing identifies 570S 3.8 V8 twin-turbo 562 bhp, 3799 cc and Bosch ME17.8.3.2."
+    },
+    {
+      "id": "uk-rover-75-1999-2005-20cdti-131-dde40-ecu",
+      "vehicle": {
+        "make_id": "rover",
+        "make": "Rover",
+        "model": "75",
+        "generation": "75 Mk1",
+        "year_from": 1999,
+        "year_to": 2005,
+        "engine_code": null,
+        "engine_label": "2.0 CDTi (131 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "DDE",
+        "variant": "DDE4.0",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "UK listings identify Rover 75 2.0 CDTi 129/131 bhp, 1951 cc and Bosch DDE4.0.",
+      "sources": [
+        {
+          "title": "Celtic Tuning UK — Rover 75 2.0 CDTi 129/131",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/rover/75-1999-2005/diesel/2-0-cdti-129-bhp-1999-2005-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK listings identify Rover 75 2.0 CDTi 129/131 bhp, 1951 cc and Bosch DDE4.0."
     }
   ]
 }
