@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "generated_at": "2026-12-17",
   "data_status": "curated_source_listed_fitments",
-  "count": 21,
+  "count": 24,
   "note": "Source-listed applications are not interchangeable-part guarantees. Confirm VIN, ECU label, OEM part number, Bosch number, HW and SW identifiers before programming, cloning or replacing an ECU. Engine code is required only where the source establishes it; null means the cited source did not specify one.",
   "match_status_values": [
     "verified",
@@ -749,6 +749,108 @@
       "match_status": "source-listed",
       "confidence": "high",
       "evidence_summary": "Bosch's own Electronic Service catalogue lists Bosch EDC16C9 part 0281011912 and vehicle OE number 55189923 for the Vauxhall Astra H 1.9 CDTI at 88 kW (120 HP). Software/calibration compatibility is not established by this hardware listing; confirm the ECU label and calibration before programming or replacement.",
+      "sources": [
+        {
+          "title": "Bosch Electronic Service — EDC16C9 0281011912",
+          "url": "https://www.bosch-repair-service.com/en/engine-control-unit/bosch/edc16c9-0281011912001/",
+          "source_type": "manufacturer",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "opel-astra-caravan-19cdti-100-edc16c9-0281011912",
+      "vehicle": {
+        "make_id": "opel",
+        "make": "Opel",
+        "model": "Astra Caravan",
+        "generation": "Astra Caravan (2004)",
+        "year_from": 2004,
+        "year_to": 2011,
+        "engine_code": null,
+        "engine_label": "1.9L CDTI 6MT FWD (100 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16C9",
+        "variant": "EDC16C9",
+        "oem_part_number": "55189923",
+        "manufacturer_part_number": "0281011912",
+        "hardware_number": "0281011912",
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "high",
+      "evidence_summary": "Bosch's own Electronic Service catalogue lists Bosch EDC16C9 part 0281011912 and vehicle OE number 55189923 for the Opel Astra Caravan 1.9 CDTI at 74 kW (100 HP). Software/calibration compatibility is not established by this hardware listing; confirm ECU label and calibration before programming or replacement.",
+      "sources": [
+        {
+          "title": "Bosch Electronic Service — EDC16C9 0281011912",
+          "url": "https://www.bosch-repair-service.com/en/engine-control-unit/bosch/edc16c9-0281011912001/",
+          "source_type": "manufacturer",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "opel-astra-caravan-19cdti-120-edc16c9-0281011912",
+      "vehicle": {
+        "make_id": "opel",
+        "make": "Opel",
+        "model": "Astra Caravan",
+        "generation": "Astra Caravan (2004)",
+        "year_from": 2004,
+        "year_to": 2011,
+        "engine_code": null,
+        "engine_label": "1.9L CDTI 6MT FWD (120 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16C9",
+        "variant": "EDC16C9",
+        "oem_part_number": "55189923",
+        "manufacturer_part_number": "0281011912",
+        "hardware_number": "0281011912",
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "high",
+      "evidence_summary": "Bosch's own Electronic Service catalogue lists Bosch EDC16C9 part 0281011912 and vehicle OE number 55189923 for the Opel Astra Caravan 1.9 CDTI at 88 kW (120 HP). Software/calibration compatibility is not established by this hardware listing; confirm ECU label and calibration before programming or replacement.",
+      "sources": [
+        {
+          "title": "Bosch Electronic Service — EDC16C9 0281011912",
+          "url": "https://www.bosch-repair-service.com/en/engine-control-unit/bosch/edc16c9-0281011912001/",
+          "source_type": "manufacturer",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "opel-astra-caravan-19cdti-150-edc16c9-0281011912",
+      "vehicle": {
+        "make_id": "opel",
+        "make": "Opel",
+        "model": "Astra Caravan",
+        "generation": "Astra Caravan (2004)",
+        "year_from": 2004,
+        "year_to": 2011,
+        "engine_code": null,
+        "engine_label": "1.9L CDTI 6MT FWD (150 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16C9",
+        "variant": "EDC16C9",
+        "oem_part_number": "55189923",
+        "manufacturer_part_number": "0281011912",
+        "hardware_number": "0281011912",
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "high",
+      "evidence_summary": "Bosch's own Electronic Service catalogue lists Bosch EDC16C9 part 0281011912 and vehicle OE number 55189923 for the Opel Astra Caravan 1.9 CDTI at 110 kW (150 HP). Software/calibration compatibility is not established by this hardware listing; confirm ECU label and calibration before programming or replacement.",
       "sources": [
         {
           "title": "Bosch Electronic Service — EDC16C9 0281011912",
