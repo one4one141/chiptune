@@ -104,7 +104,14 @@
           "make": "Volkswagen",
           "model": "Polo",
           "registered_vehicles_2025": 716513,
-          "validation_status": "not-started"
+          "validation_status": "evidence-found-needs-UK-confirmation",
+          "research_note": "Added Polo 6R facelift 1.0 TSI 95/108/110 hp variants with Bosch MED17.5.21 source references. Diesel and AW-generation applications require separate evidence.",
+          "sources": [
+            {
+              "title": "Celtic Tuning Polo 1.0 TSI applications",
+              "url": "https://www.celtictuning.co.uk/services/performance-stats/volkswagen/polo-6r-2009/petrol/1-0-tsi-95-bhp-2015-ECU-remap-chiptuning/stage-1"
+            }
+          ]
         },
         {
           "rank": 7,
