@@ -7032,6 +7032,111 @@
         }
       ],
       "market_scope": "UK HDI Tuning reference identifies PSA 1.6 BlueHDi 100 hp with Bosch EDC17C60; Partner fitment is candidate and needs VIN confirmation."
+    },
+    {
+      "id": "uk-hyundai-tucson-tl-2015-18-16tgdi-177-me1798-ecu",
+      "vehicle": {
+        "make_id": "hyundai",
+        "make": "Hyundai",
+        "model": "Tucson",
+        "generation": "Tucson TL",
+        "year_from": 2015,
+        "year_to": 2018,
+        "engine_code": "G4FJ",
+        "engine_label": "1.6 T-GDi (177 HP)",
+        "fuel_type": "Petrol"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "ME17",
+        "variant": "ME17.9.8",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning UK lists Tucson 1.6 T-GDi 174 bhp with Bosch ME17.9.8.",
+      "sources": [
+        {
+          "title": "Celtic Tuning UK — Tucson 1.6 T-GDi 174",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/hyundai/tucson-2015/petrol/1-6-t-gdi-174-bhp-2015-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK listing identifies Tucson 1.6 T-GDi 174 bhp, 1591 cc and Bosch ME17.9.8; engine code G4FJ is supported by UK engine listings."
+    },
+    {
+      "id": "uk-hyundai-tucson-tl-2015-20-20crdi-185-edc17c57-ecu",
+      "vehicle": {
+        "make_id": "hyundai",
+        "make": "Hyundai",
+        "model": "Tucson",
+        "generation": "Tucson TL",
+        "year_from": 2015,
+        "year_to": 2020,
+        "engine_code": "D4HA",
+        "engine_label": "2.0 CRDi (185 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C57",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "EcoPower Remaps lists Tucson 2.0 CRDi 185 hp D4HA with Bosch EDC17C57.",
+      "sources": [
+        {
+          "title": "EcoPower Remaps — Hyundai Tucson 2.0 CRDi 185",
+          "url": "https://www.ecopower-remaps.co.uk/product/309/hyundai-tucson-ecu-chip-tuning",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK tuner lists Tucson 2.0 CRDi 185 hp D4HA with Bosch EDC17C57."
+    },
+    {
+      "id": "uk-kia-sportage-ql-2016-20-16tgdi-177-me1798-ecu",
+      "vehicle": {
+        "make_id": "kia",
+        "make": "Kia",
+        "model": "Sportage",
+        "generation": "Sportage QL",
+        "year_from": 2016,
+        "year_to": 2020,
+        "engine_code": "G4FJ",
+        "engine_label": "1.6 T-GDi (177 HP)",
+        "fuel_type": "Petrol"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "ME17",
+        "variant": "ME17.9.8",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning UK lists Sportage 1.6T GDi 174 bhp with Bosch ME17.9.8.",
+      "sources": [
+        {
+          "title": "Celtic Tuning UK — Sportage 1.6T GDi 174",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/kia/sportage-2016/petrol/1-6t-gdi-174-bhp-2016-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK listing identifies Sportage 1.6T GDi 174 bhp, 1591 cc and Bosch ME17.9.8."
     }
   ]
 }
