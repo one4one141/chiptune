@@ -7452,41 +7452,6 @@
         }
       ],
       "market_scope": "https://www.ecopower-remaps.co.uk/product/443/mitsubishi-outlander-ecu-chip-tuning"
-    },
-    {
-      "id": "uk-renault-megane-2016-18-15dci-109-sid307-ecu",
-      "vehicle": {
-        "make_id": "renault",
-        "make": "Renault",
-        "model": "Megane",
-        "generation": "Megane IV",
-        "year_from": 2016,
-        "year_to": 2018,
-        "engine_code": null,
-        "engine_label": null,
-        "fuel_type": "1.5 dCi (109 HP)"
-      },
-      "ecu": {
-        "manufacturer": "Siemens/Continental",
-        "family": "SID",
-        "variant": "SID307 / SID305 / SID310",
-        "oem_part_number": null,
-        "manufacturer_part_number": null,
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "Pendle Performance describes 1.5 dCi applications using SID307/SID305/SID310. Treat as family alternatives only; confirm the exact Megane ECU label.",
-      "sources": [
-        {
-          "title": 109,
-          "url": "Pendle Performance UK — Renault Megane 1.5 dCi 110",
-          "source_type": "UK_vehicle_application_listing",
-          "accessed_at": "2026-12-17"
-        }
-      ],
-      "market_scope": "https://pendleperformance.com/vehicle/renault-megane-1-5-dci-110hp3-ph3-2013-2015/"
     }
   ]
 }
