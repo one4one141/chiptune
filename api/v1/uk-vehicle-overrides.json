@@ -6231,6 +6231,144 @@
         "retrieved_at": "2026-12-17",
         "verification_status": "source-listed"
       }
+    },
+    {
+      "id": "uk-alfa-romeo-giulia-952-2016-26-22jtd-180-edc17c69",
+      "kind": "car",
+      "make_id": "alfa-romeo",
+      "make": "Alfa Romeo",
+      "model": "Giulia",
+      "generation": "Giulia 952",
+      "year_from": 2016,
+      "year_to": 2026,
+      "body_type": "Passenger car",
+      "engine_code": null,
+      "engine_label": null,
+      "fuel_type": "2.2 JTD (180 HP)",
+      "displacement_cc": "Diesel",
+      "cylinders": null,
+      "power_hp": 2143,
+      "torque_nm": null,
+      "transmission": null,
+      "drivetrain": null,
+      "stock_specs": {
+        "zero_to_100_s": null,
+        "top_speed_kmh": null,
+        "fuel_economy_combined_l100": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null,
+        "curb_weight_kg": null
+      },
+      "tuning": {
+        "stage1_hp": null,
+        "stage1_nm": null,
+        "stage2_hp": null,
+        "stage2_nm": null,
+        "status": "not-yet-sourced"
+      },
+      "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
+      "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/alfa-romeo/giulia-2016/diesel/2-2-multijet-ii-180-bhp-2016-ECU-remap-chiptuning/stage-1",
+      "provenance": {
+        "source_name": 180,
+        "source_url": "Celtic Tuning UK — Giulia 2.2 Multijet II 180",
+        "source_license": "Reference summaries only; no proprietary files copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "uk-bmw-1series-f40-2019-26-118d-150",
+      "kind": "car",
+      "make_id": "bmw",
+      "make": "BMW",
+      "model": "1 Series",
+      "generation": "1 Series F40",
+      "year_from": 2019,
+      "year_to": 2026,
+      "body_type": "Passenger car",
+      "engine_code": null,
+      "engine_label": null,
+      "fuel_type": "118d 2.0 Diesel (150 HP)",
+      "displacement_cc": "Diesel",
+      "cylinders": null,
+      "power_hp": 1995,
+      "torque_nm": null,
+      "transmission": null,
+      "drivetrain": null,
+      "stock_specs": {
+        "zero_to_100_s": null,
+        "top_speed_kmh": null,
+        "fuel_economy_combined_l100": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null,
+        "curb_weight_kg": null
+      },
+      "tuning": {
+        "stage1_hp": null,
+        "stage1_nm": null,
+        "stage2_hp": null,
+        "stage2_nm": null,
+        "status": "not-yet-sourced"
+      },
+      "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
+      "market_scope": "https://jrtuning.co.uk/tuning-files/bmw/1-series/f40-2019/118d-2-0d-150hp/",
+      "provenance": {
+        "source_name": 150,
+        "source_url": "JR Tuning UK — BMW 1 Series F40 118d 150",
+        "source_license": "Reference summaries only; no proprietary files copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "uk-mercedes-cclass-w205-2018-21-c220d-194",
+      "kind": "car",
+      "make_id": "mercedes-benz",
+      "make": "Mercedes-Benz",
+      "model": "C-Class",
+      "generation": "C-Class W205 facelift",
+      "year_from": 2018,
+      "year_to": 2021,
+      "body_type": "Passenger car",
+      "engine_code": null,
+      "engine_label": null,
+      "fuel_type": "C220d 2.0 (194 HP)",
+      "displacement_cc": "Diesel",
+      "cylinders": null,
+      "power_hp": 1950,
+      "torque_nm": null,
+      "transmission": null,
+      "drivetrain": null,
+      "stock_specs": {
+        "zero_to_100_s": null,
+        "top_speed_kmh": null,
+        "fuel_economy_combined_l100": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null,
+        "curb_weight_kg": null
+      },
+      "tuning": {
+        "stage1_hp": null,
+        "stage1_nm": null,
+        "stage2_hp": null,
+        "stage2_nm": null,
+        "status": "not-yet-sourced"
+      },
+      "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
+      "market_scope": "https://jrtuning.co.uk/tuning-files/mercedes/c/w205-2018-2021/220d-194hp/",
+      "provenance": {
+        "source_name": 194,
+        "source_url": "JR Tuning UK — Mercedes C220d 194",
+        "source_license": "Reference summaries only; no proprietary files copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
     }
   ],
   "generated_at": "2026-12-17"
