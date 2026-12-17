@@ -165,16 +165,12 @@
           "make": "Ford",
           "model": "Transit Custom",
           "registered_vehicles_2025": 554581,
-          "validation_status": "evidence-found-needs-ECU-variant-confirmation",
-          "research_note": "A UK vehicle-specific source identifies Continental SID212 on the 2019–2023 2.0 TDCi EU6 170 bhp Transit Custom. ECUFILES lists YNFS and multiple possible ECU families (Bosch MD1CS027 and Continental SID211/SID212/SID213 variants). Exact ECU must be read from the vehicle; do not assume the variants are interchangeable.",
+          "validation_status": "evidence-found-needs-UK-confirmation",
+          "research_note": "Added Transit Custom V362 2.0 EcoBlue 130 hp and 185 hp, with SID211/SID212 source-listed alternatives. Earlier 170 hp records remain; exact ECU generation depends on build and vehicle label.",
           "sources": [
             {
-              "title": "Celtic Tuning — Ford Transit Custom 2.0 TDCi EU6 170 bhp (2019–2023)",
-              "url": "https://www.celtictuning.co.uk/services/performance-stats/ford/transit-custom-2019-2023/diesel/2-0-tdci-eu6-170-bhp-2019-2023-ECU-remap-chiptuning/eco"
-            },
-            {
-              "title": "ECUFILES — Ford Transit Custom 2.0 EcoBlue 170 hp (2019–2023)",
-              "url": "https://ecufiles.com/chip-tuning/cars/ford/transit-transit-custom/2019-2023/20-ecoblue/20175/"
+              "title": "JR Tuning UK Transit Custom 2.0 EcoBlue 130",
+              "url": "https://jrtuning.co.uk/tuning-files/ford/transit-custom/2019-2023/2-0-tdci-ecoblue-130hp/"
             }
           ]
         },
@@ -202,23 +198,11 @@
           "model": "Transporter",
           "registered_vehicles_2025": 379185,
           "validation_status": "evidence-found-needs-UK-confirmation",
-          "research_note": "Added four UK-focused Transporter candidates: T6 2.0 TDI 150 hp CXFA / Delphi DCM6.2V; T6.1 2.0 TDI 110 hp DNAB, 150 hp DNAA and 2.0 BiTDI 204 hp DMZA / Bosch MD1CS104. T6.1 source lists show some ECU alternatives; exact fitment must be confirmed from the vehicle label and VIN.",
+          "research_note": "Expanded T6 2.0 TDI EU5 with 140 hp and 180 hp, both listed with Bosch EDC17CP20. Existing T6.1 records remain separate.",
           "sources": [
             {
-              "title": "BRPROG — Volkswagen Transporter ECU applications",
-              "url": "https://portal.brprog.fr/vehicles/volkswagen/transporter?lang=en"
-            },
-            {
-              "title": "ECUFILES — Volkswagen Transporter engine and ECU applications",
-              "url": "https://ecufiles.com/chip-tuning/solutions/start-stop-system-off/volkswagen/transporter/"
-            },
-            {
-              "title": "VanPartPicker UK — VW Transporter engine codes",
-              "url": "https://vanpartpicker.co.uk/servicing"
-            },
-            {
-              "title": "Shiftech — Bosch MD1CS104 on Volkswagen Transporter T6.1",
-              "url": "https://www.shiftech.eu/en/news/bosch-md1cs004-md1cs104-calculator-almost-all-vag-20-tdi-diesel-engines-can-finally-be-remapped"
+              "title": "Celtic Tuning UK Transporter T6 2.0 TDI 140",
+              "url": "https://www.celtictuning.co.uk/services/performance-stats/volkswagen/transporter-t6-2016-2019/diesel/2-0-tdi-eu5-140-bhp-2016-2017-ECU-remap-chiptuning/stage-1"
             }
           ]
         },
@@ -312,7 +296,13 @@
           "model": "Berlingo",
           "registered_vehicles_2025": 176582,
           "validation_status": "evidence-found-needs-UK-confirmation",
-          "research_note": " Added older B9 1.6 BlueHDi 75/120 hp candidates with Bosch EDC17 references. Exact UK specification and ECU must be checked by VIN."
+          "research_note": "Added Berlingo II 1.6 BlueHDi 100 hp (2015–2019) with Bosch EDC17C60. This sits alongside the earlier 75/120 hp candidates and later K9 1.5 BlueHDi variants.",
+          "sources": [
+            {
+              "title": "HDI Tuning UK Berlingo 1.6 BlueHDi 100",
+              "url": "https://www.hdi-tuning.co.uk/citroen/berlingo/remap/1-6-bluehdi-8v-100-bhp-2015-2019-bosch-edc17c60-eu6-citroen-berlingo/"
+            }
+          ]
         },
         {
           "rank": 9,
@@ -338,7 +328,13 @@
           "model": "Partner",
           "registered_vehicles_2025": 165329,
           "validation_status": "evidence-found-needs-UK-confirmation",
-          "research_note": " Added older B9 1.6 BlueHDi 75/120 hp candidates with Bosch EDC17 references. Exact UK specification and ECU must be checked by VIN."
+          "research_note": "Added Partner II 1.6 BlueHDi 100 hp candidate with Bosch EDC17C60 based on PSA 1.6 BlueHDi ECU reference. Confirm the exact Partner ECU and build via VIN.",
+          "sources": [
+            {
+              "title": "HDI Tuning UK PSA 1.6 BlueHDi ECU reference",
+              "url": "https://www.hdi-tuning.co.uk/peugeot-citroen-1-6-bluehdi-ecu-remapping-bosch-edc17c60/"
+            }
+          ]
         }
       ]
     }
