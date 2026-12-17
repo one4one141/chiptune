@@ -5357,6 +5357,144 @@
         "retrieved_at": "2026-12-17",
         "verification_status": "source-listed"
       }
+    },
+    {
+      "id": "uk-hyundai-tucson-tl-2015-18-16tgdi-177-me1798",
+      "kind": "car",
+      "make_id": "hyundai",
+      "make": "Hyundai",
+      "model": "Tucson",
+      "generation": "Tucson TL",
+      "year_from": 2015,
+      "year_to": 2018,
+      "body_type": "SUV",
+      "engine_code": "G4FJ",
+      "engine_label": "1.6 T-GDi (177 HP)",
+      "fuel_type": "Petrol",
+      "displacement_cc": 1591,
+      "cylinders": null,
+      "power_hp": 177,
+      "torque_nm": null,
+      "transmission": null,
+      "drivetrain": null,
+      "stock_specs": {
+        "zero_to_100_s": null,
+        "top_speed_kmh": null,
+        "fuel_economy_combined_l100": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null,
+        "curb_weight_kg": null
+      },
+      "tuning": {
+        "stage1_hp": null,
+        "stage1_nm": null,
+        "stage2_hp": null,
+        "stage2_nm": null,
+        "status": "not-yet-sourced"
+      },
+      "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
+      "market_scope": "UK listing identifies Tucson 1.6 T-GDi 174 bhp, 1591 cc and Bosch ME17.9.8; engine code G4FJ is supported by UK engine listings.",
+      "provenance": {
+        "source_name": "Celtic Tuning UK — Tucson 1.6 T-GDi 174",
+        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/hyundai/tucson-2015/petrol/1-6-t-gdi-174-bhp-2015-ECU-remap-chiptuning/stage-1",
+        "source_license": "Reference summaries only; no proprietary files copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "uk-hyundai-tucson-tl-2015-20-20crdi-185-edc17c57",
+      "kind": "car",
+      "make_id": "hyundai",
+      "make": "Hyundai",
+      "model": "Tucson",
+      "generation": "Tucson TL",
+      "year_from": 2015,
+      "year_to": 2020,
+      "body_type": "SUV",
+      "engine_code": "D4HA",
+      "engine_label": "2.0 CRDi (185 HP)",
+      "fuel_type": "Diesel",
+      "displacement_cc": 1995,
+      "cylinders": null,
+      "power_hp": 185,
+      "torque_nm": null,
+      "transmission": null,
+      "drivetrain": null,
+      "stock_specs": {
+        "zero_to_100_s": null,
+        "top_speed_kmh": null,
+        "fuel_economy_combined_l100": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null,
+        "curb_weight_kg": null
+      },
+      "tuning": {
+        "stage1_hp": null,
+        "stage1_nm": null,
+        "stage2_hp": null,
+        "stage2_nm": null,
+        "status": "not-yet-sourced"
+      },
+      "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
+      "market_scope": "UK tuner lists Tucson 2.0 CRDi 185 hp D4HA with Bosch EDC17C57.",
+      "provenance": {
+        "source_name": "EcoPower Remaps — Hyundai Tucson 2.0 CRDi 185",
+        "source_url": "https://www.ecopower-remaps.co.uk/product/309/hyundai-tucson-ecu-chip-tuning",
+        "source_license": "Reference summaries only; no proprietary files copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "uk-kia-sportage-ql-2016-20-16tgdi-177-me1798",
+      "kind": "car",
+      "make_id": "kia",
+      "make": "Kia",
+      "model": "Sportage",
+      "generation": "Sportage QL",
+      "year_from": 2016,
+      "year_to": 2020,
+      "body_type": "SUV",
+      "engine_code": "G4FJ",
+      "engine_label": "1.6 T-GDi (177 HP)",
+      "fuel_type": "Petrol",
+      "displacement_cc": 1591,
+      "cylinders": null,
+      "power_hp": 177,
+      "torque_nm": null,
+      "transmission": null,
+      "drivetrain": null,
+      "stock_specs": {
+        "zero_to_100_s": null,
+        "top_speed_kmh": null,
+        "fuel_economy_combined_l100": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null,
+        "curb_weight_kg": null
+      },
+      "tuning": {
+        "stage1_hp": null,
+        "stage1_nm": null,
+        "stage2_hp": null,
+        "stage2_nm": null,
+        "status": "not-yet-sourced"
+      },
+      "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
+      "market_scope": "UK listing identifies Sportage 1.6T GDi 174 bhp, 1591 cc and Bosch ME17.9.8.",
+      "provenance": {
+        "source_name": "Celtic Tuning UK — Sportage 1.6T GDi 174",
+        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/kia/sportage-2016/petrol/1-6t-gdi-174-bhp-2016-ECU-remap-chiptuning/stage-1",
+        "source_license": "Reference summaries only; no proprietary files copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
     }
   ],
   "generated_at": "2026-12-17"
