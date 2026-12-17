@@ -7732,6 +7732,111 @@
         }
       ],
       "market_scope": "UK listing identifies Wrangler JK 2.8 CRD 174 bhp, 2777 cc and Bosch EDC16CP31."
+    },
+    {
+      "id": "uk-isuzu-dmax-2020-26-19d-164-edc17c83-ecu",
+      "vehicle": {
+        "make_id": "isuzu",
+        "make": "Isuzu",
+        "model": "D-Max",
+        "generation": "D-Max III",
+        "year_from": 2020,
+        "year_to": 2026,
+        "engine_code": null,
+        "engine_label": "RZ4E-TC",
+        "fuel_type": "1.9 D (164 HP)"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C83",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Yorkshire Remaps identifies the D-Max 1.9 TDI EU6 164 hp with Bosch EDC17C83.",
+      "sources": [
+        {
+          "title": 164,
+          "url": "Yorkshire Remaps — D-Max 1.9 TDI EU6 164",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "https://www.yorkshireremaps.co.uk/isuzu-d-max-1-9-tdi-eu6-164-bhp-custom-remap/"
+    },
+    {
+      "id": "uk-lexus-is-2005-12-220d-174-denso-ecu",
+      "vehicle": {
+        "make_id": "lexus",
+        "make": "Lexus",
+        "model": "IS",
+        "generation": "IS XE20",
+        "year_from": 2005,
+        "year_to": 2012,
+        "engine_code": null,
+        "engine_label": "2AD-FHV",
+        "fuel_type": "220d 2.2 (174 HP)"
+      },
+      "ecu": {
+        "manufacturer": "Denso",
+        "family": "Denso diesel ECU",
+        "variant": "Denso ECU (exact variant not published by source)",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning UK lists the IS 220d 174 bhp with a Denso ECU; exact Denso hardware variant is not published.",
+      "sources": [
+        {
+          "title": 174,
+          "url": "Celtic Tuning UK — Lexus IS 220d 174",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/lexus/is-2005-2012/diesel/220d-174-bhp-2005-2012-ECU-remap-chiptuning/stage-1"
+    },
+    {
+      "id": "uk-smart-fortwo-2014-20-09turbo-90-bosch-ecu",
+      "vehicle": {
+        "make_id": "smart",
+        "make": "Smart",
+        "model": "Fortwo",
+        "generation": "Fortwo 453",
+        "year_from": 2014,
+        "year_to": 2020,
+        "engine_code": null,
+        "engine_label": null,
+        "fuel_type": "0.9 Turbo (90 HP)"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "Bosch ECU",
+        "variant": "Bosch ECU family — exact variant not disclosed",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "low",
+      "evidence_summary": "Pendle Performance lists two Bosch ECU versions for this Fortwo engine but does not publish the exact ECU variant. Confirm the full label before identification.",
+      "sources": [
+        {
+          "title": "Pendle Performance — Smart Fortwo 0.9 Turbo 90",
+          "url": "https://pendleperformance.com/vehicle/smart-fortwo-0-9-turbo-90hp-2014/",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK tuning application identifies Fortwo 0.9 Turbo 90 hp; Bosch manufacturer family is listed, but exact ECU variant is not disclosed."
     }
   ]
 }
