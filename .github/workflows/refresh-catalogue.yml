@@ -3,8 +3,9 @@ name: Refresh vehicle catalogue
 on:
   push:
     branches: [main]
-    paths-ignore:
-      - 'api/v1/**'
+    paths:
+      - 'scripts/import_engine_csv.py'
+      - '.github/workflows/refresh-catalogue.yml'
   workflow_dispatch:
   schedule:
     - cron: "17 5 * * 1"
