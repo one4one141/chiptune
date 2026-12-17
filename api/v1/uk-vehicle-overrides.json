@@ -6223,10 +6223,10 @@
         "status": "not-yet-sourced"
       },
       "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
-      "market_scope": "https://pendleperformance.com/vehicle/renault-megane-1-5-dci-110hp3-ph3-2013-2015/",
+      "market_scope": "UK catalogue lists Megane 1.5 dCi 109 bhp from May 2016 to September 2018; no ECU type is disclosed by this source.",
       "provenance": {
-        "source_name": 109,
-        "source_url": "Pendle Performance UK — Renault Megane 1.5 dCi 110",
+        "source_name": "Quantum Tuning UK — Renault Megane applications",
+        "source_url": "https://www.quantumtuning.co.uk/car-remap-tuning-remapping.aspx?Make=Renault&Range=Megane",
         "source_license": "Reference summaries only; no proprietary files copied",
         "retrieved_at": "2026-12-17",
         "verification_status": "source-listed"
