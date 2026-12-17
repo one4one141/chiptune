@@ -27,7 +27,7 @@ jobs:
           for name in ("ecus", "tuning"):
               p = Path("api/v1") / f"{name}.json"
               if not p.exists():
-                  p.write_text(json.dumps({"schema_version":"1.0.0","generated_at":"auto-import","count":0,"data":[]}, indent=2) + "\\n")
+          p.write_text(json.dumps({"schema_version":"1.0.0","generated_at":"auto-import","count":0,"data":[]}, indent=2) + chr(10))
           PY
       - name: Commit refreshed catalogue
         run: |
