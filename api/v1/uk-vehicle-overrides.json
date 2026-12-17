@@ -2076,11 +2076,16 @@
         "curb_weight_kg": null
       },
       "tuning": {
-        "stage1_hp": null,
-        "stage1_nm": null,
+        "status": "source-listed",
+        "stock_hp": 150,
+        "stock_nm": 320,
+        "stage1_hp": 199,
+        "stage1_nm": 390,
         "stage2_hp": null,
         "stage2_nm": null,
-        "status": "not-yet-sourced"
+        "source_name": "Celtic Tuning UK — Golf Mk7 2.0 TDI 150 Stage 1",
+        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/volkswagen/golf-mk7-5g-2013-2020/diesel/2-0-tdi-150-bhp-2013-ECU-remap-chiptuning/stage-1",
+        "verification_note": "Published tuner catalogue figures; not an independent guarantee of results on an individual vehicle."
       },
       "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
       "market_scope": "Celtic Tuning UK lists Golf Mk7 2.0 TDI 150 hp, 1968 cc, Bosch EDC17C64; confirm exact vehicle ECU label.",
@@ -2214,11 +2219,16 @@
         "curb_weight_kg": null
       },
       "tuning": {
-        "stage1_hp": null,
-        "stage1_nm": null,
+        "status": "source-listed",
+        "stock_hp": 150,
+        "stock_nm": 320,
+        "stage1_hp": 199,
+        "stage1_nm": 390,
         "stage2_hp": null,
         "stage2_nm": null,
-        "status": "not-yet-sourced"
+        "source_name": "Celtic Tuning UK — Audi A3 8V 2.0 TDI 150 Stage 1",
+        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/audi/a3-8v-2012/diesel/2-0-tdi-150-bhp-2012-ECU-remap-chiptuning/stage-1",
+        "verification_note": "Published tuner catalogue figures; not an independent guarantee of results on an individual vehicle."
       },
       "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
       "market_scope": "Celtic Tuning UK lists A3 8V 2.0 TDI 150 hp, 1968 cc, Bosch EDC17C64; confirm exact vehicle ECU label and model year.",
@@ -4376,11 +4386,16 @@
         "curb_weight_kg": null
       },
       "tuning": {
-        "stage1_hp": null,
-        "stage1_nm": null,
-        "stage2_hp": null,
-        "stage2_nm": null,
-        "status": "not-yet-sourced"
+        "status": "source-listed",
+        "stock_hp": 189,
+        "stock_nm": 279,
+        "stage1_hp": 228,
+        "stage1_nm": 320,
+        "stage2_hp": 284,
+        "stage2_nm": 397,
+        "source_name": "Celtic Tuning UK — MINI Cooper S F56 2.0 189 Stage 1/2",
+        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/mini/cooper-s-f56-2014/petrol/2-0-cooper-s-189-bhp-2014-ECU-remap-chiptuning/stage-1",
+        "verification_note": "Published tuner catalogue figures; not an independent guarantee of results on an individual vehicle."
       },
       "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
       "market_scope": "UK tuning catalogue application; confirm exact VIN, engine and ECU software.",
@@ -8424,11 +8439,16 @@
         "curb_weight_kg": null
       },
       "tuning": {
-        "stage1_hp": null,
-        "stage1_nm": null,
+        "status": "source-listed",
+        "stock_hp": 310,
+        "stock_nm": 400,
+        "stage1_hp": 393,
+        "stage1_nm": 544,
         "stage2_hp": null,
         "stage2_nm": null,
-        "status": "not-yet-sourced"
+        "source_name": "Celtic Tuning UK — Cupra Formentor 2.0 TSI 310 Stage 1",
+        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/cupra/formentor-2020/petrol/2-0-tsi-310-bhp-2020-ECU-remap-chiptuning/stage-1",
+        "verification_note": "Published tuner catalogue figures; not an independent guarantee of results on an individual vehicle."
       },
       "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
       "market_scope": "UK listing identifies Formentor 2.0 TSI 310 bhp, 1984 cc and Continental Simos 19.6.",
@@ -8608,11 +8628,16 @@
         "curb_weight_kg": null
       },
       "tuning": {
-        "stage1_hp": null,
-        "stage1_nm": null,
+        "status": "source-listed",
+        "stock_hp": 275,
+        "stock_nm": 600,
+        "stage1_hp": 305,
+        "stage1_nm": 660,
         "stage2_hp": null,
         "stage2_nm": null,
-        "status": "not-yet-sourced"
+        "source_name": "Avon Tuning UK — Maserati Ghibli 3.0 D 275",
+        "source_url": "https://www.avontuning.co.uk/tuning/maserati/ghibli-2013-2016/30-d-275hp",
+        "verification_note": "Published tuner catalogue figures; not an independent guarantee of results on an individual vehicle."
       },
       "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
       "market_scope": "UK listing identifies Ghibli 3.0 V6 275 bhp, 2987 cc and Bosch EDC17C79.",
@@ -8838,11 +8863,16 @@
         "curb_weight_kg": null
       },
       "tuning": {
-        "stage1_hp": null,
-        "stage1_nm": null,
+        "status": "source-listed",
+        "stock_hp": 177,
+        "stock_nm": 400,
+        "stage1_hp": 213,
+        "stage1_nm": 427,
         "stage2_hp": null,
         "stage2_nm": null,
-        "status": "not-yet-sourced"
+        "source_name": "Celtic Tuning UK — Saab 9-3 1.9 TTiD 177 Stage 1",
+        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/saab/9-3-mk2-2002-2012/diesel/1-9-ttid-177-bhp-2007-2012-ECU-remap-chiptuning/stage-1",
+        "verification_note": "Published tuner catalogue figures; not an independent guarantee of results on an individual vehicle."
       },
       "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
       "market_scope": "UK listing identifies Saab 9-3 Mk2 1.9 TTiD 177 bhp, 1910 cc and Bosch EDC16C39.",
