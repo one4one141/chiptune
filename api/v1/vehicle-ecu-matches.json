@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "generated_at": "2026-12-17T19:20:00+00:00",
   "data_status": "curated_source_listed_fitments",
-  "count": 87,
+  "count": 89,
   "note": "Source-listed applications are not interchangeable-part guarantees. Confirm VIN, ECU label, OEM part number, Bosch number, HW and SW identifiers before programming, cloning or replacing an ECU. Engine code is required only where the source establishes it; null means the cited source did not specify one.",
   "match_status_values": [
     "verified",
@@ -3154,6 +3154,88 @@
         }
       ],
       "market_scope": "UK-market application not independently confirmed; verify UK VIN, vehicle specification and ECU label"
+    },
+    {
+      "id": "ford-fiesta-2008-2012-14-tdci-70-edc17c10",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Fiesta",
+        "generation": "Fiesta 5 Doors (2008)",
+        "year_from": 2008,
+        "year_to": 2012,
+        "engine_code": null,
+        "engine_label": "1.4L TDCi 5MT FWD (70 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17C10",
+        "variant": "EDC17C10",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "A public ECU application listing identifies the 2008–2012 Fiesta 1.4 TDCi 70 hp with Bosch EDC17C10. This is a source-listed controller family only; other listings show alternative controller families for related Fiesta 1.4 TDCi applications. Confirm the fitted ECU label and calibration before treating this as a match.",
+      "sources": [
+        {
+          "title": "ECUFILES — Ford Fiesta Stage 1 ECU applications",
+          "url": "https://ecufiles.com/chip-tuning/solutions/stage-1/ford/fiesta/",
+          "source_type": "commercial_tuning_application_catalogue",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "ATFlash — Ford ECU & TCU tuning files",
+          "url": "https://www.atflash.co.uk/ford-tuning-files",
+          "source_type": "UK_tuning_provider_controller_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK-market model name and engine are represented in the source catalogue; exact UK vehicle ECU fitment remains unconfirmed. Verify VIN, ECU label, HW and SW."
+    },
+    {
+      "id": "ford-fiesta-2005-2008-14-tdci-68-edc17c10",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Fiesta",
+        "generation": "Fiesta 5 Doors (2005)",
+        "year_from": 2005,
+        "year_to": 2008,
+        "engine_code": null,
+        "engine_label": "1.4L TDCi 5MT FWD (68 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17C10",
+        "variant": "EDC17C10",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "A commercial original-file database lists a Ford Fiesta 1.4 TDCi 68 hp with Bosch EDC17C10; an ECU application listing also associates 1.4 TDCi Fiesta variants with EDC17C10, while noting alternate ECU families on related applications. The source does not prove every 2005–2008 UK vehicle has this ECU. Check the actual ECU label and software identifiers.",
+      "sources": [
+        {
+          "title": "Dyno-ChiptuningFiles — Original ECU files database",
+          "url": "https://www.dyno-chiptuningfiles.com/original-ecu-files-database/?producer=Ford",
+          "source_type": "commercial_original_file_database",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "ECUFILES — Ford Fiesta Stage 1 ECU applications",
+          "url": "https://ecufiles.com/chip-tuning/solutions/stage-1/ford/fiesta/",
+          "source_type": "commercial_tuning_application_catalogue",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK-market model name and engine are represented in the source catalogue; exact UK vehicle ECU fitment remains unconfirmed. Verify VIN, ECU label, HW and SW."
     }
   ]
 }
