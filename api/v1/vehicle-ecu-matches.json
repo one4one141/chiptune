@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "generated_at": "2026-12-17T18:45:00+00:00",
   "data_status": "curated_source_listed_fitments",
-  "count": 65,
+  "count": 67,
   "note": "Source-listed applications are not interchangeable-part guarantees. Confirm VIN, ECU label, OEM part number, Bosch number, HW and SW identifiers before programming, cloning or replacing an ECU. Engine code is required only where the source establishes it; null means the cited source did not specify one.",
   "match_status_values": [
     "verified",
@@ -2309,6 +2309,74 @@
         {
           "title": "Alientech Powergate3 vehicle list 1.90 — BMW 5-Series E61",
           "url": "https://www.turmax.com/alientech/files/img_news/powergate3_list_1.90.pdf#page=132",
+          "source_type": "tuning_tool_compatibility_list",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "audi-a4-b7-20tdi-140-blb-edc16u31-6mt",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A4",
+        "generation": "A4 (2004)",
+        "year_from": 2004,
+        "year_to": 2007,
+        "engine_code": "BLB",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U31",
+        "variant": "EDC16U31",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech lists the Audi A4 B7 2.0 TDI BLB at 140 HP with Bosch EDC16U31. The catalogue has a matching 2004-generation 2.0L TDI 140 HP manual variant. This is a source-listed application, not confirmation of the exact ECU hardware/software fitted.",
+      "sources": [
+        {
+          "title": "Alientech supported vehicle list — Audi A4 B7 (8E)",
+          "url": "https://alientech-japan.com/wp/wp-content/uploads/2017/03/Supported-Vehicle-List.pdf#page=19",
+          "source_type": "tuning_tool_compatibility_list",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "audi-a4-b7-20tfsi-200-bwe-med9-1-5-6mt",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A4",
+        "generation": "A4 (2004)",
+        "year_from": 2004,
+        "year_to": 2007,
+        "engine_code": "BWE",
+        "engine_label": "2.0L TFSI 6MT FWD (200 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MED9.1.5",
+        "variant": "MED9.1.5",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech lists the Audi A4 B7 2.0 TFSI BWE at 200 HP with Bosch MED9.1.5. The catalogue has a matching 2004-generation 2.0L TFSI 200 HP manual variant. Confirm drivetrain and ECU identification from the vehicle label before relying on this match.",
+      "sources": [
+        {
+          "title": "Alientech supported vehicle list — Audi A4 B7 (8E)",
+          "url": "https://alientech-japan.com/wp/wp-content/uploads/2017/03/Supported-Vehicle-List.pdf#page=19",
           "source_type": "tuning_tool_compatibility_list",
           "accessed_at": "2026-12-17"
         }
