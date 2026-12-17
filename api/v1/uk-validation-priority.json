@@ -101,11 +101,11 @@
           "model": "Polo",
           "registered_vehicles_2025": 716513,
           "validation_status": "evidence-found-needs-UK-confirmation",
-          "research_note": "Added Polo 6C 1.0 TSI 95/108 hp, both listed by Celtic Tuning UK with Bosch MED17.5.21. This is a partial Polo coverage expansion, not a complete engine range.",
+          "research_note": "Added Polo AW 2018-on 1.6 TDI 93 hp with Delphi DCM6.2, extending the earlier 6C 1.0 TSI records.",
           "sources": [
             {
-              "title": "Celtic Tuning Polo 1.0 TSI 95",
-              "url": "https://www.celtictuning.co.uk/services/performance-stats/volkswagen/polo-6r-2009/petrol/1-0-tsi-95-bhp-2015-ECU-remap-chiptuning/stage-1"
+              "title": "Celtic Tuning Polo AW 1.6 TDI 93",
+              "url": "https://www.celtictuning.co.uk/services/performance-stats/volkswagen/polo-aw-2018/diesel/1-6-tdi-93-bhp-2018-ECU-remap-chiptuning/stage-1"
             }
           ]
         },
@@ -143,11 +143,11 @@
           "model": "Yaris",
           "registered_vehicles_2025": 535551,
           "validation_status": "evidence-found-needs-UK-confirmation",
-          "research_note": "Added XP130 and XP150 1.4 D-4D 90 hp diesel candidates with ECUFILES ECU-family alternatives. Petrol and hybrid Yaris applications remain separate; exact ECU fitment requires VIN and ECU label.",
+          "research_note": "Added UK Yaris Mk3 facelift 1.5 VVT-i 111 hp and Yaris Mk4 1.5 hybrid M15A-FXE 116 hp. Toyota's UK brochure supports the hybrid engine specification; no ECU family is asserted without vehicle-specific ECU evidence.",
           "sources": [
             {
-              "title": "ECUFILES Toyota Yaris applications",
-              "url": "https://ecufiles.com/chip-tuning/solutions/stage-2-base/toyota/yaris/"
+              "title": "Toyota UK Yaris brochure",
+              "url": "https://www.toyota.co.uk/content/dam/toyota/nmsc/united-kingdom/brochure-downloads/yaris-march.pdf"
             }
           ]
         },
@@ -306,15 +306,15 @@
           "model": "Ranger",
           "registered_vehicles_2025": 183357,
           "validation_status": "evidence-found-needs-UK-confirmation",
-          "research_note": "Added 2016 MkIII facelift 2.2 TDCi 160 / 3.2 TDCi 200 (Continental SID209) and 2019 MkIV 2.0 EcoBlue 170 (SID212) / 213 hp (Bosch DCU17PC43) candidates. 2022-on 170 hp is separately listed with SID213; do not conflate model years.",
+          "research_note": "Added Ranger Mk3 facelift 2.0 EcoBlue 170 hp with Continental SID212 (Celtic UK listing) and 213 hp with Bosch DCU17PC43 candidate (technical directory). Confirm actual VIN, market and ECU label.",
           "sources": [
             {
-              "title": "Canton-Tech Ford ECU application records",
-              "url": "https://www.presse-media.net/2026/12/02/fileservice-automatique-canton-tech/"
+              "title": "Celtic Tuning Ford Ranger 170",
+              "url": "https://www.celtictuning.co.uk/services/performance-stats/ford/ranger-2016-2023/diesel/2-0-tdci-ecoblue-170-bhp-2019-2023-ECU-remap-chiptuning/stage-1"
             },
             {
-              "title": "Celtic Tuning Ranger 2022 2.0 EcoBlue 170",
-              "url": "https://www.celtictuning.co.uk/services/performance-stats/ford/ranger-2022/diesel/2-0-tdci-ecoblue-170-bhp-2022-ECU-remap-chiptuning/eco"
+              "title": "Canton-Tech Ford Ranger ECU directory",
+              "url": "https://canton-tech.org/server/fileservice/annuaire/ford/ranger/?lang=en"
             }
           ]
         },
