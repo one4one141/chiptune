@@ -10,9 +10,9 @@
     "uk_market_makes": 63
   },
   "uk_supplement": {
-    "vehicle_variants": 186,
-    "ecu_match_references": 248,
-    "makes_with_source_candidates": 39
+    "vehicle_variants": 191,
+    "ecu_match_references": 250,
+    "makes_with_source_candidates": 44
   },
   "coverage_policy": "This is a progress and transparency report, not a UK homologation register. Candidate catalogue counts are not UK sales/fitment counts. Source-listed records require VIN and ECU-label confirmation.",
   "data": [
@@ -33,13 +33,13 @@
       "make_id": "aston-martin",
       "make": "Aston Martin",
       "candidate_engine_variants": 104,
-      "uk_sourced_vehicle_variants": 0,
+      "uk_sourced_vehicle_variants": 1,
       "source_listed_ecu_references": 0,
       "priority_model": null,
       "priority_type": null,
       "priority_rank": null,
       "priority_validation_status": null,
-      "coverage_status": "candidate-catalogue-only",
+      "coverage_status": "uk-source-candidates-added",
       "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
     },
     {
@@ -59,13 +59,13 @@
       "make_id": "bentley",
       "make": "Bentley",
       "candidate_engine_variants": 88,
-      "uk_sourced_vehicle_variants": 0,
-      "source_listed_ecu_references": 0,
+      "uk_sourced_vehicle_variants": 1,
+      "source_listed_ecu_references": 1,
       "priority_model": null,
       "priority_type": null,
       "priority_rank": null,
       "priority_validation_status": null,
-      "coverage_status": "candidate-catalogue-only",
+      "coverage_status": "uk-source-candidates-added",
       "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
     },
     {
@@ -501,13 +501,13 @@
       "make_id": "rolls-royce",
       "make": "Rolls-Royce",
       "candidate_engine_variants": 45,
-      "uk_sourced_vehicle_variants": 0,
+      "uk_sourced_vehicle_variants": 1,
       "source_listed_ecu_references": 0,
       "priority_model": null,
       "priority_type": null,
       "priority_rank": null,
       "priority_validation_status": null,
-      "coverage_status": "candidate-catalogue-only",
+      "coverage_status": "uk-source-candidates-added",
       "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
     },
     {
@@ -696,13 +696,13 @@
       "make_id": "morgan",
       "make": "Morgan",
       "candidate_engine_variants": 23,
-      "uk_sourced_vehicle_variants": 0,
+      "uk_sourced_vehicle_variants": 1,
       "source_listed_ecu_references": 0,
       "priority_model": null,
       "priority_type": null,
       "priority_rank": null,
       "priority_validation_status": null,
-      "coverage_status": "candidate-catalogue-only",
+      "coverage_status": "uk-source-candidates-added",
       "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
     },
     {
@@ -722,13 +722,13 @@
       "make_id": "maserati",
       "make": "Maserati",
       "candidate_engine_variants": 89,
-      "uk_sourced_vehicle_variants": 0,
-      "source_listed_ecu_references": 0,
+      "uk_sourced_vehicle_variants": 1,
+      "source_listed_ecu_references": 1,
       "priority_model": null,
       "priority_type": null,
       "priority_rank": null,
       "priority_validation_status": null,
-      "coverage_status": "candidate-catalogue-only",
+      "coverage_status": "uk-source-candidates-added",
       "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
     },
     {
