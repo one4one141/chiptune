@@ -9027,6 +9027,76 @@
         }
       ],
       "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/bentley/continental-2018/petrol/4-0-v8-twin-turbo-542-bhp-2018-ECU-remap-chiptuning/stage-1"
+    },
+    {
+      "id": "uk-saab-93-mk2-2007-12-19ttid-177-edc16c39-ecu",
+      "vehicle": {
+        "make_id": "saab",
+        "make": "Saab",
+        "model": "9-3",
+        "generation": "9-3 Mk2",
+        "year_from": 2007,
+        "year_to": 2012,
+        "engine_code": null,
+        "engine_label": "1.9 TTiD (177 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16",
+        "variant": "EDC16C39",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "UK listing identifies Saab 9-3 Mk2 1.9 TTiD 177 bhp, 1910 cc and Bosch EDC16C39.",
+      "sources": [
+        {
+          "title": "Celtic Tuning UK — Saab 9-3 1.9 TTiD 177",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/saab/9-3-mk2-2002-2012/diesel/1-9-ttid-177-bhp-2007-2012-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK listing identifies Saab 9-3 Mk2 1.9 TTiD 177 bhp, 1910 cc and Bosch EDC16C39."
+    },
+    {
+      "id": "uk-mclaren-570s-2015-21-38v8-562-me17832-ecu",
+      "vehicle": {
+        "make_id": "mclaren",
+        "make": "McLaren",
+        "model": "570S",
+        "generation": "570S",
+        "year_from": 2015,
+        "year_to": 2021,
+        "engine_code": null,
+        "engine_label": "3.8 V8 Twin-Turbo (562 HP)",
+        "fuel_type": "Petrol"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "ME17",
+        "variant": "ME17.8.3.2",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "UK listing identifies 570S 3.8 V8 twin-turbo 562 bhp, 3799 cc and Bosch ME17.8.3.2.",
+      "sources": [
+        {
+          "title": "Celtic Tuning UK — McLaren 570S 3.8 V8 562",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/mclaren/570s-2015/petrol/3-8-v8-twin-turbo-562-bhp-2015-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK listing identifies 570S 3.8 V8 twin-turbo 562 bhp, 3799 cc and Bosch ME17.8.3.2."
     }
   ]
 }
