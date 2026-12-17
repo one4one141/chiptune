@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-17T19:40:00+00:00",
+  "generated_at": "2026-12-17T19:50:00+00:00",
   "data_status": "curated_source_listed_fitments",
-  "count": 93,
+  "count": 94,
   "note": "Source-listed applications are not interchangeable-part guarantees. Confirm VIN, ECU label, OEM part number, Bosch number, HW and SW identifiers before programming, cloning or replacing an ECU. Engine code is required only where the source establishes it; null means the cited source did not specify one.",
   "match_status_values": [
     "verified",
@@ -3388,6 +3388,47 @@
         }
       ],
       "market_scope": "UK-market application not independently confirmed; candidate Golf V 1.9 TDI engine. Confirm engine code, VIN, ECU label and exact HW/SW identifiers before programming."
+    },
+    {
+      "id": "ford-transit-custom-2019-20-ecoblue-170-ynfs-ecu-candidates",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Transit Custom",
+        "generation": "Transit Custom (2019)",
+        "year_from": 2019,
+        "year_to": 2023,
+        "engine_code": "YNFS",
+        "engine_label": "2.0L EcoBlue 6AT RWD (170 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch / Continental",
+        "family": "MD1 / SID",
+        "variant": "Bosch MD1CS027; Continental SID211; SID212 / SID212 EVO; SID213 (source-listed alternatives)",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ECUFILES identifies the Ford Transit Custom 2019–2023 2.0 EcoBlue 170 hp application with engine code YNFS and lists Bosch MD1CS027 plus Continental SID211/SID212-family/SID213 alternatives. Celtic Tuning's UK vehicle-specific page lists Continental SID212 for the 2019–2023 2.0 TDCi EU6 170 bhp variant. These are alternative application references, not interchangeable ECUs; confirm the actual ECU manufacturer, full label, VIN and calibration before programming. The upstream catalogue row's gearbox/drivetrain detail is not independently corroborated by these ECU sources.",
+      "sources": [
+        {
+          "title": "ECUFILES — Ford Transit Custom 2.0 EcoBlue 170 hp (2019–2023)",
+          "url": "https://ecufiles.com/chip-tuning/cars/ford/transit-transit-custom/2019-2023/20-ecoblue/20175/",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "Celtic Tuning — Ford Transit Custom 2.0 TDCi EU6 170 bhp (2019–2023)",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/ford/transit-custom-2019-2023/diesel/2-0-tdci-eu6-170-bhp-2019-2023-ECU-remap-chiptuning/eco",
+          "source_type": "UK_vehicle_specific_tuning_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK vehicle-specific tuning reference exists for the 2019–2023 Transit Custom 2.0 TDCi EU6 170 bhp; exact VIN/ECU variant is not confirmed. Verify VIN, engine code YNFS, ECU label and HW/SW identifiers."
     }
   ]
 }
