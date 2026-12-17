@@ -389,7 +389,191 @@
         "retrieved_at": "2026-12-17",
         "verification_status": "source-listed"
       }
+    },
+    {
+      "id": "uk-volkswagen-transporter-t61-2019-20-bitdi-204-dmza-md1cs104",
+      "kind": "van",
+      "make_id": "volkswagen",
+      "make": "Volkswagen",
+      "model": "Transporter",
+      "generation": "Transporter T6.1 (2019)",
+      "year_from": 2019,
+      "year_to": 2023,
+      "body_type": "Light commercial van",
+      "engine_code": "DMZA",
+      "engine_label": "2.0 BiTDI (204 HP)",
+      "fuel_type": "Diesel",
+      "displacement_cc": 1968,
+      "cylinders": 4,
+      "power_hp": 204,
+      "torque_nm": 450,
+      "transmission": null,
+      "drivetrain": null,
+      "stock_specs": {
+        "zero_to_100_s": null,
+        "top_speed_kmh": null,
+        "fuel_economy_combined_l100": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null,
+        "curb_weight_kg": null
+      },
+      "tuning": {
+        "stage1_hp": null,
+        "stage1_nm": null,
+        "stage2_hp": null,
+        "stage2_nm": null,
+        "status": "not-yet-sourced"
+      },
+      "market_validation_status": "UK model candidate · VIN/ECU confirmation required",
+      "market_scope": "UK T6.1 candidate with DNAB/DNAA/DMZA engine code and Bosch MD1CS104 reference; confirm exact ECU, software and build date by VIN.",
+      "provenance": {
+        "source_name": "ECUFILES — Volkswagen Transporter engine and ECU applications; VanPartPicker UK — VW Transporter engine codes; Shiftech — Bosch MD1CS104 on Volkswagen Transporter T6.1",
+        "source_url": "https://ecufiles.com/chip-tuning/solutions/start-stop-system-off/volkswagen/transporter/",
+        "source_license": "Reference summaries only; no proprietary files copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "uk-volkswagen-transporter-t61-2019-20-tdi-110-dnab-md1cs104",
+      "kind": "van",
+      "make_id": "volkswagen",
+      "make": "Volkswagen",
+      "model": "Transporter",
+      "generation": "Transporter T6.1 (2019)",
+      "year_from": 2019,
+      "year_to": 2023,
+      "body_type": "Light commercial van",
+      "engine_code": "DNAB",
+      "engine_label": "2.0L TDI (110 HP)",
+      "fuel_type": "Diesel",
+      "displacement_cc": 1968,
+      "cylinders": 4,
+      "power_hp": 110,
+      "torque_nm": 250,
+      "transmission": null,
+      "drivetrain": null,
+      "stock_specs": {
+        "zero_to_100_s": null,
+        "top_speed_kmh": null,
+        "fuel_economy_combined_l100": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null,
+        "curb_weight_kg": null
+      },
+      "tuning": {
+        "stage1_hp": null,
+        "stage1_nm": null,
+        "stage2_hp": null,
+        "stage2_nm": null,
+        "status": "not-yet-sourced"
+      },
+      "market_validation_status": "UK model candidate · VIN/ECU confirmation required",
+      "market_scope": "UK T6.1 candidate with DNAB/DNAA/DMZA engine code and Bosch MD1CS104 reference; confirm exact ECU, software and build date by VIN.",
+      "provenance": {
+        "source_name": "ECUFILES — Volkswagen Transporter engine and ECU applications; VanPartPicker UK — VW Transporter engine codes; Shiftech — Bosch MD1CS104 on Volkswagen Transporter T6.1",
+        "source_url": "https://ecufiles.com/chip-tuning/solutions/start-stop-system-off/volkswagen/transporter/",
+        "source_license": "Reference summaries only; no proprietary files copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "uk-volkswagen-transporter-t6-2015-20-tdi-150-cxfa-dcm62v",
+      "kind": "van",
+      "make_id": "volkswagen",
+      "make": "Volkswagen",
+      "model": "Transporter",
+      "generation": "Transporter T6 (2015)",
+      "year_from": 2015,
+      "year_to": 2019,
+      "body_type": "Light commercial van",
+      "engine_code": "CXFA",
+      "engine_label": "2.0L TDI (150 HP)",
+      "fuel_type": "Diesel",
+      "displacement_cc": 1968,
+      "cylinders": 4,
+      "power_hp": 150,
+      "torque_nm": 340,
+      "transmission": null,
+      "drivetrain": null,
+      "stock_specs": {
+        "zero_to_100_s": null,
+        "top_speed_kmh": null,
+        "fuel_economy_combined_l100": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null,
+        "curb_weight_kg": null
+      },
+      "tuning": {
+        "stage1_hp": null,
+        "stage1_nm": null,
+        "stage2_hp": null,
+        "stage2_nm": null,
+        "status": "not-yet-sourced"
+      },
+      "market_validation_status": "UK model candidate · VIN/ECU confirmation required",
+      "market_scope": "UK T6 candidate with CXFA 150 hp and Delphi DCM6.2V reference; verify exact build and ECU label.",
+      "provenance": {
+        "source_name": "BRPROG — Volkswagen Transporter ECU applications; VanPartPicker UK — VW Transporter engine codes",
+        "source_url": "https://portal.brprog.fr/vehicles/volkswagen/transporter?lang=en",
+        "source_license": "Reference summaries only; no proprietary files copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "uk-volkswagen-transporter-t61-2019-20-tdi-150-dnaa-md1cs104",
+      "kind": "van",
+      "make_id": "volkswagen",
+      "make": "Volkswagen",
+      "model": "Transporter",
+      "generation": "Transporter T6.1 (2019)",
+      "year_from": 2019,
+      "year_to": 2023,
+      "body_type": "Light commercial van",
+      "engine_code": "DNAA",
+      "engine_label": "2.0L TDI (150 HP)",
+      "fuel_type": "Diesel",
+      "displacement_cc": 1968,
+      "cylinders": 4,
+      "power_hp": 150,
+      "torque_nm": 340,
+      "transmission": null,
+      "drivetrain": null,
+      "stock_specs": {
+        "zero_to_100_s": null,
+        "top_speed_kmh": null,
+        "fuel_economy_combined_l100": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null,
+        "curb_weight_kg": null
+      },
+      "tuning": {
+        "stage1_hp": null,
+        "stage1_nm": null,
+        "stage2_hp": null,
+        "stage2_nm": null,
+        "status": "not-yet-sourced"
+      },
+      "market_validation_status": "UK model candidate · VIN/ECU confirmation required",
+      "market_scope": "UK T6.1 candidate with DNAB/DNAA/DMZA engine code and Bosch MD1CS104 reference; confirm exact ECU, software and build date by VIN.",
+      "provenance": {
+        "source_name": "ECUFILES — Volkswagen Transporter engine and ECU applications; VanPartPicker UK — VW Transporter engine codes; Shiftech — Bosch MD1CS104 on Volkswagen Transporter T6.1",
+        "source_url": "https://ecufiles.com/chip-tuning/solutions/start-stop-system-off/volkswagen/transporter/",
+        "source_license": "Reference summaries only; no proprietary files copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
     }
   ],
-  "generated_at": "2026-12-17T20:10:00+00:00"
+  "generated_at": "2026-12-17T20:20:00+00:00"
 }
