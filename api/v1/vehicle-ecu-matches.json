@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-17T19:15:00+00:00",
+  "generated_at": "2026-12-17T19:20:00+00:00",
   "data_status": "curated_source_listed_fitments",
-  "count": 73,
+  "count": 80,
   "note": "Source-listed applications are not interchangeable-part guarantees. Confirm VIN, ECU label, OEM part number, Bosch number, HW and SW identifiers before programming, cloning or replacing an ECU. Engine code is required only where the source establishes it; null means the cited source did not specify one.",
   "match_status_values": [
     "verified",
@@ -2581,6 +2581,244 @@
         {
           "title": "Alientech Powergate3+ Vehicle List 1.90 — Volkswagen Passat B6",
           "url": "https://www.alientech-tools.com/docs/powergate3_list.pdf#page=436",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "vw-passat-b6-20tdi-140-bmp-2005-edc16u34",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Passat",
+        "generation": "Passat (2005)",
+        "year_from": 2005,
+        "year_to": 2005,
+        "engine_code": "BMP",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U34",
+        "variant": "EDC16U34",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech's Passat B6 compatibility table lists the 2005 BMP 2.0 TDI 140 HP application with Bosch EDC16U34. This is a tool-support listing, not an ECU part-number confirmation or interchangeability guarantee.",
+      "sources": [
+        {
+          "title": "Alientech Powergate3+ Vehicle List 1.90 — Volkswagen Passat B6",
+          "url": "https://www.alientech-tools.com/docs/powergate3_list.pdf#page=670",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "vw-passat-b6-20tdi-140-bmp-2006-edc16u34",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Passat",
+        "generation": "Passat (2005)",
+        "year_from": 2006,
+        "year_to": 2006,
+        "engine_code": "BMP",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U34",
+        "variant": "EDC16U34",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech's Passat B6 compatibility table lists the 2006 BMP 2.0 TDI 140 HP application with Bosch EDC16U34. This is a tool-support listing, not an ECU part-number confirmation or interchangeability guarantee.",
+      "sources": [
+        {
+          "title": "Alientech Powergate3+ Vehicle List 1.90 — Volkswagen Passat B6",
+          "url": "https://www.alientech-tools.com/docs/powergate3_list.pdf#page=670",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "vw-passat-b6-20tdi-140-bmp-2007-edc16u34",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Passat",
+        "generation": "Passat (2005)",
+        "year_from": 2007,
+        "year_to": 2007,
+        "engine_code": "BMP",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U34",
+        "variant": "EDC16U34",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech's Passat B6 compatibility table lists the 2007 BMP 2.0 TDI 140 HP application with Bosch EDC16U34. This is a tool-support listing, not an ECU part-number confirmation or interchangeability guarantee.",
+      "sources": [
+        {
+          "title": "Alientech Powergate3+ Vehicle List 1.90 — Volkswagen Passat B6",
+          "url": "https://www.alientech-tools.com/docs/powergate3_list.pdf#page=670",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "vw-passat-b6-20tdi-140-bkp-2006-ppd1-xx",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Passat",
+        "generation": "Passat (2005)",
+        "year_from": 2006,
+        "year_to": 2006,
+        "engine_code": "BKP",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Siemens",
+        "family": "PPD1.xx",
+        "variant": "PPD1.xx",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech's Passat B6 compatibility table lists the 2006 BKP 2.0 TDI 140 HP application with Siemens PPD1.xx. This is a tool-support listing, not an ECU part-number confirmation or interchangeability guarantee.",
+      "sources": [
+        {
+          "title": "Alientech Powergate3+ Vehicle List 1.90 — Volkswagen Passat B6",
+          "url": "https://www.alientech-tools.com/docs/powergate3_list.pdf#page=670",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "vw-passat-b6-20tdi-140-bkp-2007-ppd1-xx",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Passat",
+        "generation": "Passat (2005)",
+        "year_from": 2007,
+        "year_to": 2007,
+        "engine_code": "BKP",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Siemens",
+        "family": "PPD1.xx",
+        "variant": "PPD1.xx",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech's Passat B6 compatibility table lists the 2007 BKP 2.0 TDI 140 HP application with Siemens PPD1.xx. This is a tool-support listing, not an ECU part-number confirmation or interchangeability guarantee.",
+      "sources": [
+        {
+          "title": "Alientech Powergate3+ Vehicle List 1.90 — Volkswagen Passat B6",
+          "url": "https://www.alientech-tools.com/docs/powergate3_list.pdf#page=670",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "vw-passat-b6-20tdi-170-bmr-2006-ppd1-xx",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Passat",
+        "generation": "Passat (2005)",
+        "year_from": 2006,
+        "year_to": 2006,
+        "engine_code": "BMR",
+        "engine_label": "2.0L TDI 6MT FWD (170 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Siemens",
+        "family": "PPD1.xx",
+        "variant": "PPD1.xx",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech's Passat B6 compatibility table lists the 2006 BMR 2.0 TDI 170 HP application with Siemens PPD1.xx. This is a tool-support listing, not an ECU part-number confirmation or interchangeability guarantee.",
+      "sources": [
+        {
+          "title": "Alientech Powergate3+ Vehicle List 1.90 — Volkswagen Passat B6",
+          "url": "https://www.alientech-tools.com/docs/powergate3_list.pdf#page=670",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "vw-passat-b6-20tdi-170-bmr-2007-edc16u34",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Passat",
+        "generation": "Passat (2005)",
+        "year_from": 2007,
+        "year_to": 2007,
+        "engine_code": "BMR",
+        "engine_label": "2.0L TDI 6MT FWD (170 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U34",
+        "variant": "EDC16U34",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech's Passat B6 compatibility table lists the 2007 BMR 2.0 TDI 170 HP application with Bosch EDC16U34. This is a tool-support listing, not an ECU part-number confirmation or interchangeability guarantee.",
+      "sources": [
+        {
+          "title": "Alientech Powergate3+ Vehicle List 1.90 — Volkswagen Passat B6",
+          "url": "https://www.alientech-tools.com/docs/powergate3_list.pdf#page=670",
           "source_type": "other",
           "accessed_at": "2026-12-17"
         }
