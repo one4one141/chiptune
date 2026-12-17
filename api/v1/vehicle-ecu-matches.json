@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-17",
+  "generated_at": "2026-12-17T18:45:00+00:00",
   "data_status": "curated_source_listed_fitments",
-  "count": 49,
+  "count": 58,
   "note": "Source-listed applications are not interchangeable-part guarantees. Confirm VIN, ECU label, OEM part number, Bosch number, HW and SW identifiers before programming, cloning or replacing an ECU. Engine code is required only where the source establishes it; null means the cited source did not specify one.",
   "match_status_values": [
     "verified",
@@ -45,210 +45,6 @@
   },
   "data": [
     {
-      "id": "vw-golf5-bkd-edc16u1-0281011843",
-      "vehicle": {
-        "make_id": "volkswagen",
-        "make": "Volkswagen",
-        "model": "Golf",
-        "generation": "Golf 5 Doors (2003)",
-        "year_from": 2003,
-        "year_to": null,
-        "engine_code": "BKD",
-        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
-        "fuel_type": "Diesel"
-      },
-      "ecu": {
-        "manufacturer": "Bosch",
-        "family": "EDC16U1",
-        "variant": "EDC16U1",
-        "oem_part_number": "03G906016ET",
-        "manufacturer_part_number": "0281011843",
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "ATC Drivetrain lists this Golf 2.0-litre TDI BKD application with Bosch EDC16U1 and the corresponding Bosch/OE reference. This is a source-listed application, not proof that every BKD vehicle or replacement ECU is interchangeable.",
-      "sources": [
-        {
-          "title": "ATC Drivetrain — VW Golf Diesel ECU",
-          "url": "https://www.atcdrivetrain.co.uk/c/vw-golf-diesel-ecu",
-          "source_type": "reputable_repair_reference",
-          "accessed_at": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "id": "vw-golf5-bkd-edc16u1-0281012253",
-      "vehicle": {
-        "make_id": "volkswagen",
-        "make": "Volkswagen",
-        "model": "Golf",
-        "generation": "Golf 5 Doors (2003)",
-        "year_from": 2003,
-        "year_to": null,
-        "engine_code": "BKD",
-        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
-        "fuel_type": "Diesel"
-      },
-      "ecu": {
-        "manufacturer": "Bosch",
-        "family": "EDC16U1",
-        "variant": "EDC16U1",
-        "oem_part_number": "03G906016HJ",
-        "manufacturer_part_number": "0281012253",
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "ATC Drivetrain lists this Golf 2.0-litre TDI BKD application with Bosch EDC16U1 and the corresponding Bosch/OE reference. This is a source-listed application, not proof that every BKD vehicle or replacement ECU is interchangeable.",
-      "sources": [
-        {
-          "title": "ATC Drivetrain — VW Golf Diesel ECU",
-          "url": "https://www.atcdrivetrain.co.uk/c/vw-golf-diesel-ecu",
-          "source_type": "reputable_repair_reference",
-          "accessed_at": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "id": "vw-golf5-bkd-edc16u1-0281011672",
-      "vehicle": {
-        "make_id": "volkswagen",
-        "make": "Volkswagen",
-        "model": "Golf",
-        "generation": "Golf 5 Doors (2003)",
-        "year_from": 2003,
-        "year_to": null,
-        "engine_code": "BKD",
-        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
-        "fuel_type": "Diesel"
-      },
-      "ecu": {
-        "manufacturer": "Bosch",
-        "family": "EDC16U1",
-        "variant": "EDC16U1",
-        "oem_part_number": "03G906016AP",
-        "manufacturer_part_number": "0281011672",
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "ATC Drivetrain lists this Golf 2.0-litre TDI BKD application with Bosch EDC16U1 and the corresponding Bosch/OE reference. This is a source-listed application, not proof that every BKD vehicle or replacement ECU is interchangeable.",
-      "sources": [
-        {
-          "title": "ATC Drivetrain — VW Golf Diesel ECU",
-          "url": "https://www.atcdrivetrain.co.uk/c/vw-golf-diesel-ecu",
-          "source_type": "reputable_repair_reference",
-          "accessed_at": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "id": "vw-golf5-bkd-edc16u1-0281011956",
-      "vehicle": {
-        "make_id": "volkswagen",
-        "make": "Volkswagen",
-        "model": "Golf",
-        "generation": "Golf 5 Doors (2003)",
-        "year_from": 2003,
-        "year_to": null,
-        "engine_code": "BKD",
-        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
-        "fuel_type": "Diesel"
-      },
-      "ecu": {
-        "manufacturer": "Bosch",
-        "family": "EDC16U1",
-        "variant": "EDC16U1",
-        "oem_part_number": "03G906016DN",
-        "manufacturer_part_number": "0281012077",
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "ATC Drivetrain lists this Golf 2.0-litre TDI BKD application with Bosch EDC16U1 and the corresponding Bosch/OE reference (0281012077 / 03G906016DN). This is a source-listed application, not proof that every BKD vehicle or replacement ECU is interchangeable.",
-      "sources": [
-        {
-          "title": "ATC Drivetrain — VW Golf Diesel ECU",
-          "url": "https://www.atcdrivetrain.co.uk/c/vw-golf-diesel-ecu",
-          "source_type": "reputable_repair_reference",
-          "accessed_at": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "id": "audi-a3-bkd-0281011905-2003",
-      "vehicle": {
-        "make_id": "audi",
-        "make": "Audi",
-        "model": "A3",
-        "generation": "A3 (2003)",
-        "year_from": 2003,
-        "year_to": null,
-        "engine_code": "BKD",
-        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
-        "fuel_type": "Diesel"
-      },
-      "ecu": {
-        "manufacturer": "Bosch",
-        "family": "EDC16U1",
-        "variant": "EDC16U1",
-        "oem_part_number": "03G906016FF",
-        "manufacturer_part_number": "0281011905",
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "ATC Drivetrain lists the A3 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
-      "sources": [
-        {
-          "title": "ATC Drivetrain — Audi A3 Diesel ECU",
-          "url": "https://www.atcdrivetrain.co.uk/c/audi-a3-diesel-ecu",
-          "source_type": "reputable_repair_reference",
-          "accessed_at": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "id": "audi-a3-bkd-0281011891-2003",
-      "vehicle": {
-        "make_id": "audi",
-        "make": "Audi",
-        "model": "A3",
-        "generation": "A3 (2003)",
-        "year_from": 2003,
-        "year_to": null,
-        "engine_code": "BKD",
-        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
-        "fuel_type": "Diesel"
-      },
-      "ecu": {
-        "manufacturer": "Bosch",
-        "family": "EDC16U1",
-        "variant": "EDC16U1",
-        "oem_part_number": "03G906016EA",
-        "manufacturer_part_number": "0281011891",
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "ATC Drivetrain lists the A3 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
-      "sources": [
-        {
-          "title": "ATC Drivetrain — Audi A3 Diesel ECU",
-          "url": "https://www.atcdrivetrain.co.uk/c/audi-a3-diesel-ecu",
-          "source_type": "reputable_repair_reference",
-          "accessed_at": "2026-12-17"
-        }
-      ]
-    },
-    {
       "id": "audi-a3-bkd-0281011453-2003",
       "vehicle": {
         "make_id": "audi",
@@ -267,108 +63,6 @@
         "variant": "EDC16U1",
         "oem_part_number": "03G906016AT",
         "manufacturer_part_number": "0281011453",
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "ATC Drivetrain lists the A3 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
-      "sources": [
-        {
-          "title": "ATC Drivetrain — Audi A3 Diesel ECU",
-          "url": "https://www.atcdrivetrain.co.uk/c/audi-a3-diesel-ecu",
-          "source_type": "reputable_repair_reference",
-          "accessed_at": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "id": "audi-a3-bkd-0281011892-2003",
-      "vehicle": {
-        "make_id": "audi",
-        "make": "Audi",
-        "model": "A3",
-        "generation": "A3 (2003)",
-        "year_from": 2003,
-        "year_to": null,
-        "engine_code": "BKD",
-        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
-        "fuel_type": "Diesel"
-      },
-      "ecu": {
-        "manufacturer": "Bosch",
-        "family": "EDC16U1",
-        "variant": "EDC16U1",
-        "oem_part_number": "03G906016DT",
-        "manufacturer_part_number": "0281011892",
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "ATC Drivetrain lists the A3 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
-      "sources": [
-        {
-          "title": "ATC Drivetrain — Audi A3 Diesel ECU",
-          "url": "https://www.atcdrivetrain.co.uk/c/audi-a3-diesel-ecu",
-          "source_type": "reputable_repair_reference",
-          "accessed_at": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "id": "audi-a3-bkd-0281011905-2004",
-      "vehicle": {
-        "make_id": "audi",
-        "make": "Audi",
-        "model": "A3",
-        "generation": "A3 Sportback (2004)",
-        "year_from": 2004,
-        "year_to": null,
-        "engine_code": "BKD",
-        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
-        "fuel_type": "Diesel"
-      },
-      "ecu": {
-        "manufacturer": "Bosch",
-        "family": "EDC16U1",
-        "variant": "EDC16U1",
-        "oem_part_number": "03G906016FF",
-        "manufacturer_part_number": "0281011905",
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "ATC Drivetrain lists the A3 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
-      "sources": [
-        {
-          "title": "ATC Drivetrain — Audi A3 Diesel ECU",
-          "url": "https://www.atcdrivetrain.co.uk/c/audi-a3-diesel-ecu",
-          "source_type": "reputable_repair_reference",
-          "accessed_at": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "id": "audi-a3-bkd-0281011891-2004",
-      "vehicle": {
-        "make_id": "audi",
-        "make": "Audi",
-        "model": "A3",
-        "generation": "A3 Sportback (2004)",
-        "year_from": 2004,
-        "year_to": null,
-        "engine_code": "BKD",
-        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
-        "fuel_type": "Diesel"
-      },
-      "ecu": {
-        "manufacturer": "Bosch",
-        "family": "EDC16U1",
-        "variant": "EDC16U1",
-        "oem_part_number": "03G906016EA",
-        "manufacturer_part_number": "0281011891",
         "hardware_number": null,
         "software_number": null
       },
@@ -419,6 +113,108 @@
       ]
     },
     {
+      "id": "audi-a3-bkd-0281011891-2003",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A3",
+        "generation": "A3 (2003)",
+        "year_from": 2003,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016EA",
+        "manufacturer_part_number": "0281011891",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists the A3 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — Audi A3 Diesel ECU",
+          "url": "https://www.atcdrivetrain.co.uk/c/audi-a3-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "audi-a3-bkd-0281011891-2004",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A3",
+        "generation": "A3 Sportback (2004)",
+        "year_from": 2004,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016EA",
+        "manufacturer_part_number": "0281011891",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists the A3 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — Audi A3 Diesel ECU",
+          "url": "https://www.atcdrivetrain.co.uk/c/audi-a3-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "audi-a3-bkd-0281011892-2003",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A3",
+        "generation": "A3 (2003)",
+        "year_from": 2003,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016DT",
+        "manufacturer_part_number": "0281011892",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists the A3 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — Audi A3 Diesel ECU",
+          "url": "https://www.atcdrivetrain.co.uk/c/audi-a3-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
       "id": "audi-a3-bkd-0281011892-2004",
       "vehicle": {
         "make_id": "audi",
@@ -453,12 +249,46 @@
       ]
     },
     {
-      "id": "seat-toledo-bkd-0281011909",
+      "id": "audi-a3-bkd-0281011905-2003",
       "vehicle": {
-        "make_id": "seat",
-        "make": "SEAT",
-        "model": "Toledo",
-        "generation": "Toledo (2004)",
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A3",
+        "generation": "A3 (2003)",
+        "year_from": 2003,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016FF",
+        "manufacturer_part_number": "0281011905",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists the A3 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — Audi A3 Diesel ECU",
+          "url": "https://www.atcdrivetrain.co.uk/c/audi-a3-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "audi-a3-bkd-0281011905-2004",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A3",
+        "generation": "A3 Sportback (2004)",
         "year_from": 2004,
         "year_to": null,
         "engine_code": "BKD",
@@ -469,393 +299,597 @@
         "manufacturer": "Bosch",
         "family": "EDC16U1",
         "variant": "EDC16U1",
-        "oem_part_number": "03G906016FH",
-        "manufacturer_part_number": "0281011909",
+        "oem_part_number": "03G906016FF",
+        "manufacturer_part_number": "0281011905",
         "hardware_number": null,
         "software_number": null
       },
       "match_status": "source-listed",
       "confidence": "medium",
-      "evidence_summary": "ATC Drivetrain lists the Toledo 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "evidence_summary": "ATC Drivetrain lists the A3 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
       "sources": [
         {
-          "title": "ATC Drivetrain — SEAT Toledo Diesel ECU",
-          "url": "https://atcdrivetrain.co.uk/c/seat-toledo-diesel-ecu",
+          "title": "ATC Drivetrain — Audi A3 Diesel ECU",
+          "url": "https://www.atcdrivetrain.co.uk/c/audi-a3-diesel-ecu",
           "source_type": "reputable_repair_reference",
           "accessed_at": "2026-12-17"
         }
       ]
     },
     {
-      "id": "seat-toledo-bkd-0281012290",
+      "id": "bmw-e90-320d-163-m47d20d2-edc16c35-6mt",
       "vehicle": {
-        "make_id": "seat",
-        "make": "SEAT",
-        "model": "Toledo",
-        "generation": "Toledo (2004)",
-        "year_from": 2004,
-        "year_to": null,
-        "engine_code": "BKD",
-        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2005)",
+        "year_from": 2005,
+        "year_to": 2008,
+        "engine_code": "M47D20D2",
+        "engine_label": "320d 6MT RWD (163 HP)",
         "fuel_type": "Diesel"
       },
       "ecu": {
         "manufacturer": "Bosch",
-        "family": "EDC16U1",
-        "variant": "EDC16U1",
-        "oem_part_number": "03G906016HD",
-        "manufacturer_part_number": "0281012290",
+        "family": "EDC16C35",
+        "variant": "EDC16C35",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
         "hardware_number": null,
         "software_number": null
       },
       "match_status": "source-listed",
       "confidence": "medium",
-      "evidence_summary": "ATC Drivetrain lists the Toledo 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "evidence_summary": "Alientech's E90 compatibility table lists the 2005–2006 320d 6MT, M47D20D2, 163 hp with Bosch EDC16C35. This is matched only to the catalogue's 163 hp manual E90 variant.",
       "sources": [
         {
-          "title": "ATC Drivetrain — SEAT Toledo Diesel ECU",
-          "url": "https://atcdrivetrain.co.uk/c/seat-toledo-diesel-ecu",
-          "source_type": "reputable_repair_reference",
+          "title": "Alientech Powergate3+ compatibility list — BMW E90 320d",
+          "url": "https://www.alientech-tools.com/docs/powergate3_list.pdf",
+          "source_type": "other",
           "accessed_at": "2026-12-17"
         }
       ]
     },
     {
-      "id": "seat-toledo-bkd-0281012278",
+      "id": "bmw-e90-320d-177-n47d2000-edc17cp02-6mt",
       "vehicle": {
-        "make_id": "seat",
-        "make": "SEAT",
-        "model": "Toledo",
-        "generation": "Toledo (2004)",
-        "year_from": 2004,
-        "year_to": null,
-        "engine_code": "BKD",
-        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2005)",
+        "year_from": 2005,
+        "year_to": 2008,
+        "engine_code": "N47D2000",
+        "engine_label": "320d 6MT RWD (177 HP)",
         "fuel_type": "Diesel"
       },
       "ecu": {
         "manufacturer": "Bosch",
-        "family": "EDC16U1",
-        "variant": "EDC16U1",
-        "oem_part_number": "03G906016HM",
-        "manufacturer_part_number": "0281012278",
+        "family": "EDC17CP02",
+        "variant": "EDC17CP02",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
         "hardware_number": null,
         "software_number": null
       },
       "match_status": "source-listed",
       "confidence": "medium",
-      "evidence_summary": "ATC Drivetrain lists the Toledo 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "evidence_summary": "Alientech's E90 compatibility table lists the 2007 320d 6MT, N47D2000, 177 hp with Bosch EDC17CP02. This is matched only to the catalogue's 177 hp manual E90 variant.",
       "sources": [
         {
-          "title": "ATC Drivetrain — SEAT Toledo Diesel ECU",
-          "url": "https://atcdrivetrain.co.uk/c/seat-toledo-diesel-ecu",
-          "source_type": "reputable_repair_reference",
+          "title": "Alientech Powergate3+ compatibility list — BMW E90 320d",
+          "url": "https://www.alientech-tools.com/docs/powergate3_list.pdf",
+          "source_type": "other",
           "accessed_at": "2026-12-17"
         }
       ]
     },
     {
-      "id": "seat-toledo-bkd-0281011950",
+      "id": "bmw-e90-320i-150-n46b20b-me9-2-6at",
       "vehicle": {
-        "make_id": "seat",
-        "make": "SEAT",
-        "model": "Toledo",
-        "generation": "Toledo (2004)",
-        "year_from": 2004,
-        "year_to": null,
-        "engine_code": "BKD",
-        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
-        "fuel_type": "Diesel"
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2005)",
+        "year_from": 2005,
+        "year_to": 2008,
+        "engine_code": "N46B20B",
+        "engine_label": "320i 6AT RWD (150 HP)",
+        "fuel_type": "Gasoline"
       },
       "ecu": {
         "manufacturer": "Bosch",
-        "family": "EDC16U1",
-        "variant": "EDC16U1",
-        "oem_part_number": "03G906016EG",
-        "manufacturer_part_number": "0281011950",
+        "family": "ME9.2",
+        "variant": "ME9.2",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
         "hardware_number": null,
         "software_number": null
       },
       "match_status": "source-listed",
       "confidence": "medium",
-      "evidence_summary": "ATC Drivetrain lists the Toledo 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "evidence_summary": "The E90 support list identifies the 150 hp 320i with N46B20B and Bosch ME9.2. The catalogue row matches the E90 320i 150 hp automatic variant; verify the ECU label because the same engine is also listed with MEV17.2.1.",
       "sources": [
         {
-          "title": "ATC Drivetrain — SEAT Toledo Diesel ECU",
-          "url": "https://atcdrivetrain.co.uk/c/seat-toledo-diesel-ecu",
-          "source_type": "reputable_repair_reference",
+          "title": "AutoEVParts — BMW E90 ECU support list",
+          "url": "https://autoevparts.com/wp-content/uploads/2025/06/Vehicle_list-2024-07-04-1.pdf",
+          "source_type": "other",
           "accessed_at": "2026-12-17"
         }
       ]
     },
     {
-      "id": "seat-toledo-bkd-0281012291",
+      "id": "bmw-e90-320i-150-n46b20b-me9-2-6mt",
       "vehicle": {
-        "make_id": "seat",
-        "make": "SEAT",
-        "model": "Toledo",
-        "generation": "Toledo (2004)",
-        "year_from": 2004,
-        "year_to": null,
-        "engine_code": "BKD",
-        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
-        "fuel_type": "Diesel"
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2005)",
+        "year_from": 2005,
+        "year_to": 2008,
+        "engine_code": "N46B20B",
+        "engine_label": "320i 6MT RWD (150 HP)",
+        "fuel_type": "Gasoline"
       },
       "ecu": {
         "manufacturer": "Bosch",
-        "family": "EDC16U1",
-        "variant": "EDC16U1",
-        "oem_part_number": "03G906016HE",
-        "manufacturer_part_number": "0281012291",
+        "family": "ME9.2",
+        "variant": "ME9.2",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
         "hardware_number": null,
         "software_number": null
       },
       "match_status": "source-listed",
       "confidence": "medium",
-      "evidence_summary": "ATC Drivetrain lists the Toledo 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "evidence_summary": "The E90 support list identifies the 150 hp 320i with N46B20B and Bosch ME9.2. The catalogue row matches the E90 320i 150 hp manual variant; verify the ECU label because the same engine is also listed with MEV17.2.1.",
       "sources": [
         {
-          "title": "ATC Drivetrain — SEAT Toledo Diesel ECU",
-          "url": "https://atcdrivetrain.co.uk/c/seat-toledo-diesel-ecu",
-          "source_type": "reputable_repair_reference",
+          "title": "AutoEVParts — BMW E90 ECU support list",
+          "url": "https://autoevparts.com/wp-content/uploads/2025/06/Vehicle_list-2024-07-04-1.pdf",
+          "source_type": "other",
           "accessed_at": "2026-12-17"
         }
       ]
     },
     {
-      "id": "opel-astra-h-19cdti-100-edc16c9-0281011912",
+      "id": "bmw-e90-320i-150-n46b20b-mev17-2-1-6at",
       "vehicle": {
-        "make_id": "opel",
-        "make": "Opel",
-        "model": "Astra",
-        "generation": "Astra 5 Doors (2004)",
-        "year_from": 2004,
-        "year_to": 2007,
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2005)",
+        "year_from": 2005,
+        "year_to": 2008,
+        "engine_code": "N46B20B",
+        "engine_label": "320i 6AT RWD (150 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MEV17.2.1",
+        "variant": "MEV17.2.1",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The E90 support list identifies the 150 hp 320i with N46B20B and Bosch MEV17.2.1 as an alternative ECU. Confirm the fitted hardware from the ECU label.",
+      "sources": [
+        {
+          "title": "AutoEVParts — BMW E90 ECU support list",
+          "url": "https://autoevparts.com/wp-content/uploads/2025/06/Vehicle_list-2024-07-04-1.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-e90-320i-150-n46b20b-mev17-2-1-6mt",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2005)",
+        "year_from": 2005,
+        "year_to": 2008,
+        "engine_code": "N46B20B",
+        "engine_label": "320i 6MT RWD (150 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MEV17.2.1",
+        "variant": "MEV17.2.1",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The E90 support list identifies the 150 hp 320i with N46B20B and Bosch MEV17.2.1 as an alternative ECU. Confirm the fitted hardware from the ECU label.",
+      "sources": [
+        {
+          "title": "AutoEVParts — BMW E90 ECU support list",
+          "url": "https://autoevparts.com/wp-content/uploads/2025/06/Vehicle_list-2024-07-04-1.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-e90-320i-170-n43b20a-msd81-6at",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2005)",
+        "year_from": 2005,
+        "year_to": 2008,
+        "engine_code": "N43B20A",
+        "engine_label": "320i 6AT RWD (170 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Continental/Siemens",
+        "family": "MSD81",
+        "variant": "MSD81",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The E90 support list identifies the 170 hp 320i with N43B20A and Continental/Siemens MSD81. The catalogue row matches the 170 hp automatic variant.",
+      "sources": [
+        {
+          "title": "AutoEVParts — BMW E90 ECU support list",
+          "url": "https://autoevparts.com/wp-content/uploads/2025/06/Vehicle_list-2024-07-04-1.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-e90-320i-170-n43b20a-msd81-6mt",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2005)",
+        "year_from": 2005,
+        "year_to": 2008,
+        "engine_code": "N43B20A",
+        "engine_label": "320i 6MT RWD (170 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Continental/Siemens",
+        "family": "MSD81",
+        "variant": "MSD81",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The E90 support list identifies the 170 hp 320i with N43B20A and Continental/Siemens MSD81. The catalogue row matches the 170 hp manual variant.",
+      "sources": [
+        {
+          "title": "AutoEVParts — BMW E90 ECU support list",
+          "url": "https://autoevparts.com/wp-content/uploads/2025/06/Vehicle_list-2024-07-04-1.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-e90-325d-197-edc16c35-at",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2005)",
+        "year_from": 2005,
+        "year_to": 2008,
         "engine_code": null,
-        "engine_label": "1.9L CDTI 6MT FWD (100 HP)",
+        "engine_label": "325d 6AT RWD (197 HP)",
         "fuel_type": "Diesel"
       },
       "ecu": {
         "manufacturer": "Bosch",
-        "family": "EDC16C9",
-        "variant": "EDC16C9",
-        "oem_part_number": "55189923",
-        "manufacturer_part_number": "0281011912",
-        "hardware_number": "0281011912",
+        "family": "EDC16C35",
+        "variant": "EDC16C35",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
         "software_number": null
       },
       "match_status": "source-listed",
-      "confidence": "high",
-      "evidence_summary": "Bosch's own Electronic Service catalogue lists Bosch EDC16C9 part 0281011912 and vehicle OE number 55189923 for the Opel/Vauxhall Astra H 1.9 CDTI at 74 kW (100 HP). Software/calibration compatibility is not established by this hardware listing; confirm the ECU label and calibration before programming or replacement.",
+      "confidence": "medium",
+      "evidence_summary": "Dimsport's New Trasdata application list explicitly lists the BMW 3 Series E90 325d (197 HP) application with Bosch EDC16C35. The source does not distinguish transmission-specific ECU revisions or provide an ECU label/part number; treat this as a source-listed family reference and confirm the fitted ECU hardware and software identifiers before use.",
       "sources": [
         {
-          "title": "Bosch Electronic Service — EDC16C9 0281011912",
-          "url": "https://www.bosch-repair-service.com/en/engine-control-unit/bosch/edc16c9-0281011912001/",
-          "source_type": "manufacturer",
+          "title": "Dimsport New Trasdata — Vehicles Supported, Release A/12 (23 January 2012)",
+          "url": "https://www.digi-tec.es/app/download/5791704442/VEHICULOS%2BNEW%2BTRASDATA.pdf",
+          "source_type": "other",
           "accessed_at": "2026-12-17"
         }
       ]
     },
     {
-      "id": "opel-astra-h-19cdti-120-edc16c9-0281011912",
+      "id": "bmw-e90-325d-197-edc16c35-mt",
       "vehicle": {
-        "make_id": "opel",
-        "make": "Opel",
-        "model": "Astra",
-        "generation": "Astra 5 Doors (2004)",
-        "year_from": 2004,
-        "year_to": 2007,
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2005)",
+        "year_from": 2005,
+        "year_to": 2008,
         "engine_code": null,
-        "engine_label": "1.9L CDTI 6MT FWD (120 HP)",
+        "engine_label": "325d 6MT RWD (197 HP)",
         "fuel_type": "Diesel"
       },
       "ecu": {
         "manufacturer": "Bosch",
-        "family": "EDC16C9",
-        "variant": "EDC16C9",
-        "oem_part_number": "55189923",
-        "manufacturer_part_number": "0281011912",
-        "hardware_number": "0281011912",
+        "family": "EDC16C35",
+        "variant": "EDC16C35",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
         "software_number": null
       },
       "match_status": "source-listed",
-      "confidence": "high",
-      "evidence_summary": "Bosch's own Electronic Service catalogue lists Bosch EDC16C9 part 0281011912 and vehicle OE number 55189923 for the Opel/Vauxhall Astra H 1.9 CDTI at 88 kW (120 HP). Software/calibration compatibility is not established by this hardware listing; confirm the ECU label and calibration before programming or replacement.",
+      "confidence": "medium",
+      "evidence_summary": "Dimsport's New Trasdata application list explicitly lists the BMW 3 Series E90 325d (197 HP) application with Bosch EDC16C35. The source does not distinguish transmission-specific ECU revisions or provide an ECU label/part number; treat this as a source-listed family reference and confirm the fitted ECU hardware and software identifiers before use.",
       "sources": [
         {
-          "title": "Bosch Electronic Service — EDC16C9 0281011912",
-          "url": "https://www.bosch-repair-service.com/en/engine-control-unit/bosch/edc16c9-0281011912001/",
-          "source_type": "manufacturer",
+          "title": "Dimsport New Trasdata — Vehicles Supported, Release A/12 (23 January 2012)",
+          "url": "https://www.digi-tec.es/app/download/5791704442/VEHICULOS%2BNEW%2BTRASDATA.pdf",
+          "source_type": "other",
           "accessed_at": "2026-12-17"
         }
       ]
     },
     {
-      "id": "opel-astra-h-19cdti-150-edc16c9-0281011912",
+      "id": "bmw-e90-325d-204-edc17cp09-at",
       "vehicle": {
-        "make_id": "opel",
-        "make": "Opel",
-        "model": "Astra",
-        "generation": "Astra 5 Doors (2004)",
-        "year_from": 2004,
-        "year_to": 2007,
-        "engine_code": null,
-        "engine_label": "1.9L CDTI FWD (150 HP)",
-        "fuel_type": "Diesel"
-      },
-      "ecu": {
-        "manufacturer": "Bosch",
-        "family": "EDC16C9",
-        "variant": "EDC16C9",
-        "oem_part_number": "55189923",
-        "manufacturer_part_number": "0281011912",
-        "hardware_number": "0281011912",
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "high",
-      "evidence_summary": "Bosch's own Electronic Service catalogue lists Bosch EDC16C9 part 0281011912 and vehicle OE number 55189923 for the Opel/Vauxhall Astra H 1.9 CDTI at 110 kW (150 HP). Software/calibration compatibility is not established by this hardware listing; confirm the ECU label and calibration before programming or replacement.",
-      "sources": [
-        {
-          "title": "Bosch Electronic Service — EDC16C9 0281011912",
-          "url": "https://www.bosch-repair-service.com/en/engine-control-unit/bosch/edc16c9-0281011912001/",
-          "source_type": "manufacturer",
-          "accessed_at": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "id": "vauxhall-astra-h-19cdti-120-edc16c9-0281011912",
-      "vehicle": {
-        "make_id": "vauxhall",
-        "make": "Vauxhall",
-        "model": "Astra",
-        "generation": "Astra Hatchback (2004)",
-        "year_from": 2004,
-        "year_to": 2009,
-        "engine_code": null,
-        "engine_label": "1.9L CDTi 6MT FWD (120 HP)",
-        "fuel_type": "Diesel"
-      },
-      "ecu": {
-        "manufacturer": "Bosch",
-        "family": "EDC16C9",
-        "variant": "EDC16C9",
-        "oem_part_number": "55189923",
-        "manufacturer_part_number": "0281011912",
-        "hardware_number": "0281011912",
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "high",
-      "evidence_summary": "Bosch's own Electronic Service catalogue lists Bosch EDC16C9 part 0281011912 and vehicle OE number 55189923 for the Vauxhall Astra H 1.9 CDTI at 88 kW (120 HP). Software/calibration compatibility is not established by this hardware listing; confirm the ECU label and calibration before programming or replacement.",
-      "sources": [
-        {
-          "title": "Bosch Electronic Service — EDC16C9 0281011912",
-          "url": "https://www.bosch-repair-service.com/en/engine-control-unit/bosch/edc16c9-0281011912001/",
-          "source_type": "manufacturer",
-          "accessed_at": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "id": "opel-astra-caravan-19cdti-100-edc16c9-0281011912",
-      "vehicle": {
-        "make_id": "opel",
-        "make": "Opel",
-        "model": "Astra Caravan",
-        "generation": "Astra Caravan (2004)",
-        "year_from": 2004,
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2008)",
+        "year_from": 2008,
         "year_to": 2011,
         "engine_code": null,
-        "engine_label": "1.9L CDTI 6MT FWD (100 HP)",
+        "engine_label": "325d 6AT RWD (204 HP)",
         "fuel_type": "Diesel"
       },
       "ecu": {
         "manufacturer": "Bosch",
-        "family": "EDC16C9",
-        "variant": "EDC16C9",
-        "oem_part_number": "55189923",
-        "manufacturer_part_number": "0281011912",
-        "hardware_number": "0281011912",
+        "family": "EDC17CP09",
+        "variant": "EDC17CP09",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
         "software_number": null
       },
       "match_status": "source-listed",
-      "confidence": "high",
-      "evidence_summary": "Bosch's own Electronic Service catalogue lists Bosch EDC16C9 part 0281011912 and vehicle OE number 55189923 for the Opel Astra Caravan 1.9 CDTI at 74 kW (100 HP). Software/calibration compatibility is not established by this hardware listing; confirm ECU label and calibration before programming or replacement.",
+      "confidence": "medium",
+      "evidence_summary": "Dimsport's New Trasdata application list explicitly lists the BMW 3 Series E90 325d (204 HP) application with Bosch EDC17CP09. The source does not distinguish transmission-specific ECU revisions or provide an ECU label/part number; treat this as a source-listed family reference and confirm the fitted ECU hardware and software identifiers before use.",
       "sources": [
         {
-          "title": "Bosch Electronic Service — EDC16C9 0281011912",
-          "url": "https://www.bosch-repair-service.com/en/engine-control-unit/bosch/edc16c9-0281011912001/",
-          "source_type": "manufacturer",
+          "title": "Dimsport New Trasdata — Vehicles Supported, Release A/12 (23 January 2012)",
+          "url": "https://www.digi-tec.es/app/download/5791704442/VEHICULOS%2BNEW%2BTRASDATA.pdf",
+          "source_type": "other",
           "accessed_at": "2026-12-17"
         }
       ]
     },
     {
-      "id": "opel-astra-caravan-19cdti-120-edc16c9-0281011912",
+      "id": "bmw-e90-325d-204-edc17cp09-mt",
       "vehicle": {
-        "make_id": "opel",
-        "make": "Opel",
-        "model": "Astra Caravan",
-        "generation": "Astra Caravan (2004)",
-        "year_from": 2004,
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2008)",
+        "year_from": 2008,
         "year_to": 2011,
         "engine_code": null,
-        "engine_label": "1.9L CDTI 6MT FWD (120 HP)",
+        "engine_label": "325d 6MT RWD (204 HP)",
         "fuel_type": "Diesel"
       },
       "ecu": {
         "manufacturer": "Bosch",
-        "family": "EDC16C9",
-        "variant": "EDC16C9",
-        "oem_part_number": "55189923",
-        "manufacturer_part_number": "0281011912",
-        "hardware_number": "0281011912",
+        "family": "EDC17CP09",
+        "variant": "EDC17CP09",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
         "software_number": null
       },
       "match_status": "source-listed",
-      "confidence": "high",
-      "evidence_summary": "Bosch's own Electronic Service catalogue lists Bosch EDC16C9 part 0281011912 and vehicle OE number 55189923 for the Opel Astra Caravan 1.9 CDTI at 88 kW (120 HP). Software/calibration compatibility is not established by this hardware listing; confirm ECU label and calibration before programming or replacement.",
+      "confidence": "medium",
+      "evidence_summary": "Dimsport's New Trasdata application list explicitly lists the BMW 3 Series E90 325d (204 HP) application with Bosch EDC17CP09. The source does not distinguish transmission-specific ECU revisions or provide an ECU label/part number; treat this as a source-listed family reference and confirm the fitted ECU hardware and software identifiers before use.",
       "sources": [
         {
-          "title": "Bosch Electronic Service — EDC16C9 0281011912",
-          "url": "https://www.bosch-repair-service.com/en/engine-control-unit/bosch/edc16c9-0281011912001/",
-          "source_type": "manufacturer",
+          "title": "Dimsport New Trasdata — Vehicles Supported, Release A/12 (23 January 2012)",
+          "url": "https://www.digi-tec.es/app/download/5791704442/VEHICULOS%2BNEW%2BTRASDATA.pdf",
+          "source_type": "other",
           "accessed_at": "2026-12-17"
         }
       ]
     },
     {
-      "id": "opel-astra-caravan-19cdti-150-edc16c9-0281011912",
+      "id": "bmw-e90-330d-231-edc16cp35-at",
       "vehicle": {
-        "make_id": "opel",
-        "make": "Opel",
-        "model": "Astra Caravan",
-        "generation": "Astra Caravan (2004)",
-        "year_from": 2004,
-        "year_to": 2011,
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2005)",
+        "year_from": 2005,
+        "year_to": 2008,
         "engine_code": null,
-        "engine_label": "1.9L CDTI 6MT FWD (150 HP)",
+        "engine_label": "330d 6AT RWD (231 HP)",
         "fuel_type": "Diesel"
       },
       "ecu": {
         "manufacturer": "Bosch",
-        "family": "EDC16C9",
-        "variant": "EDC16C9",
-        "oem_part_number": "55189923",
-        "manufacturer_part_number": "0281011912",
-        "hardware_number": "0281011912",
+        "family": "EDC16CP35",
+        "variant": "EDC16CP35",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
         "software_number": null
       },
       "match_status": "source-listed",
-      "confidence": "high",
-      "evidence_summary": "Bosch's own Electronic Service catalogue lists Bosch EDC16C9 part 0281011912 and vehicle OE number 55189923 for the Opel Astra Caravan 1.9 CDTI at 110 kW (150 HP). Software/calibration compatibility is not established by this hardware listing; confirm ECU label and calibration before programming or replacement.",
+      "confidence": "medium",
+      "evidence_summary": "Dimsport's New Trasdata application list explicitly lists the BMW 3 Series E90 330d (231 HP) application with Bosch EDC16CP35. The source does not distinguish transmission-specific ECU revisions or provide an ECU label/part number; treat this as a source-listed family reference and confirm the fitted ECU hardware and software identifiers before use.",
       "sources": [
         {
-          "title": "Bosch Electronic Service — EDC16C9 0281011912",
-          "url": "https://www.bosch-repair-service.com/en/engine-control-unit/bosch/edc16c9-0281011912001/",
-          "source_type": "manufacturer",
+          "title": "Dimsport New Trasdata — Vehicles Supported, Release A/12 (23 January 2012)",
+          "url": "https://www.digi-tec.es/app/download/5791704442/VEHICULOS%2BNEW%2BTRASDATA.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-e90-330d-231-edc16cp35-mt",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2005)",
+        "year_from": 2005,
+        "year_to": 2008,
+        "engine_code": null,
+        "engine_label": "330d 6MT RWD (231 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16CP35",
+        "variant": "EDC16CP35",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Dimsport's New Trasdata application list explicitly lists the BMW 3 Series E90 330d (231 HP) application with Bosch EDC16CP35. The source does not distinguish transmission-specific ECU revisions or provide an ECU label/part number; treat this as a source-listed family reference and confirm the fitted ECU hardware and software identifiers before use.",
+      "sources": [
+        {
+          "title": "Dimsport New Trasdata — Vehicles Supported, Release A/12 (23 January 2012)",
+          "url": "https://www.digi-tec.es/app/download/5791704442/VEHICULOS%2BNEW%2BTRASDATA.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-e90-330d-245-edc17cp09-at",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2008)",
+        "year_from": 2008,
+        "year_to": 2011,
+        "engine_code": null,
+        "engine_label": "330d 6AT RWD (245 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17CP09",
+        "variant": "EDC17CP09",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Dimsport's New Trasdata application list explicitly lists the BMW 3 Series E90 330d (245 HP) application with Bosch EDC17CP09. The source does not distinguish transmission-specific ECU revisions or provide an ECU label/part number; treat this as a source-listed family reference and confirm the fitted ECU hardware and software identifiers before use.",
+      "sources": [
+        {
+          "title": "Dimsport New Trasdata — Vehicles Supported, Release A/12 (23 January 2012)",
+          "url": "https://www.digi-tec.es/app/download/5791704442/VEHICULOS%2BNEW%2BTRASDATA.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-e90-330d-245-edc17cp09-mt",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2008)",
+        "year_from": 2008,
+        "year_to": 2011,
+        "engine_code": null,
+        "engine_label": "330d 6MT RWD (245 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17CP09",
+        "variant": "EDC17CP09",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Dimsport's New Trasdata application list explicitly lists the BMW 3 Series E90 330d (245 HP) application with Bosch EDC17CP09. The source does not distinguish transmission-specific ECU revisions or provide an ECU label/part number; treat this as a source-listed family reference and confirm the fitted ECU hardware and software identifiers before use.",
+      "sources": [
+        {
+          "title": "Dimsport New Trasdata — Vehicles Supported, Release A/12 (23 January 2012)",
+          "url": "https://www.digi-tec.es/app/download/5791704442/VEHICULOS%2BNEW%2BTRASDATA.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-e90-330d-245-edc17cp09-xdrive",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2008)",
+        "year_from": 2008,
+        "year_to": 2011,
+        "engine_code": null,
+        "engine_label": "330d xDrive 6MT AWD (245 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17CP09",
+        "variant": "EDC17CP09",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Dimsport's New Trasdata application list explicitly lists the BMW 3 Series E90 330d (245 HP) application with Bosch EDC17CP09. The source does not distinguish transmission-specific ECU revisions or provide an ECU label/part number; treat this as a source-listed family reference and confirm the fitted ECU hardware and software identifiers before use.",
+      "sources": [
+        {
+          "title": "Dimsport New Trasdata — Vehicles Supported, Release A/12 (23 January 2012)",
+          "url": "https://www.digi-tec.es/app/download/5791704442/VEHICULOS%2BNEW%2BTRASDATA.pdf",
+          "source_type": "other",
           "accessed_at": "2026-12-17"
         }
       ]
@@ -895,6 +929,74 @@
         {
           "title": "Turmax — KESS/KTAG supported vehicles list, BMW F30 applications",
           "url": "https://www.turmax.com/alientech/files/img_news/ksuite-list_2.41.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-f30-316i-2012-n13b16u0-med17-2-5-6mt",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2012)",
+        "year_from": 2012,
+        "year_to": 2016,
+        "engine_code": "N13B16U0",
+        "engine_label": "316i 6MT RWD (136 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MED17.2.5",
+        "variant": "MED17.2.5",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Viezu’s F30 2012 support list names the 316i 136 HP application, engine N13B16U0 and Bosch MED17.2.5. The source lists both BAT and GMT transmission-coded entries; this record is engine-level and the vehicle ECU label must still be checked.",
+      "sources": [
+        {
+          "title": "Viezu — Alientech supported vehicle list, BMW F30 applications (page 55)",
+          "url": "https://viezu.com/supportedvehiclelist/alientech-supported-vehicles.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-f30-316i-2012-n13b16u0-med17-2-5-8at",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2012)",
+        "year_from": 2012,
+        "year_to": 2016,
+        "engine_code": "N13B16U0",
+        "engine_label": "316i 8AT RWD (136 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MED17.2.5",
+        "variant": "MED17.2.5",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Viezu’s F30 2012 support list names the 316i 136 HP application, engine N13B16U0 and Bosch MED17.2.5. The source lists both BAT and GMT transmission-coded entries; this record is engine-level and the vehicle ECU label must still be checked.",
+      "sources": [
+        {
+          "title": "Viezu — Alientech supported vehicle list, BMW F30 applications (page 55)",
+          "url": "https://viezu.com/supportedvehiclelist/alientech-supported-vehicles.pdf",
           "source_type": "other",
           "accessed_at": "2026-12-17"
         }
@@ -1021,74 +1123,6 @@
       ]
     },
     {
-      "id": "bmw-f30-316i-2012-n13b16u0-med17-2-5-6mt",
-      "vehicle": {
-        "make_id": "bmw",
-        "make": "BMW",
-        "model": "3 Series",
-        "generation": "3 Series Sedan (2012)",
-        "year_from": 2012,
-        "year_to": 2016,
-        "engine_code": "N13B16U0",
-        "engine_label": "316i 6MT RWD (136 HP)",
-        "fuel_type": "Gasoline"
-      },
-      "ecu": {
-        "manufacturer": "Bosch",
-        "family": "MED17.2.5",
-        "variant": "MED17.2.5",
-        "oem_part_number": null,
-        "manufacturer_part_number": null,
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "Viezu’s F30 2012 support list names the 316i 136 HP application, engine N13B16U0 and Bosch MED17.2.5. The source lists both BAT and GMT transmission-coded entries; this record is engine-level and the vehicle ECU label must still be checked.",
-      "sources": [
-        {
-          "title": "Viezu — Alientech supported vehicle list, BMW F30 applications (page 55)",
-          "url": "https://viezu.com/supportedvehiclelist/alientech-supported-vehicles.pdf",
-          "source_type": "other",
-          "accessed_at": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "id": "bmw-f30-316i-2012-n13b16u0-med17-2-5-8at",
-      "vehicle": {
-        "make_id": "bmw",
-        "make": "BMW",
-        "model": "3 Series",
-        "generation": "3 Series Sedan (2012)",
-        "year_from": 2012,
-        "year_to": 2016,
-        "engine_code": "N13B16U0",
-        "engine_label": "316i 8AT RWD (136 HP)",
-        "fuel_type": "Gasoline"
-      },
-      "ecu": {
-        "manufacturer": "Bosch",
-        "family": "MED17.2.5",
-        "variant": "MED17.2.5",
-        "oem_part_number": null,
-        "manufacturer_part_number": null,
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "Viezu’s F30 2012 support list names the 316i 136 HP application, engine N13B16U0 and Bosch MED17.2.5. The source lists both BAT and GMT transmission-coded entries; this record is engine-level and the vehicle ECU label must still be checked.",
-      "sources": [
-        {
-          "title": "Viezu — Alientech supported vehicle list, BMW F30 applications (page 55)",
-          "url": "https://viezu.com/supportedvehiclelist/alientech-supported-vehicles.pdf",
-          "source_type": "other",
-          "accessed_at": "2026-12-17"
-        }
-      ]
-    },
-    {
       "id": "bmw-f30-320i-2012-n20b20-mevd17-2-4-6mt",
       "vehicle": {
         "make_id": "bmw",
@@ -1099,6 +1133,40 @@
         "year_to": 2016,
         "engine_code": "N20B20",
         "engine_label": "320i 6MT RWD (184 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MEVD17.2.4",
+        "variant": "MEVD17.2.4",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The KESS support list identifies the 2012 BMW F30 320i 184 HP with N20B20 and Bosch MEVD17.2.4. The source does not split this application by gearbox; confirm the ECU identification on the vehicle.",
+      "sources": [
+        {
+          "title": "KESS/KTAG supported vehicle list — BMW F30 320i (2012)",
+          "url": "https://www.scribd.com/document/348189494/ksuite-list-pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-f30-320i-2012-n20b20-mevd17-2-4-8at",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2012)",
+        "year_from": 2012,
+        "year_to": 2016,
+        "engine_code": "N20B20",
+        "engine_label": "320i 8AT RWD (184 HP)",
         "fuel_type": "Gasoline"
       },
       "ecu": {
@@ -1147,40 +1215,6 @@
       "match_status": "source-listed",
       "confidence": "medium",
       "evidence_summary": "The KESS support list identifies the 2012 BMW F30 320i 184 HP with N20B20 and Bosch MEVD17.2.9. The source does not split this application by gearbox; confirm the ECU identification on the vehicle.",
-      "sources": [
-        {
-          "title": "KESS/KTAG supported vehicle list — BMW F30 320i (2012)",
-          "url": "https://www.scribd.com/document/348189494/ksuite-list-pdf",
-          "source_type": "other",
-          "accessed_at": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "id": "bmw-f30-320i-2012-n20b20-mevd17-2-4-8at",
-      "vehicle": {
-        "make_id": "bmw",
-        "make": "BMW",
-        "model": "3 Series",
-        "generation": "3 Series Sedan (2012)",
-        "year_from": 2012,
-        "year_to": 2016,
-        "engine_code": "N20B20",
-        "engine_label": "320i 8AT RWD (184 HP)",
-        "fuel_type": "Gasoline"
-      },
-      "ecu": {
-        "manufacturer": "Bosch",
-        "family": "MEVD17.2.4",
-        "variant": "MEVD17.2.4",
-        "oem_part_number": null,
-        "manufacturer_part_number": null,
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "The KESS support list identifies the 2012 BMW F30 320i 184 HP with N20B20 and Bosch MEVD17.2.4. The source does not split this application by gearbox; confirm the ECU identification on the vehicle.",
       "sources": [
         {
           "title": "KESS/KTAG supported vehicle list — BMW F30 320i (2012)",
@@ -1333,46 +1367,6 @@
       ]
     },
     {
-      "id": "mb-cw204-200cgi-2007-sim271ke2",
-      "vehicle": {
-        "make_id": "mercedes-benz",
-        "make": "Mercedes-Benz",
-        "model": "MERCEDES BENZ C-Klasse and predecessors",
-        "generation": "MERCEDES BENZ C-Klasse and predecessors (2007)",
-        "year_from": 2007,
-        "year_to": 2011,
-        "engine_code": "M271.820",
-        "engine_label": "200 CGI 5AT RWD (184 HP)",
-        "fuel_type": "Gasoline"
-      },
-      "ecu": {
-        "manufacturer": "Siemens",
-        "family": "SIM271KE2.0",
-        "variant": "SIM271KE2.0",
-        "oem_part_number": null,
-        "manufacturer_part_number": null,
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "The W204 ECU support list identifies C 200 CGI with Siemens SIM271KE2.0 (FID 213) as an alternative ECU. Confirm the actual ECU manufacturer and label before treating this as the fitted unit.",
-      "sources": [
-        {
-          "title": "BitBox vehicle ECU support list — Mercedes C-Class W204",
-          "url": "https://www.mk3.com/uploads/files/products/product/MK22875/bitbox-carList-2024-04-24.pdf",
-          "source_type": "other",
-          "accessed_at": "2026-12-17"
-        },
-        {
-          "title": "FC200 ECU support list — Mercedes C-Class W204 engine/ECU table",
-          "url": "https://www.key4.com/uploads/files/products/key_programming_devices/PD-CGD-FC200/gallery/ECU_Support_list-FC200.pdf",
-          "source_type": "other",
-          "accessed_at": "2026-12-17"
-        }
-      ]
-    },
-    {
       "id": "mb-cw204-200cgi-2007-sim271de2-mt",
       "vehicle": {
         "make_id": "mercedes-benz",
@@ -1397,6 +1391,46 @@
       "match_status": "source-listed",
       "confidence": "medium",
       "evidence_summary": "The W204 ECU support list identifies C 200 CGI with Continental SIM271DE2.0 (FID 209). The catalogue's manual variant is a matching C 200 CGI engine application; gearbox does not independently identify which ECU hardware is fitted.",
+      "sources": [
+        {
+          "title": "BitBox vehicle ECU support list — Mercedes C-Class W204",
+          "url": "https://www.mk3.com/uploads/files/products/product/MK22875/bitbox-carList-2024-04-24.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "FC200 ECU support list — Mercedes C-Class W204 engine/ECU table",
+          "url": "https://www.key4.com/uploads/files/products/key_programming_devices/PD-CGD-FC200/gallery/ECU_Support_list-FC200.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "mb-cw204-200cgi-2007-sim271ke2",
+      "vehicle": {
+        "make_id": "mercedes-benz",
+        "make": "Mercedes-Benz",
+        "model": "MERCEDES BENZ C-Klasse and predecessors",
+        "generation": "MERCEDES BENZ C-Klasse and predecessors (2007)",
+        "year_from": 2007,
+        "year_to": 2011,
+        "engine_code": "M271.820",
+        "engine_label": "200 CGI 5AT RWD (184 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Siemens",
+        "family": "SIM271KE2.0",
+        "variant": "SIM271KE2.0",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The W204 ECU support list identifies C 200 CGI with Siemens SIM271KE2.0 (FID 213) as an alternative ECU. Confirm the actual ECU manufacturer and label before treating this as the fitted unit.",
       "sources": [
         {
           "title": "BitBox vehicle ECU support list — Mercedes C-Class W204",
@@ -1499,273 +1533,545 @@
       ]
     },
     {
-      "id": "bmw-e90-320i-150-n46b20b-me9-2-6at",
+      "id": "opel-astra-caravan-19cdti-100-edc16c9-0281011912",
       "vehicle": {
-        "make_id": "bmw",
-        "make": "BMW",
-        "model": "3 Series",
-        "generation": "3 Series Sedan (2005)",
-        "year_from": 2005,
-        "year_to": 2008,
-        "engine_code": "N46B20B",
-        "engine_label": "320i 6AT RWD (150 HP)",
-        "fuel_type": "Gasoline"
-      },
-      "ecu": {
-        "manufacturer": "Bosch",
-        "family": "ME9.2",
-        "variant": "ME9.2",
-        "oem_part_number": null,
-        "manufacturer_part_number": null,
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "The E90 support list identifies the 150 hp 320i with N46B20B and Bosch ME9.2. The catalogue row matches the E90 320i 150 hp automatic variant; verify the ECU label because the same engine is also listed with MEV17.2.1.",
-      "sources": [
-        {
-          "title": "AutoEVParts — BMW E90 ECU support list",
-          "url": "https://autoevparts.com/wp-content/uploads/2025/06/Vehicle_list-2024-07-04-1.pdf",
-          "source_type": "other",
-          "accessed_at": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "id": "bmw-e90-320i-150-n46b20b-mev17-2-1-6at",
-      "vehicle": {
-        "make_id": "bmw",
-        "make": "BMW",
-        "model": "3 Series",
-        "generation": "3 Series Sedan (2005)",
-        "year_from": 2005,
-        "year_to": 2008,
-        "engine_code": "N46B20B",
-        "engine_label": "320i 6AT RWD (150 HP)",
-        "fuel_type": "Gasoline"
-      },
-      "ecu": {
-        "manufacturer": "Bosch",
-        "family": "MEV17.2.1",
-        "variant": "MEV17.2.1",
-        "oem_part_number": null,
-        "manufacturer_part_number": null,
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "The E90 support list identifies the 150 hp 320i with N46B20B and Bosch MEV17.2.1 as an alternative ECU. Confirm the fitted hardware from the ECU label.",
-      "sources": [
-        {
-          "title": "AutoEVParts — BMW E90 ECU support list",
-          "url": "https://autoevparts.com/wp-content/uploads/2025/06/Vehicle_list-2024-07-04-1.pdf",
-          "source_type": "other",
-          "accessed_at": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "id": "bmw-e90-320i-150-n46b20b-me9-2-6mt",
-      "vehicle": {
-        "make_id": "bmw",
-        "make": "BMW",
-        "model": "3 Series",
-        "generation": "3 Series Sedan (2005)",
-        "year_from": 2005,
-        "year_to": 2008,
-        "engine_code": "N46B20B",
-        "engine_label": "320i 6MT RWD (150 HP)",
-        "fuel_type": "Gasoline"
-      },
-      "ecu": {
-        "manufacturer": "Bosch",
-        "family": "ME9.2",
-        "variant": "ME9.2",
-        "oem_part_number": null,
-        "manufacturer_part_number": null,
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "The E90 support list identifies the 150 hp 320i with N46B20B and Bosch ME9.2. The catalogue row matches the E90 320i 150 hp manual variant; verify the ECU label because the same engine is also listed with MEV17.2.1.",
-      "sources": [
-        {
-          "title": "AutoEVParts — BMW E90 ECU support list",
-          "url": "https://autoevparts.com/wp-content/uploads/2025/06/Vehicle_list-2024-07-04-1.pdf",
-          "source_type": "other",
-          "accessed_at": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "id": "bmw-e90-320i-150-n46b20b-mev17-2-1-6mt",
-      "vehicle": {
-        "make_id": "bmw",
-        "make": "BMW",
-        "model": "3 Series",
-        "generation": "3 Series Sedan (2005)",
-        "year_from": 2005,
-        "year_to": 2008,
-        "engine_code": "N46B20B",
-        "engine_label": "320i 6MT RWD (150 HP)",
-        "fuel_type": "Gasoline"
-      },
-      "ecu": {
-        "manufacturer": "Bosch",
-        "family": "MEV17.2.1",
-        "variant": "MEV17.2.1",
-        "oem_part_number": null,
-        "manufacturer_part_number": null,
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "The E90 support list identifies the 150 hp 320i with N46B20B and Bosch MEV17.2.1 as an alternative ECU. Confirm the fitted hardware from the ECU label.",
-      "sources": [
-        {
-          "title": "AutoEVParts — BMW E90 ECU support list",
-          "url": "https://autoevparts.com/wp-content/uploads/2025/06/Vehicle_list-2024-07-04-1.pdf",
-          "source_type": "other",
-          "accessed_at": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "id": "bmw-e90-320i-170-n43b20a-msd81-6at",
-      "vehicle": {
-        "make_id": "bmw",
-        "make": "BMW",
-        "model": "3 Series",
-        "generation": "3 Series Sedan (2005)",
-        "year_from": 2005,
-        "year_to": 2008,
-        "engine_code": "N43B20A",
-        "engine_label": "320i 6AT RWD (170 HP)",
-        "fuel_type": "Gasoline"
-      },
-      "ecu": {
-        "manufacturer": "Continental/Siemens",
-        "family": "MSD81",
-        "variant": "MSD81",
-        "oem_part_number": null,
-        "manufacturer_part_number": null,
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "The E90 support list identifies the 170 hp 320i with N43B20A and Continental/Siemens MSD81. The catalogue row matches the 170 hp automatic variant.",
-      "sources": [
-        {
-          "title": "AutoEVParts — BMW E90 ECU support list",
-          "url": "https://autoevparts.com/wp-content/uploads/2025/06/Vehicle_list-2024-07-04-1.pdf",
-          "source_type": "other",
-          "accessed_at": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "id": "bmw-e90-320i-170-n43b20a-msd81-6mt",
-      "vehicle": {
-        "make_id": "bmw",
-        "make": "BMW",
-        "model": "3 Series",
-        "generation": "3 Series Sedan (2005)",
-        "year_from": 2005,
-        "year_to": 2008,
-        "engine_code": "N43B20A",
-        "engine_label": "320i 6MT RWD (170 HP)",
-        "fuel_type": "Gasoline"
-      },
-      "ecu": {
-        "manufacturer": "Continental/Siemens",
-        "family": "MSD81",
-        "variant": "MSD81",
-        "oem_part_number": null,
-        "manufacturer_part_number": null,
-        "hardware_number": null,
-        "software_number": null
-      },
-      "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "The E90 support list identifies the 170 hp 320i with N43B20A and Continental/Siemens MSD81. The catalogue row matches the 170 hp manual variant.",
-      "sources": [
-        {
-          "title": "AutoEVParts — BMW E90 ECU support list",
-          "url": "https://autoevparts.com/wp-content/uploads/2025/06/Vehicle_list-2024-07-04-1.pdf",
-          "source_type": "other",
-          "accessed_at": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "id": "bmw-e90-320d-163-m47d20d2-edc16c35-6mt",
-      "vehicle": {
-        "make_id": "bmw",
-        "make": "BMW",
-        "model": "3 Series",
-        "generation": "3 Series Sedan (2005)",
-        "year_from": 2005,
-        "year_to": 2008,
-        "engine_code": "M47D20D2",
-        "engine_label": "320d 6MT RWD (163 HP)",
+        "make_id": "opel",
+        "make": "Opel",
+        "model": "Astra Caravan",
+        "generation": "Astra Caravan (2004)",
+        "year_from": 2004,
+        "year_to": 2011,
+        "engine_code": null,
+        "engine_label": "1.9L CDTI 6MT FWD (100 HP)",
         "fuel_type": "Diesel"
       },
       "ecu": {
         "manufacturer": "Bosch",
-        "family": "EDC16C35",
-        "variant": "EDC16C35",
-        "oem_part_number": null,
-        "manufacturer_part_number": null,
-        "hardware_number": null,
+        "family": "EDC16C9",
+        "variant": "EDC16C9",
+        "oem_part_number": "55189923",
+        "manufacturer_part_number": "0281011912",
+        "hardware_number": "0281011912",
         "software_number": null
       },
       "match_status": "source-listed",
-      "confidence": "medium",
-      "evidence_summary": "Alientech's E90 compatibility table lists the 2005–2006 320d 6MT, M47D20D2, 163 hp with Bosch EDC16C35. This is matched only to the catalogue's 163 hp manual E90 variant.",
+      "confidence": "high",
+      "evidence_summary": "Bosch's own Electronic Service catalogue lists Bosch EDC16C9 part 0281011912 and vehicle OE number 55189923 for the Opel Astra Caravan 1.9 CDTI at 74 kW (100 HP). Software/calibration compatibility is not established by this hardware listing; confirm ECU label and calibration before programming or replacement.",
       "sources": [
         {
-          "title": "Alientech Powergate3+ compatibility list — BMW E90 320d",
-          "url": "https://www.alientech-tools.com/docs/powergate3_list.pdf",
-          "source_type": "other",
+          "title": "Bosch Electronic Service — EDC16C9 0281011912",
+          "url": "https://www.bosch-repair-service.com/en/engine-control-unit/bosch/edc16c9-0281011912001/",
+          "source_type": "manufacturer",
           "accessed_at": "2026-12-17"
         }
       ]
     },
     {
-      "id": "bmw-e90-320d-177-n47d2000-edc17cp02-6mt",
+      "id": "opel-astra-caravan-19cdti-120-edc16c9-0281011912",
       "vehicle": {
-        "make_id": "bmw",
-        "make": "BMW",
-        "model": "3 Series",
-        "generation": "3 Series Sedan (2005)",
-        "year_from": 2005,
-        "year_to": 2008,
-        "engine_code": "N47D2000",
-        "engine_label": "320d 6MT RWD (177 HP)",
+        "make_id": "opel",
+        "make": "Opel",
+        "model": "Astra Caravan",
+        "generation": "Astra Caravan (2004)",
+        "year_from": 2004,
+        "year_to": 2011,
+        "engine_code": null,
+        "engine_label": "1.9L CDTI 6MT FWD (120 HP)",
         "fuel_type": "Diesel"
       },
       "ecu": {
         "manufacturer": "Bosch",
-        "family": "EDC17CP02",
-        "variant": "EDC17CP02",
-        "oem_part_number": null,
-        "manufacturer_part_number": null,
+        "family": "EDC16C9",
+        "variant": "EDC16C9",
+        "oem_part_number": "55189923",
+        "manufacturer_part_number": "0281011912",
+        "hardware_number": "0281011912",
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "high",
+      "evidence_summary": "Bosch's own Electronic Service catalogue lists Bosch EDC16C9 part 0281011912 and vehicle OE number 55189923 for the Opel Astra Caravan 1.9 CDTI at 88 kW (120 HP). Software/calibration compatibility is not established by this hardware listing; confirm ECU label and calibration before programming or replacement.",
+      "sources": [
+        {
+          "title": "Bosch Electronic Service — EDC16C9 0281011912",
+          "url": "https://www.bosch-repair-service.com/en/engine-control-unit/bosch/edc16c9-0281011912001/",
+          "source_type": "manufacturer",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "opel-astra-caravan-19cdti-150-edc16c9-0281011912",
+      "vehicle": {
+        "make_id": "opel",
+        "make": "Opel",
+        "model": "Astra Caravan",
+        "generation": "Astra Caravan (2004)",
+        "year_from": 2004,
+        "year_to": 2011,
+        "engine_code": null,
+        "engine_label": "1.9L CDTI 6MT FWD (150 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16C9",
+        "variant": "EDC16C9",
+        "oem_part_number": "55189923",
+        "manufacturer_part_number": "0281011912",
+        "hardware_number": "0281011912",
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "high",
+      "evidence_summary": "Bosch's own Electronic Service catalogue lists Bosch EDC16C9 part 0281011912 and vehicle OE number 55189923 for the Opel Astra Caravan 1.9 CDTI at 110 kW (150 HP). Software/calibration compatibility is not established by this hardware listing; confirm ECU label and calibration before programming or replacement.",
+      "sources": [
+        {
+          "title": "Bosch Electronic Service — EDC16C9 0281011912",
+          "url": "https://www.bosch-repair-service.com/en/engine-control-unit/bosch/edc16c9-0281011912001/",
+          "source_type": "manufacturer",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "opel-astra-h-19cdti-100-edc16c9-0281011912",
+      "vehicle": {
+        "make_id": "opel",
+        "make": "Opel",
+        "model": "Astra",
+        "generation": "Astra 5 Doors (2004)",
+        "year_from": 2004,
+        "year_to": 2007,
+        "engine_code": null,
+        "engine_label": "1.9L CDTI 6MT FWD (100 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16C9",
+        "variant": "EDC16C9",
+        "oem_part_number": "55189923",
+        "manufacturer_part_number": "0281011912",
+        "hardware_number": "0281011912",
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "high",
+      "evidence_summary": "Bosch's own Electronic Service catalogue lists Bosch EDC16C9 part 0281011912 and vehicle OE number 55189923 for the Opel/Vauxhall Astra H 1.9 CDTI at 74 kW (100 HP). Software/calibration compatibility is not established by this hardware listing; confirm the ECU label and calibration before programming or replacement.",
+      "sources": [
+        {
+          "title": "Bosch Electronic Service — EDC16C9 0281011912",
+          "url": "https://www.bosch-repair-service.com/en/engine-control-unit/bosch/edc16c9-0281011912001/",
+          "source_type": "manufacturer",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "opel-astra-h-19cdti-120-edc16c9-0281011912",
+      "vehicle": {
+        "make_id": "opel",
+        "make": "Opel",
+        "model": "Astra",
+        "generation": "Astra 5 Doors (2004)",
+        "year_from": 2004,
+        "year_to": 2007,
+        "engine_code": null,
+        "engine_label": "1.9L CDTI 6MT FWD (120 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16C9",
+        "variant": "EDC16C9",
+        "oem_part_number": "55189923",
+        "manufacturer_part_number": "0281011912",
+        "hardware_number": "0281011912",
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "high",
+      "evidence_summary": "Bosch's own Electronic Service catalogue lists Bosch EDC16C9 part 0281011912 and vehicle OE number 55189923 for the Opel/Vauxhall Astra H 1.9 CDTI at 88 kW (120 HP). Software/calibration compatibility is not established by this hardware listing; confirm the ECU label and calibration before programming or replacement.",
+      "sources": [
+        {
+          "title": "Bosch Electronic Service — EDC16C9 0281011912",
+          "url": "https://www.bosch-repair-service.com/en/engine-control-unit/bosch/edc16c9-0281011912001/",
+          "source_type": "manufacturer",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "opel-astra-h-19cdti-150-edc16c9-0281011912",
+      "vehicle": {
+        "make_id": "opel",
+        "make": "Opel",
+        "model": "Astra",
+        "generation": "Astra 5 Doors (2004)",
+        "year_from": 2004,
+        "year_to": 2007,
+        "engine_code": null,
+        "engine_label": "1.9L CDTI FWD (150 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16C9",
+        "variant": "EDC16C9",
+        "oem_part_number": "55189923",
+        "manufacturer_part_number": "0281011912",
+        "hardware_number": "0281011912",
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "high",
+      "evidence_summary": "Bosch's own Electronic Service catalogue lists Bosch EDC16C9 part 0281011912 and vehicle OE number 55189923 for the Opel/Vauxhall Astra H 1.9 CDTI at 110 kW (150 HP). Software/calibration compatibility is not established by this hardware listing; confirm the ECU label and calibration before programming or replacement.",
+      "sources": [
+        {
+          "title": "Bosch Electronic Service — EDC16C9 0281011912",
+          "url": "https://www.bosch-repair-service.com/en/engine-control-unit/bosch/edc16c9-0281011912001/",
+          "source_type": "manufacturer",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "seat-toledo-bkd-0281011909",
+      "vehicle": {
+        "make_id": "seat",
+        "make": "SEAT",
+        "model": "Toledo",
+        "generation": "Toledo (2004)",
+        "year_from": 2004,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016FH",
+        "manufacturer_part_number": "0281011909",
         "hardware_number": null,
         "software_number": null
       },
       "match_status": "source-listed",
       "confidence": "medium",
-      "evidence_summary": "Alientech's E90 compatibility table lists the 2007 320d 6MT, N47D2000, 177 hp with Bosch EDC17CP02. This is matched only to the catalogue's 177 hp manual E90 variant.",
+      "evidence_summary": "ATC Drivetrain lists the Toledo 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
       "sources": [
         {
-          "title": "Alientech Powergate3+ compatibility list — BMW E90 320d",
-          "url": "https://www.alientech-tools.com/docs/powergate3_list.pdf",
-          "source_type": "other",
+          "title": "ATC Drivetrain — SEAT Toledo Diesel ECU",
+          "url": "https://atcdrivetrain.co.uk/c/seat-toledo-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "seat-toledo-bkd-0281011950",
+      "vehicle": {
+        "make_id": "seat",
+        "make": "SEAT",
+        "model": "Toledo",
+        "generation": "Toledo (2004)",
+        "year_from": 2004,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016EG",
+        "manufacturer_part_number": "0281011950",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists the Toledo 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — SEAT Toledo Diesel ECU",
+          "url": "https://atcdrivetrain.co.uk/c/seat-toledo-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "seat-toledo-bkd-0281012278",
+      "vehicle": {
+        "make_id": "seat",
+        "make": "SEAT",
+        "model": "Toledo",
+        "generation": "Toledo (2004)",
+        "year_from": 2004,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016HM",
+        "manufacturer_part_number": "0281012278",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists the Toledo 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — SEAT Toledo Diesel ECU",
+          "url": "https://atcdrivetrain.co.uk/c/seat-toledo-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "seat-toledo-bkd-0281012290",
+      "vehicle": {
+        "make_id": "seat",
+        "make": "SEAT",
+        "model": "Toledo",
+        "generation": "Toledo (2004)",
+        "year_from": 2004,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016HD",
+        "manufacturer_part_number": "0281012290",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists the Toledo 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — SEAT Toledo Diesel ECU",
+          "url": "https://atcdrivetrain.co.uk/c/seat-toledo-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "seat-toledo-bkd-0281012291",
+      "vehicle": {
+        "make_id": "seat",
+        "make": "SEAT",
+        "model": "Toledo",
+        "generation": "Toledo (2004)",
+        "year_from": 2004,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016HE",
+        "manufacturer_part_number": "0281012291",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists the Toledo 2.0-litre TDI BKD application with Bosch EDC16U1 and this Bosch/OE reference pair. This is a source-listed application, not proof of interchangeability or a universal fitment across all model years.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — SEAT Toledo Diesel ECU",
+          "url": "https://atcdrivetrain.co.uk/c/seat-toledo-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "vauxhall-astra-h-19cdti-120-edc16c9-0281011912",
+      "vehicle": {
+        "make_id": "vauxhall",
+        "make": "Vauxhall",
+        "model": "Astra",
+        "generation": "Astra Hatchback (2004)",
+        "year_from": 2004,
+        "year_to": 2009,
+        "engine_code": null,
+        "engine_label": "1.9L CDTi 6MT FWD (120 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16C9",
+        "variant": "EDC16C9",
+        "oem_part_number": "55189923",
+        "manufacturer_part_number": "0281011912",
+        "hardware_number": "0281011912",
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "high",
+      "evidence_summary": "Bosch's own Electronic Service catalogue lists Bosch EDC16C9 part 0281011912 and vehicle OE number 55189923 for the Vauxhall Astra H 1.9 CDTI at 88 kW (120 HP). Software/calibration compatibility is not established by this hardware listing; confirm the ECU label and calibration before programming or replacement.",
+      "sources": [
+        {
+          "title": "Bosch Electronic Service — EDC16C9 0281011912",
+          "url": "https://www.bosch-repair-service.com/en/engine-control-unit/bosch/edc16c9-0281011912001/",
+          "source_type": "manufacturer",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "vw-golf5-bkd-edc16u1-0281011672",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Golf",
+        "generation": "Golf 5 Doors (2003)",
+        "year_from": 2003,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016AP",
+        "manufacturer_part_number": "0281011672",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists this Golf 2.0-litre TDI BKD application with Bosch EDC16U1 and the corresponding Bosch/OE reference. This is a source-listed application, not proof that every BKD vehicle or replacement ECU is interchangeable.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — VW Golf Diesel ECU",
+          "url": "https://www.atcdrivetrain.co.uk/c/vw-golf-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "vw-golf5-bkd-edc16u1-0281011843",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Golf",
+        "generation": "Golf 5 Doors (2003)",
+        "year_from": 2003,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016ET",
+        "manufacturer_part_number": "0281011843",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists this Golf 2.0-litre TDI BKD application with Bosch EDC16U1 and the corresponding Bosch/OE reference. This is a source-listed application, not proof that every BKD vehicle or replacement ECU is interchangeable.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — VW Golf Diesel ECU",
+          "url": "https://www.atcdrivetrain.co.uk/c/vw-golf-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "vw-golf5-bkd-edc16u1-0281011956",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Golf",
+        "generation": "Golf 5 Doors (2003)",
+        "year_from": 2003,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016DN",
+        "manufacturer_part_number": "0281012077",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists this Golf 2.0-litre TDI BKD application with Bosch EDC16U1 and the corresponding Bosch/OE reference (0281012077 / 03G906016DN). This is a source-listed application, not proof that every BKD vehicle or replacement ECU is interchangeable.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — VW Golf Diesel ECU",
+          "url": "https://www.atcdrivetrain.co.uk/c/vw-golf-diesel-ecu",
+          "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "vw-golf5-bkd-edc16u1-0281012253",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Golf",
+        "generation": "Golf 5 Doors (2003)",
+        "year_from": 2003,
+        "year_to": null,
+        "engine_code": "BKD",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U1",
+        "variant": "EDC16U1",
+        "oem_part_number": "03G906016HJ",
+        "manufacturer_part_number": "0281012253",
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ATC Drivetrain lists this Golf 2.0-litre TDI BKD application with Bosch EDC16U1 and the corresponding Bosch/OE reference. This is a source-listed application, not proof that every BKD vehicle or replacement ECU is interchangeable.",
+      "sources": [
+        {
+          "title": "ATC Drivetrain — VW Golf Diesel ECU",
+          "url": "https://www.atcdrivetrain.co.uk/c/vw-golf-diesel-ecu",
+          "source_type": "reputable_repair_reference",
           "accessed_at": "2026-12-17"
         }
       ]
