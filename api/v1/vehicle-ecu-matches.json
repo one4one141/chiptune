@@ -7148,7 +7148,8 @@
         "year_to": 2020,
         "engine_code": null,
         "engine_label": "2.0 TDI (150 HP)",
-        "fuel_type": "Diesel"
+        "fuel_type": "Diesel",
+        "make_id": "koda"
       },
       "ecu": {
         "manufacturer": "Bosch",
