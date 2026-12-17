@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-17",
+  "data_status": "starter-seed",
+  "count": 0,
+  "makes": [],
+  "note": "This starter endpoint is ready for licensed dataset import. Do not treat an empty list as complete vehicle coverage."
+}
