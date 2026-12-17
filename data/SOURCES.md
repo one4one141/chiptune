@@ -22,3 +22,14 @@
 - `verified`: checked against an additional reliable reference
 - `community-submitted`: submitted by a user, not independently confirmed
 - `estimated`: calculated or inferred; never displayed as confirmed tuning data
+
+
+## ECU family reference sources
+The initial ECU family index is a curated family-level reference, not a vehicle-fitment database. It does not copy proprietary ECU file libraries or claim that a family name proves compatibility. Sources used for the family names and broad classifications:
+- ECU Tune Files technical wiki — https://www.ecutunefiles.com/en/ecu-families
+- ECU Pinouts Bosch reference — https://ecupinouts.com/en/bosch-pinouts/
+- ECU Pinouts Continental reference — https://ecupinouts.com/en/continental-pinouts/
+- AXION Automotive ECU identification guide — https://axionautomotive.co.uk/repair-guides/bosch-edc17-md1-mg1-continental-sid-simos-and-delphi-dcm-identify-your-ecu/
+- DENSO Engine ECU product information — https://www.denso.com/global/en/products/lineup/pick-up/e-ecu/
+
+For exact identification, collect the full ECU label, ECU and vehicle OEM part numbers, hardware number and software/calibration ID. Do not infer vehicle compatibility, file interchangeability or programming method from the family name alone.
