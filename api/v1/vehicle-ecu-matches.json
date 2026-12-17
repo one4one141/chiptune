@@ -7942,6 +7942,111 @@
         }
       ],
       "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/vauxhall/combo-2012-2017/diesel/1-6-cdti-105-bhp-2012-2017-ECU-remap-chiptuning/stage-1"
+    },
+    {
+      "id": "uk-citroen-dispatch-2019-26-15bluehdi-118-md1cs003-ecu",
+      "vehicle": {
+        "make_id": "citro-n",
+        "make": "Citroën",
+        "model": "Dispatch",
+        "generation": "Dispatch III",
+        "year_from": 2019,
+        "year_to": 2026,
+        "engine_code": null,
+        "engine_label": null,
+        "fuel_type": "1.5 BlueHDi (118 HP)"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MD1",
+        "variant": "MD1CS003",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "https://www.celtictuning.co.uk/services/performance-stats/citroen/dispatch-2019/diesel/1-5-bluehdi-118-bhp-2019-ECU-remap-chiptuning/stage-1",
+      "sources": [
+        {
+          "title": 118,
+          "url": "Celtic Tuning UK — Dispatch 1.5 BlueHDi 118",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/citroen/dispatch-2019/diesel/1-5-bluehdi-118-bhp-2019-ECU-remap-chiptuning/stage-1"
+    },
+    {
+      "id": "uk-peugeot-expert-2018-26-15bluehdi-118-md1cs003-ecu",
+      "vehicle": {
+        "make_id": "peugeot",
+        "make": "Peugeot",
+        "model": "Expert",
+        "generation": "Expert III",
+        "year_from": 2018,
+        "year_to": 2026,
+        "engine_code": null,
+        "engine_label": null,
+        "fuel_type": "1.5 BlueHDi (118 HP)"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MD1",
+        "variant": "MD1CS003",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "https://www.celtictuning.co.uk/services/performance-stats/peugeot/expert-2016/diesel/1-5-bluehdi-118-bhp-2018-ECU-remap-chiptuning/stage-1",
+      "sources": [
+        {
+          "title": 118,
+          "url": "Celtic Tuning UK — Expert 1.5 BlueHDi 118",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/peugeot/expert-2016/diesel/1-5-bluehdi-118-bhp-2018-ECU-remap-chiptuning/stage-1"
+    },
+    {
+      "id": "uk-renault-trafic-2016-19-16dci-biturbo-125-edc17c84-ecu",
+      "vehicle": {
+        "make_id": "renault",
+        "make": "Renault",
+        "model": "Trafic",
+        "generation": "Trafic III X82",
+        "year_from": 2016,
+        "year_to": 2019,
+        "engine_code": null,
+        "engine_label": null,
+        "fuel_type": "1.6 dCi Bi-Turbo (125 HP)"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C84",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "https://www.celtictuning.co.uk/services/performance-stats/renault/traffic-2014/diesel/1-6-dci-bi-turbo-eu6-125-bhp-2016-ECU-remap-chiptuning/stage-2",
+      "sources": [
+        {
+          "title": 125,
+          "url": "Celtic Tuning UK — Trafic 1.6 dCi Bi-Turbo 125",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/renault/traffic-2014/diesel/1-6-dci-bi-turbo-eu6-125-bhp-2016-ECU-remap-chiptuning/stage-2"
     }
   ]
 }
