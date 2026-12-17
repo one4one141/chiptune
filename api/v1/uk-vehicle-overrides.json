@@ -5495,6 +5495,143 @@
         "retrieved_at": "2026-12-17",
         "verification_status": "source-listed"
       }
+    },
+    {
+      "id": "uk-skoda-octavia-5e-2013-20-20tdi-150-edc17c64",
+      "kind": "car",
+      "make": "Škoda",
+      "model": "Octavia",
+      "generation": "Octavia III (5E)",
+      "year_from": 2013,
+      "year_to": 2020,
+      "body_type": "Passenger car",
+      "engine_code": null,
+      "engine_label": "2.0 TDI (150 HP)",
+      "fuel_type": "Diesel",
+      "displacement_cc": 1968,
+      "cylinders": null,
+      "power_hp": 150,
+      "torque_nm": null,
+      "transmission": null,
+      "drivetrain": null,
+      "stock_specs": {
+        "zero_to_100_s": null,
+        "top_speed_kmh": null,
+        "fuel_economy_combined_l100": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null,
+        "curb_weight_kg": null
+      },
+      "tuning": {
+        "stage1_hp": null,
+        "stage1_nm": null,
+        "stage2_hp": null,
+        "stage2_nm": null,
+        "status": "not-yet-sourced"
+      },
+      "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
+      "market_scope": "UK Celtic Tuning listing identifies Octavia 5E 2.0 TDI 150 hp, 1968 cc, Bosch EDC17C64.",
+      "provenance": {
+        "source_name": "Celtic Tuning UK — Octavia 5E 2.0 TDI 150",
+        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/skoda/octavia-5e-2013-2020/diesel/2-0-tdi-150-bhp-2013-ECU-remap-chiptuning/stage-1",
+        "source_license": "Reference summaries only; no proprietary files copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "uk-seat-leon-5f-2013-20-20tdi-150-edc17c64",
+      "kind": "car",
+      "make_id": "seat",
+      "make": "SEAT",
+      "model": "Leon",
+      "generation": "Leon III (5F)",
+      "year_from": 2013,
+      "year_to": 2020,
+      "body_type": "Passenger car",
+      "engine_code": null,
+      "engine_label": "2.0 TDI (150 HP)",
+      "fuel_type": "Diesel",
+      "displacement_cc": 1968,
+      "cylinders": null,
+      "power_hp": 150,
+      "torque_nm": null,
+      "transmission": null,
+      "drivetrain": null,
+      "stock_specs": {
+        "zero_to_100_s": null,
+        "top_speed_kmh": null,
+        "fuel_economy_combined_l100": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null,
+        "curb_weight_kg": null
+      },
+      "tuning": {
+        "stage1_hp": null,
+        "stage1_nm": null,
+        "stage2_hp": null,
+        "stage2_nm": null,
+        "status": "not-yet-sourced"
+      },
+      "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
+      "market_scope": "UK Celtic Tuning listing identifies Leon 5F 2.0 TDI 150 hp, 1968 cc, Bosch EDC17C64.",
+      "provenance": {
+        "source_name": "Celtic Tuning UK — Leon 5F 2.0 TDI 150",
+        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/seat/leon-5f-2017-2020/diesel/2-0-tdi-150-bhp-2013-ECU-remap-chiptuning/stage-1",
+        "source_license": "Reference summaries only; no proprietary files copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "uk-bmw-3series-g20-2019-26-320d-mhev-187-md1cs001",
+      "kind": "car",
+      "make_id": "bmw",
+      "make": "BMW",
+      "model": "3 Series",
+      "generation": "3 Series G20",
+      "year_from": 2019,
+      "year_to": 2026,
+      "body_type": "Passenger car",
+      "engine_code": null,
+      "engine_label": "320d mild hybrid (187 HP)",
+      "fuel_type": "Diesel mild hybrid",
+      "displacement_cc": 1995,
+      "cylinders": null,
+      "power_hp": 187,
+      "torque_nm": null,
+      "transmission": null,
+      "drivetrain": null,
+      "stock_specs": {
+        "zero_to_100_s": null,
+        "top_speed_kmh": null,
+        "fuel_economy_combined_l100": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null,
+        "curb_weight_kg": null
+      },
+      "tuning": {
+        "stage1_hp": null,
+        "stage1_nm": null,
+        "stage2_hp": null,
+        "stage2_nm": null,
+        "status": "not-yet-sourced"
+      },
+      "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
+      "market_scope": "UK Celtic Tuning listing identifies G20 320d mild hybrid 187 bhp, 1995 cc, Bosch MD1CS001.",
+      "provenance": {
+        "source_name": "Celtic Tuning UK — BMW 3 Series G20 320d MH 187",
+        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/bmw/3-series-g20-2019/diesel/320d-mh-187-bhp-2019-ECU-remap-chiptuning/stage-1",
+        "source_license": "Reference summaries only; no proprietary files copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
     }
   ],
   "generated_at": "2026-12-17"
