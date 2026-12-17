@@ -91,8 +91,8 @@
       "priority_type": null,
       "priority_rank": null,
       "priority_validation_status": null,
-      "coverage_status": "candidate-catalogue-only",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "coverage_status": "electric-only-no-engine-remap-fitment",
+      "fitment_note": "Current UK-market range is battery-electric. Conventional combustion-engine ECU remap records do not apply; keep outside the engine-tuning catalogue unless a UK-market hybrid/ICE application is sourced."
     },
     {
       "make_id": "citro-n",
@@ -468,8 +468,8 @@
       "priority_type": null,
       "priority_rank": null,
       "priority_validation_status": null,
-      "coverage_status": "candidate-catalogue-only",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "coverage_status": "electric-only-no-engine-remap-fitment",
+      "fitment_note": "Current UK-market range is battery-electric. Conventional combustion-engine ECU remap records do not apply; keep outside the engine-tuning catalogue unless a UK-market hybrid/ICE application is sourced."
     },
     {
       "make_id": "porsche",
@@ -611,8 +611,8 @@
       "priority_type": null,
       "priority_rank": null,
       "priority_validation_status": null,
-      "coverage_status": "candidate-catalogue-only",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "coverage_status": "electric-only-no-engine-remap-fitment",
+      "fitment_note": "Current UK-market range is battery-electric. Conventional combustion-engine ECU remap records do not apply; keep outside the engine-tuning catalogue unless a UK-market hybrid/ICE application is sourced."
     },
     {
       "make_id": "toyota",
@@ -676,8 +676,8 @@
       "priority_type": null,
       "priority_rank": null,
       "priority_validation_status": null,
-      "coverage_status": "candidate-catalogue-only",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "coverage_status": "electric-only-no-engine-remap-fitment",
+      "fitment_note": "Current UK-market range is battery-electric. Conventional combustion-engine ECU remap records do not apply; keep outside the engine-tuning catalogue unless a UK-market hybrid/ICE application is sourced."
     },
     {
       "make_id": "zeekr",
@@ -689,8 +689,8 @@
       "priority_type": null,
       "priority_rank": null,
       "priority_validation_status": null,
-      "coverage_status": "candidate-catalogue-only",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "coverage_status": "electric-only-no-engine-remap-fitment",
+      "fitment_note": "Current UK-market range is battery-electric. Conventional combustion-engine ECU remap records do not apply; keep outside the engine-tuning catalogue unless a UK-market hybrid/ICE application is sourced."
     },
     {
       "make_id": "morgan",
@@ -754,8 +754,8 @@
       "priority_type": null,
       "priority_rank": null,
       "priority_validation_status": null,
-      "coverage_status": "candidate-catalogue-only",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "coverage_status": "historic-vehicle-application-needed",
+      "fitment_note": "Historic/low-volume UK make. No reliable current standard engine/ECU application has been sourced for this catalogue; engine swaps and bespoke ECUs require vehicle-level identification."
     },
     {
       "make_id": "rover",
@@ -780,8 +780,8 @@
       "priority_type": null,
       "priority_rank": null,
       "priority_validation_status": null,
-      "coverage_status": "candidate-catalogue-only",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "coverage_status": "historic-vehicle-application-needed",
+      "fitment_note": "Historic/low-volume UK make. No reliable current standard engine/ECU application has been sourced for this catalogue; engine swaps and bespoke ECUs require vehicle-level identification."
     },
     {
       "make_id": "tvr",
@@ -806,8 +806,8 @@
       "priority_type": null,
       "priority_rank": null,
       "priority_validation_status": null,
-      "coverage_status": "candidate-catalogue-only",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "coverage_status": "specialist-vehicle-application-needed",
+      "fitment_note": "Low-volume specialist/kit-car applications can use bespoke engine and standalone ECU configurations. Do not infer a generic vehicle-to-ECU match; add only with an exact engine and ECU-specific source."
     },
     {
       "make_id": "caterham",
@@ -832,8 +832,8 @@
       "priority_type": null,
       "priority_rank": null,
       "priority_validation_status": null,
-      "coverage_status": "candidate-catalogue-only",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "coverage_status": "specialist-vehicle-application-needed",
+      "fitment_note": "Low-volume specialist/kit-car applications can use bespoke engine and standalone ECU configurations. Do not infer a generic vehicle-to-ECU match; add only with an exact engine and ECU-specific source."
     }
   ]
 }
