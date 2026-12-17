@@ -12,7 +12,8 @@
   "uk_supplement": {
     "vehicle_variants": 201,
     "ecu_match_references": 253,
-    "makes_with_source_candidates": 54
+    "makes_with_source_candidates": 54,
+    "tuning_records": 6
   },
   "coverage_policy": "This is a progress and transparency report, not a UK homologation register. Candidate catalogue counts are not UK sales/fitment counts. Source-listed records require VIN and ECU-label confirmation.",
   "data": [
@@ -27,7 +28,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "aston-martin",
@@ -40,7 +42,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "audi",
@@ -53,7 +56,8 @@
       "priority_rank": 10,
       "priority_validation_status": "evidence-found-needs-UK-confirmation",
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 1
     },
     {
       "make_id": "bentley",
@@ -66,7 +70,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "bmw",
@@ -79,7 +84,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "byd",
@@ -91,8 +97,9 @@
       "priority_type": null,
       "priority_rank": null,
       "priority_validation_status": null,
-      "coverage_status": "electric-only-no-engine-remap-fitment",
-      "fitment_note": "Current UK-market range is battery-electric. Conventional combustion-engine ECU remap records do not apply; keep outside the engine-tuning catalogue unless a UK-market hybrid/ICE application is sourced."
+      "coverage_status": "candidate-catalogue-only",
+      "fitment_note": "Current UK-market range is battery-electric. Conventional combustion-engine ECU remap records do not apply; keep outside the engine-tuning catalogue unless a UK-market hybrid/ICE application is sourced.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "citro-n",
@@ -105,7 +112,8 @@
       "priority_rank": 8,
       "priority_validation_status": "evidence-found-needs-UK-confirmation",
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "cupra",
@@ -118,7 +126,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 1
     },
     {
       "make_id": "dacia",
@@ -131,7 +140,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "ds",
@@ -144,7 +154,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "fiat",
@@ -157,7 +168,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "ford",
@@ -170,7 +182,8 @@
       "priority_rank": 7,
       "priority_validation_status": "evidence-found-needs-UK-confirmation",
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "genesis",
@@ -183,7 +196,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "honda",
@@ -196,7 +210,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "hyundai",
@@ -209,7 +224,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "ineos",
@@ -222,7 +238,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "isuzu",
@@ -235,7 +252,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "jaecoo",
@@ -248,7 +266,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "jaguar",
@@ -261,7 +280,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "jeep",
@@ -274,7 +294,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "kgm",
@@ -287,7 +308,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "kia",
@@ -300,7 +322,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "land-rover",
@@ -313,7 +336,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "lexus",
@@ -326,7 +350,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "lotus",
@@ -339,7 +364,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "maxus",
@@ -352,7 +378,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "mazda",
@@ -365,7 +392,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "mercedes-benz",
@@ -378,7 +406,8 @@
       "priority_rank": 5,
       "priority_validation_status": "evidence-found-needs-UK-confirmation",
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "mg",
@@ -391,7 +420,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "mini",
@@ -404,7 +434,8 @@
       "priority_rank": 7,
       "priority_validation_status": "evidence-found-needs-UK-confirmation",
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 1
     },
     {
       "make_id": "mitsubishi",
@@ -417,7 +448,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "nissan",
@@ -430,7 +462,8 @@
       "priority_rank": 5,
       "priority_validation_status": "evidence-found-needs-UK-confirmation",
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "omoda",
@@ -443,7 +476,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "peugeot",
@@ -456,7 +490,8 @@
       "priority_rank": 10,
       "priority_validation_status": "evidence-found-needs-UK-confirmation",
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "polestar",
@@ -468,8 +503,9 @@
       "priority_type": null,
       "priority_rank": null,
       "priority_validation_status": null,
-      "coverage_status": "electric-only-no-engine-remap-fitment",
-      "fitment_note": "Current UK-market range is battery-electric. Conventional combustion-engine ECU remap records do not apply; keep outside the engine-tuning catalogue unless a UK-market hybrid/ICE application is sourced."
+      "coverage_status": "candidate-catalogue-only",
+      "fitment_note": "Current UK-market range is battery-electric. Conventional combustion-engine ECU remap records do not apply; keep outside the engine-tuning catalogue unless a UK-market hybrid/ICE application is sourced.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "porsche",
@@ -482,7 +518,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "renault",
@@ -495,7 +532,8 @@
       "priority_rank": 9,
       "priority_validation_status": "evidence-found-needs-UK-confirmation",
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "rolls-royce",
@@ -508,7 +546,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "saab",
@@ -521,7 +560,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 1
     },
     {
       "make_id": "seat",
@@ -534,7 +574,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "koda",
@@ -547,7 +588,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "smart",
@@ -560,7 +602,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "ssangyong",
@@ -573,7 +616,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "subaru",
@@ -586,7 +630,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "suzuki",
@@ -599,7 +644,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "tesla",
@@ -611,8 +657,9 @@
       "priority_type": null,
       "priority_rank": null,
       "priority_validation_status": null,
-      "coverage_status": "electric-only-no-engine-remap-fitment",
-      "fitment_note": "Current UK-market range is battery-electric. Conventional combustion-engine ECU remap records do not apply; keep outside the engine-tuning catalogue unless a UK-market hybrid/ICE application is sourced."
+      "coverage_status": "candidate-catalogue-only",
+      "fitment_note": "Current UK-market range is battery-electric. Conventional combustion-engine ECU remap records do not apply; keep outside the engine-tuning catalogue unless a UK-market hybrid/ICE application is sourced.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "toyota",
@@ -625,7 +672,8 @@
       "priority_rank": 9,
       "priority_validation_status": "evidence-found-needs-UK-confirmation",
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "vauxhall",
@@ -638,7 +686,8 @@
       "priority_rank": 4,
       "priority_validation_status": "evidence-found-needs-UK-confirmation",
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "volkswagen",
@@ -651,7 +700,8 @@
       "priority_rank": 3,
       "priority_validation_status": "evidence-found-needs-UK-confirmation",
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 1
     },
     {
       "make_id": "volvo",
@@ -664,7 +714,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "xpeng",
@@ -676,8 +727,9 @@
       "priority_type": null,
       "priority_rank": null,
       "priority_validation_status": null,
-      "coverage_status": "electric-only-no-engine-remap-fitment",
-      "fitment_note": "Current UK-market range is battery-electric. Conventional combustion-engine ECU remap records do not apply; keep outside the engine-tuning catalogue unless a UK-market hybrid/ICE application is sourced."
+      "coverage_status": "candidate-catalogue-only",
+      "fitment_note": "Current UK-market range is battery-electric. Conventional combustion-engine ECU remap records do not apply; keep outside the engine-tuning catalogue unless a UK-market hybrid/ICE application is sourced.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "zeekr",
@@ -689,8 +741,9 @@
       "priority_type": null,
       "priority_rank": null,
       "priority_validation_status": null,
-      "coverage_status": "electric-only-no-engine-remap-fitment",
-      "fitment_note": "Current UK-market range is battery-electric. Conventional combustion-engine ECU remap records do not apply; keep outside the engine-tuning catalogue unless a UK-market hybrid/ICE application is sourced."
+      "coverage_status": "candidate-catalogue-only",
+      "fitment_note": "Current UK-market range is battery-electric. Conventional combustion-engine ECU remap records do not apply; keep outside the engine-tuning catalogue unless a UK-market hybrid/ICE application is sourced.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "morgan",
@@ -703,7 +756,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "mclaren",
@@ -716,7 +770,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "maserati",
@@ -729,7 +784,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 1
     },
     {
       "make_id": "ferrari",
@@ -742,7 +798,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "morris",
@@ -754,8 +811,9 @@
       "priority_type": null,
       "priority_rank": null,
       "priority_validation_status": null,
-      "coverage_status": "historic-vehicle-application-needed",
-      "fitment_note": "Historic/low-volume UK make. No reliable current standard engine/ECU application has been sourced for this catalogue; engine swaps and bespoke ECUs require vehicle-level identification."
+      "coverage_status": "candidate-catalogue-only",
+      "fitment_note": "Historic/low-volume UK make. No reliable current standard engine/ECU application has been sourced for this catalogue; engine swaps and bespoke ECUs require vehicle-level identification.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "rover",
@@ -768,7 +826,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "daimler",
@@ -780,8 +839,9 @@
       "priority_type": null,
       "priority_rank": null,
       "priority_validation_status": null,
-      "coverage_status": "historic-vehicle-application-needed",
-      "fitment_note": "Historic/low-volume UK make. No reliable current standard engine/ECU application has been sourced for this catalogue; engine swaps and bespoke ECUs require vehicle-level identification."
+      "coverage_status": "candidate-catalogue-only",
+      "fitment_note": "Historic/low-volume UK make. No reliable current standard engine/ECU application has been sourced for this catalogue; engine swaps and bespoke ECUs require vehicle-level identification.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "tvr",
@@ -794,7 +854,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "westfield",
@@ -806,8 +867,9 @@
       "priority_type": null,
       "priority_rank": null,
       "priority_validation_status": null,
-      "coverage_status": "specialist-vehicle-application-needed",
-      "fitment_note": "Low-volume specialist/kit-car applications can use bespoke engine and standalone ECU configurations. Do not infer a generic vehicle-to-ECU match; add only with an exact engine and ECU-specific source."
+      "coverage_status": "candidate-catalogue-only",
+      "fitment_note": "Low-volume specialist/kit-car applications can use bespoke engine and standalone ECU configurations. Do not infer a generic vehicle-to-ECU match; add only with an exact engine and ECU-specific source.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "caterham",
@@ -820,7 +882,8 @@
       "priority_rank": null,
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
-      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
+      "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
+      "source_listed_tuning_records": 0
     },
     {
       "make_id": "ginetta",
@@ -832,8 +895,9 @@
       "priority_type": null,
       "priority_rank": null,
       "priority_validation_status": null,
-      "coverage_status": "specialist-vehicle-application-needed",
-      "fitment_note": "Low-volume specialist/kit-car applications can use bespoke engine and standalone ECU configurations. Do not infer a generic vehicle-to-ECU match; add only with an exact engine and ECU-specific source."
+      "coverage_status": "candidate-catalogue-only",
+      "fitment_note": "Low-volume specialist/kit-car applications can use bespoke engine and standalone ECU configurations. Do not infer a generic vehicle-to-ECU match; add only with an exact engine and ECU-specific source.",
+      "source_listed_tuning_records": 0
     }
   ]
 }
