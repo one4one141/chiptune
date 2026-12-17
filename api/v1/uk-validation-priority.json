@@ -83,19 +83,11 @@
           "model": "Qashqai",
           "registered_vehicles_2025": 725575,
           "validation_status": "evidence-found-needs-UK-confirmation",
-          "research_note": "Added five J10/J11 diesel candidates with UK tuning-source ECU references (SID301, EDC16CP33, EDC17C42, SID305). Engine-code/year mapping needs VIN-level confirmation. Newer J12 mild-hybrid/petrol variants not yet mapped.",
+          "research_note": "Added J11 facelift 1.7 BlueDCI 150 hp (R9N / MD1CS006) and J12 1.3 DIG-T mild-hybrid 140/158 hp (EMS3160/3161). The Nissan UK brochure supports the J12 engine outputs.",
           "sources": [
             {
-              "title": "E-Maps Nissan tuning listings",
-              "url": "https://www.e-maps.co.uk/nissan-listings/"
-            },
-            {
-              "title": "Celtic Tuning Qashqai J11 1.6 dCi",
-              "url": "https://www.celtictuning.co.uk/services/performance-stats/nissan/qashqai-j11-2014/diesel/1-6-dci-128-bhp-2014-ECU-remap-chiptuning/stage-1"
-            },
-            {
-              "title": "EcoPower Remaps Qashqai",
-              "url": "https://www.ecopower-remaps.co.uk/product/467/nissan-qashqai-ecu-chip-tuning"
+              "title": "ECUFILES Nissan Qashqai J12 and J11 applications",
+              "url": "https://ecufiles.com/chip-tuning/solutions/stage-1/nissan/qashqai/"
             }
           ]
         },
@@ -133,11 +125,11 @@
           "model": "Astra",
           "registered_vehicles_2025": 608488,
           "validation_status": "evidence-found-needs-UK-confirmation",
-          "research_note": "Added Astra J 1.7 CDTi 110/131 hp and 2.0 CDTi 165 hp with A17DTE/A17DTF/A20DTH and E87/EDC17C59 references. Astra K applications are separate and still need expansion.",
+          "research_note": "Expanded Astra K with 1.6 CDTi 110/136 hp (AC Delco E98) and 1.5 HDi 100 hp (Bosch MD1CS003), in addition to Astra J entries.",
           "sources": [
             {
               "title": "EcoPower Remaps Vauxhall Astra applications",
-              "url": "https://ecopower-remaps.co.uk/product/639/vauxhall-astra-ecu-chip-tuning"
+              "url": "https://www.ecopower-remaps.co.uk/product/639/vauxhall-astra-ecu-chip-tuning"
             }
           ]
         },
