@@ -1127,7 +1127,7 @@
       }
     },
     {
-      "id": "uk-ford-focus-mk3-2015-15-tdci-95-xwda-edc17c70",
+      "id": "uk-ford-focus-mk3-2015-15-tdci-95-edc17c70",
       "kind": "car",
       "make_id": "ford",
       "make": "Ford",
@@ -1136,7 +1136,7 @@
       "year_from": 2015,
       "year_to": 2018,
       "body_type": "Hatchback / estate",
-      "engine_code": "XWDA",
+      "engine_code": null,
       "engine_label": "1.5 TDCi (95 HP)",
       "fuel_type": "Diesel",
       "displacement_cc": 1499,
@@ -1163,9 +1163,9 @@
         "status": "not-yet-sourced"
       },
       "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
-      "market_scope": "UK tuning listing identifies 1.5 TDCi 95 hp and Bosch EDC17C70. Engine code XWDA is listed by UK Haynes coverage for the 1.5 TDCi family; exact code/output pairing needs VIN confirmation.",
+      "market_scope": "UK tuning listing identifies Focus 1.5 TDCi 95 hp and Bosch EDC17C70. Available UK engine-code references cover multiple 1.5 TDCi variants but do not prove a unique code for this 95 hp record; engine code intentionally left blank pending VIN-level evidence.",
       "provenance": {
-        "source_name": "E-maps — Ford Focus 1.5 TDCi 95 bhp",
+        "source_name": "E-maps — Ford Focus 1.5 TDCi 95 bhp (ECU reference only)",
         "source_url": "https://www.e-maps.co.uk/ford-listings/",
         "source_license": "Reference summaries only; no proprietary files copied",
         "retrieved_at": "2026-12-17",
