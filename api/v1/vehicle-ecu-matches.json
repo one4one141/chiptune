@@ -4873,6 +4873,216 @@
         }
       ],
       "market_scope": "UK application listing identifies Corsa E 1.6 Turbo 207 hp B16LER with AC Delco E83."
+    },
+    {
+      "id": "uk-toyota-yaris-xp150-2018-14-d4d-90-ecu",
+      "vehicle": {
+        "make_id": "toyota",
+        "make": "Toyota",
+        "model": "Yaris",
+        "generation": "Yaris XP150",
+        "year_from": 2018,
+        "year_to": 2020,
+        "engine_code": null,
+        "engine_label": "1.4 D-4D (90 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C47 / EDC17C73 / EDC17CP37",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ECUFILES lists the Yaris XP150 2018–2020 1.4 D-4D 90 hp with these Bosch ECU alternatives. The exact fitted ECU varies; inspect the ECU label and software.",
+      "sources": [
+        {
+          "title": "ECUFILES — Toyota Yaris engine applications",
+          "url": "https://ecufiles.com/chip-tuning/solutions/stage-2-base/toyota/yaris/",
+          "source_type": "vehicle_specific_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "ECUFILES lists XP150 2018–2020 1.4 D-4D 90 hp with Bosch EDC17C47 / EDC17C73 / EDC17CP37 alternatives."
+    },
+    {
+      "id": "uk-toyota-yaris-xp130-2011-14-d4d-90-ecu",
+      "vehicle": {
+        "make_id": "toyota",
+        "make": "Toyota",
+        "model": "Yaris",
+        "generation": "Yaris XP130",
+        "year_from": 2011,
+        "year_to": 2017,
+        "engine_code": null,
+        "engine_label": "1.4 D-4D (90 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16 / EDC17",
+        "variant": "EDC16C10 / EDC17C47 / EDC17CP07 / EDC17CP37",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ECUFILES lists pre-2017 Yaris 1.4 D-4D 90 hp with these Bosch ECU alternatives. Confirm generation, VIN, full label and calibration.",
+      "sources": [
+        {
+          "title": "ECUFILES — Toyota Yaris engine applications",
+          "url": "https://ecufiles.com/chip-tuning/solutions/stage-2-base/toyota/yaris/",
+          "source_type": "vehicle_specific_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "ECUFILES lists pre-2017 Yaris 1.4 D-4D 90 hp with Bosch EDC16C10 / EDC17C47 / EDC17CP07 / EDC17CP37 alternatives."
+    },
+    {
+      "id": "uk-mini-cooper-f56-2014-18-15d-116-ecu",
+      "vehicle": {
+        "make_id": "mini",
+        "make": "MINI",
+        "model": "Cooper",
+        "generation": "Cooper F56",
+        "year_from": 2014,
+        "year_to": 2018,
+        "engine_code": null,
+        "engine_label": "1.5 D (116 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17 / MD1",
+        "variant": "EDC17C50 / EDC17C50 Fxx / MD1CS001",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ECUFILES lists F56 2014–2018 Cooper 1.5 D 116 hp with these Bosch alternatives. Not interchangeable; verify full ECU identification.",
+      "sources": [
+        {
+          "title": "ECUFILES — MINI Cooper engine applications",
+          "url": "https://ecufiles.com/chip-tuning/solutions/stage-1/mini/cooper/",
+          "source_type": "vehicle_specific_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "ECUFILES lists F56 2014–2018 1.5 D 116 hp with Bosch EDC17C50 / EDC17C50 Fxx / MD1CS001 alternatives."
+    },
+    {
+      "id": "uk-mini-cooper-f56-lci-2018-23-15d-116-ecu",
+      "vehicle": {
+        "make_id": "mini",
+        "make": "MINI",
+        "model": "Cooper",
+        "generation": "Cooper F56 LCI",
+        "year_from": 2018,
+        "year_to": 2023,
+        "engine_code": null,
+        "engine_label": "1.5 D (116 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17 / MD1",
+        "variant": "EDC17C50 / MD1CS001",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ECUFILES lists F56 LCI 2018–2023 Cooper 1.5 D 116 hp with these Bosch alternatives. Verify the fitted ECU and software version.",
+      "sources": [
+        {
+          "title": "ECUFILES — MINI Cooper engine applications",
+          "url": "https://ecufiles.com/chip-tuning/solutions/stage-1/mini/cooper/",
+          "source_type": "vehicle_specific_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "ECUFILES lists F56 LCI 2018–2023 1.5 D 116 hp with Bosch EDC17C50 / MD1CS001 alternatives."
+    },
+    {
+      "id": "uk-ford-fiesta-mk8-2017-21-15tdci-85-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Fiesta",
+        "generation": "Fiesta Mk VIII",
+        "year_from": 2017,
+        "year_to": 2021,
+        "engine_code": null,
+        "engine_label": "1.5 TDCi (85 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C70",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ECUFILES lists Fiesta VIII 2017–2021 1.5 TDCi 85 hp with Bosch EDC17C70. Verify exact vehicle and calibration.",
+      "sources": [
+        {
+          "title": "ECUFILES — Ford Fiesta engine applications",
+          "url": "https://ecufiles.com/chip-tuning/solutions/stage-2-base/ford/fiesta/",
+          "source_type": "vehicle_specific_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "ECUFILES lists Fiesta VIII 2017–2021 1.5 TDCi 85 hp with Bosch EDC17C70."
+    },
+    {
+      "id": "uk-ford-fiesta-mk8-2017-21-15tdci-120-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Fiesta",
+        "generation": "Fiesta Mk VIII",
+        "year_from": 2017,
+        "year_to": 2021,
+        "engine_code": null,
+        "engine_label": "1.5 TDCi (120 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17 / MD1",
+        "variant": "EDC17C10 / EDC17C70 / MD1CS005",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ECUFILES lists Fiesta VIII 2017–2021 1.5 TDCi 120 hp with these Bosch alternatives. They are not interchangeable; verify VIN and full ECU label.",
+      "sources": [
+        {
+          "title": "ECUFILES — Ford Fiesta engine applications",
+          "url": "https://ecufiles.com/chip-tuning/solutions/stage-2-base/ford/fiesta/",
+          "source_type": "vehicle_specific_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "ECUFILES lists Fiesta VIII 2017–2021 1.5 TDCi 120 hp with Bosch EDC17C10 / EDC17C70 / MD1CS005 alternatives."
     }
   ]
 }
