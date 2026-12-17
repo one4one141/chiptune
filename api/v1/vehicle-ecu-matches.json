@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-17T19:50:00+00:00",
+  "generated_at": "2026-12-17T20:00:00+00:00",
   "data_status": "curated_source_listed_fitments",
-  "count": 94,
+  "count": 97,
   "note": "Source-listed applications are not interchangeable-part guarantees. Confirm VIN, ECU label, OEM part number, Bosch number, HW and SW identifiers before programming, cloning or replacing an ECU. Engine code is required only where the source establishes it; null means the cited source did not specify one.",
   "match_status_values": [
     "verified",
@@ -3429,6 +3429,135 @@
         }
       ],
       "market_scope": "UK vehicle-specific tuning reference exists for the 2019–2023 Transit Custom 2.0 TDCi EU6 170 bhp; exact VIN/ECU variant is not confirmed. Verify VIN, engine code YNFS, ECU label and HW/SW identifiers."
+    },
+    {
+      "id": "uk-ford-transit-connect-ii-2020-15-ecoblue-75-bega-md1cs005-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Transit Connect",
+        "generation": "Transit Connect II (Facelift)",
+        "year_from": 2020,
+        "year_to": 2022,
+        "engine_code": "BEGA",
+        "engine_label": "1.5L EcoBlue (75 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MD1",
+        "variant": "Bosch MD1CS005",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "BRPROG lists Transit Connect II facelift 1.5 EcoBlue 75 hp, engine code BEGA, with Bosch MD1CS005. EUROSPORTS 2026 also lists MD1CS005 for the facelift 1.5 EcoBlue 75 hp. A separate 2020 vehicle-specific file reference identifies Bosch MD1CS005. Exact UK VIN and calibration are not confirmed.",
+      "sources": [
+        {
+          "title": "BRPROG — Ford Transit Connect ECU applications",
+          "url": "https://portal.brprog.fr/vehicles/ford/transit-connect?lang=en",
+          "source_type": "ECU_application_catalogue",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "EUROSPORTS OBD Vehicle List 2026 — Ford Transit Connect",
+          "url": "https://www.eurosports.com.sg/shop/wp-content/uploads/2026/05/EUROSPORTS-OBD-Vehicle-list-2026.pdf",
+          "source_type": "ECU_application_catalogue",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "Stefanel Performance — Ford Transit Connect 1.5 EcoBlue 75 hp, 2020",
+          "url": "https://stefanel-performance.com/en/pages/ori-ford-transit-connect-1-5-ecoblue-75hp-bosch-md1cs005-077666",
+          "source_type": "vehicle_specific_file_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK model/application candidate; source-listed ECU only. Confirm UK VIN, build date, engine code, ECU manufacturer, complete HW and SW identifiers before any programming."
+    },
+    {
+      "id": "uk-ford-transit-connect-ii-2020-15-ecoblue-120-ztga-md1cs005-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Transit Connect",
+        "generation": "Transit Connect II (Facelift)",
+        "year_from": 2020,
+        "year_to": 2022,
+        "engine_code": "ZTGA",
+        "engine_label": "1.5L EcoBlue (120 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MD1",
+        "variant": "Bosch MD1CS005",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "BRPROG lists Transit Connect II facelift 1.5 EcoBlue 120 hp, engine code ZTGA, with Bosch MD1CS005; EUROSPORTS 2026 corroborates the engine-code/ECU pairing. Verify the exact vehicle ECU label and calibration.",
+      "sources": [
+        {
+          "title": "BRPROG — Ford Transit Connect ECU applications",
+          "url": "https://portal.brprog.fr/vehicles/ford/transit-connect?lang=en",
+          "source_type": "ECU_application_catalogue",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "EUROSPORTS OBD Vehicle List 2026 — Ford Transit Connect",
+          "url": "https://www.eurosports.com.sg/shop/wp-content/uploads/2026/05/EUROSPORTS-OBD-Vehicle-list-2026.pdf",
+          "source_type": "ECU_application_catalogue",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK model/application candidate; source-listed ECU only. Confirm UK VIN, build date, engine code, ECU manufacturer, complete HW and SW identifiers before any programming."
+    },
+    {
+      "id": "uk-ford-transit-connect-iii-2021-15-ecoblue-100-z2ga-md1cs005-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Transit Connect",
+        "generation": "Transit Connect III (2021)",
+        "year_from": 2021,
+        "year_to": 2023,
+        "engine_code": "Z2GA",
+        "engine_label": "1.5L EcoBlue (100 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MD1",
+        "variant": "Bosch MD1CS005 or MD1CS025 (source-listed alternatives)",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "BRPROG and EUROSPORTS 2026 list Transit Connect III 1.5 EcoBlue 100 hp, engine code Z2GA, with Bosch MD1CS005 and MD1CS025 alternatives. Do not assume which ECU is fitted; verify the actual ECU label and calibration.",
+      "sources": [
+        {
+          "title": "BRPROG — Ford Transit Connect ECU applications",
+          "url": "https://portal.brprog.fr/vehicles/ford/transit-connect?lang=en",
+          "source_type": "ECU_application_catalogue",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "EUROSPORTS OBD Vehicle List 2026 — Ford Transit Connect",
+          "url": "https://www.eurosports.com.sg/shop/wp-content/uploads/2026/05/EUROSPORTS-OBD-Vehicle-list-2026.pdf",
+          "source_type": "ECU_application_catalogue",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK model/application candidate; source-listed ECU only. Confirm UK VIN, build date, engine code, ECU manufacturer, complete HW and SW identifiers before any programming."
     }
   ]
 }
