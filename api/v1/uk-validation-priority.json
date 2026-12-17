@@ -50,7 +50,18 @@
           "make": "Volkswagen",
           "model": "Golf",
           "registered_vehicles_2025": 981882,
-          "validation_status": "not-started"
+          "validation_status": "evidence-found-needs-UK-confirmation",
+          "research_note": "Golf V 1.9 TDI 105 hp candidate now has source-listed Bosch EDC16U1/U31/U34 references, with multiple possible engine codes (BKC/BLS/BXE/BJB). No single ECU variant is assigned to a VIN; exact engine code and ECU label remain essential.",
+          "sources": [
+            {
+              "title": "ECUFILES — Volkswagen Golf V 1.9 TDI 105 hp",
+              "url": "https://ecufiles.com/chip-tuning/cars/volkswagen/golf/v-2003-2008/19-tdi/5074/"
+            },
+            {
+              "title": "Magicmotorsport — Flex vehicle list",
+              "url": "https://www.magicmotorsport.com/wp-content/uploads/2020/06/Vehicle-List-Software-Flex-ECU-OBD-Bench-ver.4.8.0.0.pdf"
+            }
+          ]
         },
         {
           "rank": 4,
