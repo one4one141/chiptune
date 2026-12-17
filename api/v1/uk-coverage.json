@@ -10,8 +10,8 @@
     "uk_market_makes": 63
   },
   "uk_supplement": {
-    "vehicle_variants": 144,
-    "ecu_match_references": 211,
+    "vehicle_variants": 146,
+    "ecu_match_references": 213,
     "makes_with_source_candidates": 31
   },
   "coverage_policy": "This is a progress and transparency report, not a UK homologation register. Candidate catalogue counts are not UK sales/fitment counts. Source-listed records require VIN and ECU-label confirmation.",
@@ -267,8 +267,8 @@
       "make_id": "jeep",
       "make": "Jeep",
       "candidate_engine_variants": 239,
-      "uk_sourced_vehicle_variants": 2,
-      "source_listed_ecu_references": 2,
+      "uk_sourced_vehicle_variants": 4,
+      "source_listed_ecu_references": 4,
       "priority_model": null,
       "priority_type": null,
       "priority_rank": null,
