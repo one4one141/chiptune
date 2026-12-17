@@ -17,7 +17,8 @@ Stock specifications and tuning claims are stored separately. Unknown values rem
 GitHub Pages can serve a versioned static JSON API without a server:
 - `/api/v1/makes.json`
 - `/api/v1/vehicles.json`
-- `/api/v1/engines.json`
+- `/api/v1/engines-index.json` — compact make index and record counts
+- `/api/v1/engines/{make-id}.json` — complete engine records for one make (loaded on demand)
 - `/api/v1/ecus.json`
 - `/api/v1/tuning.json`
 
