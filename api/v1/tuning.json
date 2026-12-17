@@ -1,8 +1,174 @@
 {
   "schema_version": "1.0.0",
   "generated_at": "2026-12-17",
-  "data_status": "awaiting-verified-tuning-data",
-  "count": 0,
-  "data": [],
-  "note": "No unverified tuning figures are published as facts."
+  "data_status": "source-listed-tuning-data-available",
+  "count": 6,
+  "data": [
+    {
+      "id": "uk-vw-golf-mk7-2013-20-tdi-150-edc17c64",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Golf",
+        "generation": "Golf Mk7 (5G)",
+        "year_from": 2013,
+        "year_to": 2020,
+        "engine_label": "2.0 TDI (150 HP)"
+      },
+      "stock": {
+        "power_hp": 150,
+        "torque_nm": 320
+      },
+      "stage1": {
+        "power_hp": 199,
+        "torque_nm": 390
+      },
+      "stage2": null,
+      "status": "source-listed",
+      "source": {
+        "name": "Celtic Tuning UK — Golf Mk7 2.0 TDI 150 Stage 1",
+        "url": "https://www.celtictuning.co.uk/services/performance-stats/volkswagen/golf-mk7-5g-2013-2020/diesel/2-0-tdi-150-bhp-2013-ECU-remap-chiptuning/stage-1"
+      },
+      "notes": "Published tuner catalogue figures; verify exact ECU software, vehicle condition and dyno setup. Not independently verified."
+    },
+    {
+      "id": "uk-audi-a3-8v-2012-16-20tdi-150-edc17c64",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A3",
+        "generation": "A3 8V",
+        "year_from": 2012,
+        "year_to": 2019,
+        "engine_label": "2.0 TDI (150 HP)"
+      },
+      "stock": {
+        "power_hp": 150,
+        "torque_nm": 320
+      },
+      "stage1": {
+        "power_hp": 199,
+        "torque_nm": 390
+      },
+      "stage2": null,
+      "status": "source-listed",
+      "source": {
+        "name": "Celtic Tuning UK — Audi A3 8V 2.0 TDI 150 Stage 1",
+        "url": "https://www.celtictuning.co.uk/services/performance-stats/audi/a3-8v-2012/diesel/2-0-tdi-150-bhp-2012-ECU-remap-chiptuning/stage-1"
+      },
+      "notes": "Published tuner catalogue figures; verify exact ECU software, vehicle condition and dyno setup. Not independently verified."
+    },
+    {
+      "id": "uk-mini-f56-2014-20-20coopers-189-mevd1723",
+      "vehicle": {
+        "make_id": "mini",
+        "make": "MINI",
+        "model": "MINI",
+        "generation": "MINI Hatch F56 Cooper S",
+        "year_from": 2014,
+        "year_to": 2020,
+        "engine_label": "2.0 Cooper S (189 HP)"
+      },
+      "stock": {
+        "power_hp": 189,
+        "torque_nm": 279
+      },
+      "stage1": {
+        "power_hp": 228,
+        "torque_nm": 320
+      },
+      "stage2": {
+        "power_hp": 284,
+        "torque_nm": 397
+      },
+      "status": "source-listed",
+      "source": {
+        "name": "Celtic Tuning UK — MINI Cooper S F56 2.0 189 Stage 1/2",
+        "url": "https://www.celtictuning.co.uk/services/performance-stats/mini/cooper-s-f56-2014/petrol/2-0-cooper-s-189-bhp-2014-ECU-remap-chiptuning/stage-1"
+      },
+      "notes": "Published tuner catalogue figures; verify exact ECU software, vehicle condition and dyno setup. Not independently verified."
+    },
+    {
+      "id": "uk-cupra-formentor-2020-26-20tsi-310-simos196",
+      "vehicle": {
+        "make_id": "cupra",
+        "make": "Cupra",
+        "model": "Formentor",
+        "generation": "Formentor I",
+        "year_from": 2020,
+        "year_to": 2026,
+        "engine_label": "2.0 TSI (310 HP)"
+      },
+      "stock": {
+        "power_hp": 310,
+        "torque_nm": 400
+      },
+      "stage1": {
+        "power_hp": 393,
+        "torque_nm": 544
+      },
+      "stage2": null,
+      "status": "source-listed",
+      "source": {
+        "name": "Celtic Tuning UK — Cupra Formentor 2.0 TSI 310 Stage 1",
+        "url": "https://www.celtictuning.co.uk/services/performance-stats/cupra/formentor-2020/petrol/2-0-tsi-310-bhp-2020-ECU-remap-chiptuning/stage-1"
+      },
+      "notes": "Published tuner catalogue figures; verify exact ECU software, vehicle condition and dyno setup. Not independently verified."
+    },
+    {
+      "id": "uk-maserati-ghibli-m157-2013-26-30v6d-275-edc17c79",
+      "vehicle": {
+        "make_id": "maserati",
+        "make": "Maserati",
+        "model": "Ghibli",
+        "generation": "Ghibli M157",
+        "year_from": 2013,
+        "year_to": 2026,
+        "engine_label": "3.0 V6 Diesel (275 HP)"
+      },
+      "stock": {
+        "power_hp": 275,
+        "torque_nm": 600
+      },
+      "stage1": {
+        "power_hp": 305,
+        "torque_nm": 660
+      },
+      "stage2": null,
+      "status": "source-listed",
+      "source": {
+        "name": "Avon Tuning UK — Maserati Ghibli 3.0 D 275",
+        "url": "https://www.avontuning.co.uk/tuning/maserati/ghibli-2013-2016/30-d-275hp"
+      },
+      "notes": "Published tuner catalogue figures; verify exact ECU software, vehicle condition and dyno setup. Not independently verified."
+    },
+    {
+      "id": "uk-saab-93-mk2-2007-12-19ttid-177-edc16c39",
+      "vehicle": {
+        "make_id": "saab",
+        "make": "Saab",
+        "model": "9-3",
+        "generation": "9-3 Mk2",
+        "year_from": 2007,
+        "year_to": 2012,
+        "engine_label": "1.9 TTiD (177 HP)"
+      },
+      "stock": {
+        "power_hp": 177,
+        "torque_nm": 400
+      },
+      "stage1": {
+        "power_hp": 213,
+        "torque_nm": 427
+      },
+      "stage2": null,
+      "status": "source-listed",
+      "source": {
+        "name": "Celtic Tuning UK — Saab 9-3 1.9 TTiD 177 Stage 1",
+        "url": "https://www.celtictuning.co.uk/services/performance-stats/saab/9-3-mk2-2002-2012/diesel/1-9-ttid-177-bhp-2007-2012-ECU-remap-chiptuning/stage-1"
+      },
+      "notes": "Published tuner catalogue figures; verify exact ECU software, vehicle condition and dyno setup. Not independently verified."
+    }
+  ],
+  "note": "Tuning outputs are transcribed from linked UK tuner listings. They are source-listed reference figures, not guaranteed results or independently verified dyno results. Confirm exact vehicle, ECU software, condition and hardware."
 }
