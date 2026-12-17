@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "generated_at": "2026-12-17T18:45:00+00:00",
   "data_status": "curated_source_listed_fitments",
-  "count": 62,
+  "count": 65,
   "note": "Source-listed applications are not interchangeable-part guarantees. Confirm VIN, ECU label, OEM part number, Bosch number, HW and SW identifiers before programming, cloning or replacing an ECU. Engine code is required only where the source establishes it; null means the cited source did not specify one.",
   "match_status_values": [
     "verified",
@@ -2203,6 +2203,108 @@
       "match_status": "source-listed",
       "confidence": "medium",
       "evidence_summary": "Alientech's E61 vehicle list identifies the 2007 535d 6AT with M57D30T2 and Bosch EDC16CP35. Earlier 535d variants use different engine codes; confirm the fitted ECU identification before relying on this listing.",
+      "sources": [
+        {
+          "title": "Alientech Powergate3 vehicle list 1.90 — BMW 5-Series E61",
+          "url": "https://www.turmax.com/alientech/files/img_news/powergate3_list_1.90.pdf#page=132",
+          "source_type": "tuning_tool_compatibility_list",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-e61-525d-177-m57d25o1-edc16c31-6at",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "5 Series",
+        "generation": "5 Series Touring (2004)",
+        "year_from": 2004,
+        "year_to": 2007,
+        "engine_code": "M57D25O1",
+        "engine_label": "525d 6AT RWD (177 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16C31",
+        "variant": "EDC16C31",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech's E61 list records the 2005 525d 6AT with M57D25O1 and Bosch EDC16C31. The same model family has later 525d variants with different engine codes and ECUs; this entry applies only to the listed 177 HP engine.",
+      "sources": [
+        {
+          "title": "Alientech Powergate3 vehicle list 1.38 — BMW 5-Series E61",
+          "url": "https://www.turmax.com/alientech/files/img_news/powergate3_list_1.38.pdf#page=37",
+          "source_type": "tuning_tool_compatibility_list",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-e61-530d-218-m57d30-edc16c31-6at",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "5 Series",
+        "generation": "5 Series Touring (2004)",
+        "year_from": 2004,
+        "year_to": 2007,
+        "engine_code": "M57D30",
+        "engine_label": "530d 6AT RWD (218 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16C31",
+        "variant": "EDC16C31",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech's E61 list records the 2005 530d 6AT with M57D30 and Bosch EDC16C31. Do not conflate this 218 HP engine with the later 231/235 HP 530d variants, which are listed with different ECU applications.",
+      "sources": [
+        {
+          "title": "Alientech Powergate3 vehicle list 1.38 — BMW 5-Series E61",
+          "url": "https://www.turmax.com/alientech/files/img_news/powergate3_list_1.38.pdf#page=37",
+          "source_type": "tuning_tool_compatibility_list",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-e61-535d-272-m57d30t1-edc16cp35-6at",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "5 Series",
+        "generation": "5 Series Touring (2004)",
+        "year_from": 2004,
+        "year_to": 2007,
+        "engine_code": "M57D30T1",
+        "engine_label": "535d 6AT RWD (272 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16CP35",
+        "variant": "EDC16CP35",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech's E61 list records the 2004 535d 6AT with M57D30T1 and Bosch EDC16CP35. The later 286 HP 535d uses a different engine code; this match is limited to the 272 HP variant.",
       "sources": [
         {
           "title": "Alientech Powergate3 vehicle list 1.90 — BMW 5-Series E61",
