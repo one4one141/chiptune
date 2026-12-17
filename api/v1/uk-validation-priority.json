@@ -37,11 +37,15 @@
           "model": "Corsa",
           "registered_vehicles_2025": 992919,
           "validation_status": "evidence-found-needs-UK-confirmation",
-          "research_note": "A source-listed Corsa 1.3 CDTi Z13DT application is recorded with Magneti Marelli MJT 1300 for the 2006-generation 75 HP candidate. The source does not establish UK VIN-level fitment or every build variation; confirm the ECU label and calibration.",
+          "research_note": "Added three Corsa E turbo petrol candidates: 1.4T A14NEL 100 hp and B14NEH 150 hp (AC Delco E78), plus 1.6T B16LER 207 hp (AC Delco E83). Corsa F 1.5 Turbo D source lists exist but exact ECU identification not sufficiently supported here.",
           "sources": [
             {
-              "title": "Tuning Database — ECU list (Vauxhall Corsa)",
-              "url": "https://www.tuning-database.co.uk/wp-content/uploads/2022/05/chksuite-ecu-list.pdf"
+              "title": "EcoPower Remaps Vauxhall Corsa applications",
+              "url": "https://www.ecopower-remaps.co.uk/product/643/vauxhall-corsa-ecu-chip-tuning"
+            },
+            {
+              "title": "Quantum Tuning Vauxhall Corsa",
+              "url": "https://www.quantumtuning.co.uk/car-remap-tuning-remapping.aspx?Make=Vauxhall&Range=Corsa"
             }
           ]
         },
@@ -90,7 +94,22 @@
           "make": "Nissan",
           "model": "Qashqai",
           "registered_vehicles_2025": 725575,
-          "validation_status": "not-started"
+          "validation_status": "evidence-found-needs-UK-confirmation",
+          "research_note": "Added five J10/J11 diesel candidates with UK tuning-source ECU references (SID301, EDC16CP33, EDC17C42, SID305). Engine-code/year mapping needs VIN-level confirmation. Newer J12 mild-hybrid/petrol variants not yet mapped.",
+          "sources": [
+            {
+              "title": "E-Maps Nissan tuning listings",
+              "url": "https://www.e-maps.co.uk/nissan-listings/"
+            },
+            {
+              "title": "Celtic Tuning Qashqai J11 1.6 dCi",
+              "url": "https://www.celtictuning.co.uk/services/performance-stats/nissan/qashqai-j11-2014/diesel/1-6-dci-128-bhp-2014-ECU-remap-chiptuning/stage-1"
+            },
+            {
+              "title": "EcoPower Remaps Qashqai",
+              "url": "https://www.ecopower-remaps.co.uk/product/467/nissan-qashqai-ecu-chip-tuning"
+            }
+          ]
         },
         {
           "rank": 6,
