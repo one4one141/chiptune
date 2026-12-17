@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-17",
+  "data_status": "curated_fitment_records_only",
+  "count": 0,
+  "note": "Only source-backed exact ECU fitments belong here. Never infer ECU fitment from make/model/engine family alone. The current vehicle catalogue does not include engine codes; add them only when a source explicitly identifies them.",
+  "match_status_values": [
+    "verified",
+    "source-listed",
+    "unverified"
+  ],
+  "record_schema": {
+    "id": "stable unique ID",
+    "vehicle": {
+      "make_id": "catalogue make slug",
+      "make": "make name",
+      "model": "exact model",
+      "generation": "exact generation",
+      "year_from": "integer",
+      "year_to": "integer or null",
+      "engine_code": "exact engine code or null",
+      "engine_label": "exact catalogue engine label",
+      "fuel_type": "fuel type"
+    },
+    "ecu": {
+      "manufacturer": "ECU maker",
+      "family": "family",
+      "variant": "exact ECU variant",
+      "oem_part_number": "vehicle OEM part number or null",
+      "manufacturer_part_number": "ECU maker part number or null",
+      "hardware_number": "HW identifier or null",
+      "software_number": "SW/calibration identifier or null"
+    },
+    "match_status": "verified | source-listed | unverified",
+    "confidence": "high | medium | low",
+    "evidence_summary": "what the cited source proves",
+    "sources": [
+      {
+        "title": "source title",
+        "url": "public URL",
+        "source_type": "manufacturer | technical_bulletin | reputable_repair_reference | other",
+        "accessed_at": "YYYY-MM-DD"
+      }
+    ]
+  },
+  "data": []
+}
