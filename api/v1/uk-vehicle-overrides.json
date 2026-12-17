@@ -8255,6 +8255,144 @@
         "retrieved_at": "2026-12-17",
         "verification_status": "source-listed"
       }
+    },
+    {
+      "id": "uk-vauxhall-vivaro-b-2016-19-16cdti-95-edc17c84",
+      "kind": "van",
+      "make_id": "vauxhall",
+      "make": "Vauxhall",
+      "model": "Vivaro",
+      "generation": "Vivaro B",
+      "year_from": 2016,
+      "year_to": 2019,
+      "body_type": "Light commercial van",
+      "engine_code": null,
+      "engine_label": "1.6 CDTi EU6 (95 HP)",
+      "fuel_type": "Diesel",
+      "displacement_cc": 1598,
+      "cylinders": null,
+      "power_hp": 95,
+      "torque_nm": null,
+      "transmission": null,
+      "drivetrain": null,
+      "stock_specs": {
+        "zero_to_100_s": null,
+        "top_speed_kmh": null,
+        "fuel_economy_combined_l100": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null,
+        "curb_weight_kg": null
+      },
+      "tuning": {
+        "stage1_hp": null,
+        "stage1_nm": null,
+        "stage2_hp": null,
+        "stage2_nm": null,
+        "status": "not-yet-sourced"
+      },
+      "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
+      "market_scope": "UK listing identifies Vivaro 1.6 CDTi EU6 95 bhp, 1598 cc and Bosch EDC17C84.",
+      "provenance": {
+        "source_name": "Celtic Tuning UK — Vivaro 1.6 CDTi EU6 95",
+        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/vauxhall/vivaro-2015/diesel/1-6-cdti-eu6-95-bhp-2016-ECU-remap-chiptuning/stage-1",
+        "source_license": "Reference summaries only; no proprietary files copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "uk-vauxhall-vivaro-b-2015-16-16cdti-115-edc17c42",
+      "kind": "van",
+      "make_id": "vauxhall",
+      "make": "Vauxhall",
+      "model": "Vivaro",
+      "generation": "Vivaro B",
+      "year_from": 2015,
+      "year_to": 2016,
+      "body_type": "Light commercial van",
+      "engine_code": null,
+      "engine_label": "1.6 CDTi (115 HP)",
+      "fuel_type": "Diesel",
+      "displacement_cc": 1598,
+      "cylinders": null,
+      "power_hp": 115,
+      "torque_nm": null,
+      "transmission": null,
+      "drivetrain": null,
+      "stock_specs": {
+        "zero_to_100_s": null,
+        "top_speed_kmh": null,
+        "fuel_economy_combined_l100": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null,
+        "curb_weight_kg": null
+      },
+      "tuning": {
+        "stage1_hp": null,
+        "stage1_nm": null,
+        "stage2_hp": null,
+        "stage2_nm": null,
+        "status": "not-yet-sourced"
+      },
+      "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
+      "market_scope": "UK listing identifies Vivaro 1.6 CDTi 115 bhp, 1598 cc and Bosch EDC17C42.",
+      "provenance": {
+        "source_name": "Celtic Tuning UK — Vivaro 1.6 CDTi 115",
+        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/vauxhall/vivaro-2015/diesel/1-6-cdti-115-bhp-2015-2016-ECU-remap-chiptuning/stage-1",
+        "source_license": "Reference summaries only; no proprietary files copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "uk-mercedes-sprinter-w906-2014-18-313-513cdi-129-crd23",
+      "kind": "van",
+      "make_id": "mercedes-benz",
+      "make": "Mercedes-Benz",
+      "model": "Sprinter",
+      "generation": "Sprinter W906",
+      "year_from": 2014,
+      "year_to": 2018,
+      "body_type": "Light commercial van",
+      "engine_code": null,
+      "engine_label": "313–513 CDI (129 HP)",
+      "fuel_type": "Diesel",
+      "displacement_cc": 2143,
+      "cylinders": null,
+      "power_hp": 129,
+      "torque_nm": null,
+      "transmission": null,
+      "drivetrain": null,
+      "stock_specs": {
+        "zero_to_100_s": null,
+        "top_speed_kmh": null,
+        "fuel_economy_combined_l100": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null,
+        "curb_weight_kg": null
+      },
+      "tuning": {
+        "stage1_hp": null,
+        "stage1_nm": null,
+        "stage2_hp": null,
+        "stage2_nm": null,
+        "status": "not-yet-sourced"
+      },
+      "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
+      "market_scope": "UK listing identifies Sprinter W906 313–513 CDI 129 bhp, 2143 cc and Delphi CRD2/CRD3.",
+      "provenance": {
+        "source_name": "Celtic Tuning UK — Sprinter W906 313–513 CDI 129",
+        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/mercedes-benz/sprinter-w906-2014-2018/diesel/313-513-cdi-129-bhp-2014-ECU-remap-chiptuning/stage-1",
+        "source_license": "Reference summaries only; no proprietary files copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
     }
   ],
   "generated_at": "2026-12-17"
