@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0.0",
+  "vehicle": {
+    "id": "string",
+    "kind": "car|van",
+    "make_id": "string",
+    "model": "string",
+    "generation": "string|null",
+    "year_from": "integer|null",
+    "year_to": "integer|null",
+    "body_type": "string|null",
+    "market": "string|null",
+    "source": "provenance"
+  },
+  "engine": {
+    "id": "string",
+    "vehicle_id": "string",
+    "engine_code": "string|null",
+    "label": "string|null",
+    "fuel_type": "string|null",
+    "displacement_cc": "integer|null",
+    "cylinders": "integer|null",
+    "power_kw": "number|null",
+    "power_hp": "number|null",
+    "torque_nm": "number|null",
+    "transmission": "string|null",
+    "drivetrain": "string|null",
+    "stock_specs_verified": "boolean",
+    "source": "provenance"
+  },
+  "ecu": {
+    "id": "string",
+    "engine_id": "string|null",
+    "manufacturer": "string|null",
+    "family": "string|null",
+    "hardware_numbers": [
+      "string"
+    ],
+    "software_numbers": [
+      "string"
+    ],
+    "processor": "string|null",
+    "read_methods": [
+      "string"
+    ],
+    "write_methods": [
+      "string"
+    ],
+    "notes": "string|null",
+    "source": "provenance"
+  },
+  "tuning": {
+    "id": "string",
+    "engine_id": "string",
+    "stage": "stock|eco|stage1|stage2|stage3|custom",
+    "fuel_type": "string|null",
+    "gearbox": "string|null",
+    "power_hp_stock": "number|null",
+    "power_hp_tuned": "number|null",
+    "torque_nm_stock": "number|null",
+    "torque_nm_tuned": "number|null",
+    "verified": "boolean",
+    "verification_method": "string|null",
+    "source": "provenance",
+    "notes": "string|null"
+  },
+  "file_metadata": {
+    "id": "string",
+    "engine_id": "string",
+    "ecu_id": "string|null",
+    "file_type": "ori|mod|bench|virtual_read|other",
+    "software_number": "string|null",
+    "checksum_status": "unknown|valid|invalid|not_applicable",
+    "compatibility_notes": "string|null",
+    "binary_location": "private_reference|null",
+    "public_download": false,
+    "source": "provenance"
+  },
+  "provenance": {
+    "source_name": "string",
+    "source_url": "string|null",
+    "source_record_id": "string|null",
+    "source_license": "string|null",
+    "retrieved_at": "ISO-8601",
+    "verification_status": "source-listed|verified|community-submitted|estimated"
+  }
+}
