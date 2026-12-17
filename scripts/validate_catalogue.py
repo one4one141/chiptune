@@ -25,6 +25,7 @@ overrides = load("uk-vehicle-overrides.json")
 matches = load("vehicle-ecu-matches.json")
 ecus = load("ecus.json")
 coverage = load("uk-coverage.json")
+tuning = load("tuning.json")
 
 make_ids = set(market.get("make_ids", []))
 index_ids = {x.get("id") for x in index.get("data", [])}
@@ -101,6 +102,27 @@ for make_id in {x.get("make_id") for x in override_rows}:
     if not (ROOT / "engines" / f"{make_id}.json").exists():
         errors.append(f"Missing engine shard for supplement make {make_id}")
 
+tuning_rows = tuning.get("data", [])
+tuning_ids = [x.get("id") for x in tuning_rows]
+if len(tuning_ids) != len(set(tuning_ids)):
+    errors.append("Duplicate IDs in tuning references")
+if tuning.get("count") != len(tuning_rows):
+    errors.append("Tuning reference count is stale")
+for row in tuning_rows:
+    rid = row.get("id", "<missing id>")
+    if rid not in override_ids:
+        errors.append(f"{rid}: tuning reference has no matching UK vehicle supplement")
+    if row.get("status") not in {"source-listed", "verified"}:
+        errors.append(f"{rid}: invalid tuning reference status")
+    if not row.get("source", {}).get("url", "").startswith("https://"):
+        errors.append(f"{rid}: tuning reference is missing an HTTPS source")
+    for group in ("stock", "stage1", "stage2"):
+        values = row.get(group) or {}
+        for field in ("power_hp", "torque_nm"):
+            value = values.get(field)
+            if value is not None and value <= 0:
+                errors.append(f"{rid}: invalid {group}.{field}")
+
 print(f"UK makes in scope: {len(make_ids)}")
 print(f"Supplemental vehicle variants: {len(override_rows)}")
 print(f"Vehicle-to-ECU references: {len(match_rows)}")
@@ -113,6 +135,8 @@ if coverage:
         errors.append("UK coverage report supplement count is stale")
     if coverage.get("uk_supplement", {}).get("ecu_match_references") != len(match_rows):
         errors.append("UK coverage report ECU match count is stale")
+    if coverage.get("uk_supplement", {}).get("tuning_records", 0) != len(tuning_rows):
+        errors.append("UK coverage report tuning count is stale")
 
 print(f"Warnings: {len(warnings)}")
 for item in warnings:
