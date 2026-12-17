@@ -4,21 +4,21 @@
   "description": "Supplemental UK-focused light commercial vehicle candidates absent from the upstream international engine catalogue. Source-listed, not VIN-verified.",
   "data": [
     {
-      "id": "uk-ford-transit-connect-ii-2020-15-ecoblue-75-bega-md1cs005",
+      "id": "uk-ford-transit-connect-iii-2021-15-ecoblue-100-z2ga-md1cs005",
       "kind": "van",
       "make_id": "ford",
       "make": "Ford",
       "model": "Transit Connect",
-      "generation": "Transit Connect II (Facelift)",
-      "year_from": 2020,
-      "year_to": 2022,
+      "generation": "Transit Connect III (2021)",
+      "year_from": 2021,
+      "year_to": 2023,
       "body_type": "Light commercial van",
-      "engine_code": "BEGA",
-      "engine_label": "1.5L EcoBlue (75 HP)",
+      "engine_code": "Z2GA",
+      "engine_label": "1.5L EcoBlue (100 HP)",
       "fuel_type": "Diesel",
       "displacement_cc": 1499,
       "cylinders": null,
-      "power_hp": 75,
+      "power_hp": 100,
       "torque_nm": null,
       "transmission": null,
       "drivetrain": null,
@@ -40,7 +40,7 @@
         "status": "not-yet-sourced"
       },
       "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
-      "market_scope": "UK-market model candidate. ECU application is source-listed, not independently confirmed against UK VINs. Verify build date, engine code and full ECU label.",
+      "market_scope": "UK-market model candidate. Multiple ECU variants are listed for this engine; confirm whether MD1CS005 or MD1CS025 is actually fitted by checking VIN and ECU label.",
       "provenance": {
         "source_name": "BRPROG; EUROSPORTS OBD Vehicle List 2026",
         "source_url": "https://portal.brprog.fr/vehicles/ford/transit-connect?lang=en",
@@ -96,21 +96,21 @@
       }
     },
     {
-      "id": "uk-ford-transit-connect-iii-2021-15-ecoblue-100-z2ga-md1cs005",
+      "id": "uk-ford-transit-connect-ii-2020-15-ecoblue-75-bega-md1cs005",
       "kind": "van",
       "make_id": "ford",
       "make": "Ford",
       "model": "Transit Connect",
-      "generation": "Transit Connect III (2021)",
-      "year_from": 2021,
-      "year_to": 2023,
+      "generation": "Transit Connect II (Facelift)",
+      "year_from": 2020,
+      "year_to": 2022,
       "body_type": "Light commercial van",
-      "engine_code": "Z2GA",
-      "engine_label": "1.5L EcoBlue (100 HP)",
+      "engine_code": "BEGA",
+      "engine_label": "1.5L EcoBlue (75 HP)",
       "fuel_type": "Diesel",
       "displacement_cc": 1499,
       "cylinders": null,
-      "power_hp": 100,
+      "power_hp": 75,
       "torque_nm": null,
       "transmission": null,
       "drivetrain": null,
@@ -132,7 +132,7 @@
         "status": "not-yet-sourced"
       },
       "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
-      "market_scope": "UK-market model candidate. Multiple ECU variants are listed for this engine; confirm whether MD1CS005 or MD1CS025 is actually fitted by checking VIN and ECU label.",
+      "market_scope": "UK-market model candidate. ECU application is source-listed, not independently confirmed against UK VINs. Verify build date, engine code and full ECU label.",
       "provenance": {
         "source_name": "BRPROG; EUROSPORTS OBD Vehicle List 2026",
         "source_url": "https://portal.brprog.fr/vehicles/ford/transit-connect?lang=en",
@@ -140,6 +140,256 @@
         "retrieved_at": "2026-12-17",
         "verification_status": "source-listed"
       }
+    },
+    {
+      "id": "uk-vauxhall-vivaro-c-2019-15-turbo-d-102-md1cs003",
+      "kind": "van",
+      "make_id": "vauxhall",
+      "make": "Vauxhall",
+      "model": "Vivaro",
+      "generation": "Vivaro C (2019)",
+      "year_from": 2019,
+      "year_to": 2025,
+      "body_type": "Light commercial van",
+      "engine_code": null,
+      "manufacturer_engine_identifiers": [
+        "D15DT",
+        "F15DT"
+      ],
+      "engine_label": "1.5L Turbo D (102 HP)",
+      "fuel_type": "Diesel",
+      "displacement_cc": 1499,
+      "cylinders": 4,
+      "power_hp": 102,
+      "torque_nm": 270,
+      "transmission": null,
+      "drivetrain": null,
+      "stock_specs": {
+        "zero_to_100_s": null,
+        "top_speed_kmh": null,
+        "fuel_economy_combined_l100": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null,
+        "curb_weight_kg": null
+      },
+      "tuning": {
+        "stage1_hp": null,
+        "stage1_nm": null,
+        "stage2_hp": null,
+        "stage2_nm": null,
+        "status": "not-yet-sourced"
+      },
+      "market_validation_status": "UK model candidate · VIN/ECU confirmation required",
+      "market_scope": "Vauxhall UK owner manual documents the Vivaro C engine family; BRPROG lists 1.5 CDTi 102 hp with Bosch MD1CS003. The BRPROG engine alias is not assumed to be identical to the manual's D15DT/F15DT identifiers; confirm vehicle VIN and ECU label.",
+      "provenance": {
+        "source_name": "Vauxhall owner manual; BRPROG",
+        "source_url": "https://www.vauxhall.co.uk/content/dam/vauxhall/Home/PDFs/owners/owners-manuals/new-vivaro/vivaro-owners-manual-june-2020.pdf",
+        "source_license": "Reference summaries only; no proprietary files copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "uk-vauxhall-vivaro-c-2019-15-turbo-d-120-md1cs003",
+      "kind": "van",
+      "make_id": "vauxhall",
+      "make": "Vauxhall",
+      "model": "Vivaro",
+      "generation": "Vivaro C (2019)",
+      "year_from": 2019,
+      "year_to": 2025,
+      "body_type": "Light commercial van",
+      "engine_code": null,
+      "manufacturer_engine_identifiers": [
+        "D15DTH",
+        "F15DTH"
+      ],
+      "engine_label": "1.5L Turbo D (120 HP)",
+      "fuel_type": "Diesel",
+      "displacement_cc": 1499,
+      "cylinders": 4,
+      "power_hp": 120,
+      "torque_nm": 300,
+      "transmission": null,
+      "drivetrain": null,
+      "stock_specs": {
+        "zero_to_100_s": null,
+        "top_speed_kmh": null,
+        "fuel_economy_combined_l100": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null,
+        "curb_weight_kg": null
+      },
+      "tuning": {
+        "stage1_hp": null,
+        "stage1_nm": null,
+        "stage2_hp": null,
+        "stage2_nm": null,
+        "status": "not-yet-sourced"
+      },
+      "market_validation_status": "UK model candidate · VIN/ECU confirmation required",
+      "market_scope": "Vauxhall UK owner manual documents the Vivaro C engine family; BRPROG lists 1.5 CDTi 120 hp with Bosch MD1CS003. The BRPROG engine alias is not assumed to be identical to the manual's D15DTH/F15DTH identifiers; confirm vehicle VIN and ECU label.",
+      "provenance": {
+        "source_name": "Vauxhall owner manual; BRPROG",
+        "source_url": "https://www.vauxhall.co.uk/content/dam/vauxhall/Home/PDFs/owners/owners-manuals/new-vivaro/vivaro-owners-manual-june-2020.pdf",
+        "source_license": "Reference summaries only; no proprietary files copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "uk-vauxhall-vivaro-c-2019-20-turbo-d-122-dcm71a",
+      "kind": "van",
+      "make_id": "vauxhall",
+      "make": "Vauxhall",
+      "model": "Vivaro",
+      "generation": "Vivaro C (2019)",
+      "year_from": 2019,
+      "year_to": 2025,
+      "body_type": "Light commercial van",
+      "engine_code": "D20DTL",
+      "manufacturer_engine_identifiers": [
+        "D20DTL"
+      ],
+      "engine_label": "2.0L Turbo D (122 HP)",
+      "fuel_type": "Diesel",
+      "displacement_cc": 1997,
+      "cylinders": 4,
+      "power_hp": 122,
+      "torque_nm": 340,
+      "transmission": null,
+      "drivetrain": null,
+      "stock_specs": {
+        "zero_to_100_s": null,
+        "top_speed_kmh": null,
+        "fuel_economy_combined_l100": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null,
+        "curb_weight_kg": null
+      },
+      "tuning": {
+        "stage1_hp": null,
+        "stage1_nm": null,
+        "stage2_hp": null,
+        "stage2_nm": null,
+        "status": "not-yet-sourced"
+      },
+      "market_validation_status": "UK model candidate · VIN/ECU confirmation required",
+      "market_scope": "Vauxhall manual lists D20DTL 2.0 Turbo at 90 kW; Dyno Files lists the Vivaro 2.0d 122 hp with Delphi DCM7.1A. Match is source-listed only; confirm exact ECU label and software.",
+      "provenance": {
+        "source_name": "Vauxhall owner manual; Dyno Files; Snap-on UK",
+        "source_url": "https://www.vauxhall.co.uk/content/dam/vauxhall/Home/PDFs/owners/owners-manuals/new-vivaro/vivaro-owners-manual-june-2020.pdf",
+        "source_license": "Reference summaries only; no proprietary files copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "uk-vauxhall-vivaro-c-2019-20-turbo-d-150-dcm71a",
+      "kind": "van",
+      "make_id": "vauxhall",
+      "make": "Vauxhall",
+      "model": "Vivaro",
+      "generation": "Vivaro C (2019)",
+      "year_from": 2019,
+      "year_to": 2025,
+      "body_type": "Light commercial van",
+      "engine_code": "D20DTH",
+      "manufacturer_engine_identifiers": [
+        "A20DTH",
+        "D20DTH"
+      ],
+      "engine_label": "2.0L Turbo D (150 HP)",
+      "fuel_type": "Diesel",
+      "displacement_cc": 1997,
+      "cylinders": 4,
+      "power_hp": 150,
+      "torque_nm": 370,
+      "transmission": null,
+      "drivetrain": null,
+      "stock_specs": {
+        "zero_to_100_s": null,
+        "top_speed_kmh": null,
+        "fuel_economy_combined_l100": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null,
+        "curb_weight_kg": null
+      },
+      "tuning": {
+        "stage1_hp": null,
+        "stage1_nm": null,
+        "stage2_hp": null,
+        "stage2_nm": null,
+        "status": "not-yet-sourced"
+      },
+      "market_validation_status": "UK model candidate · VIN/ECU confirmation required",
+      "market_scope": "Vauxhall manual lists A20DTH/D20DTH 2.0 Turbo at 110 kW; Dyno Files lists Vivaro 2.0d 150 hp with Delphi DCM7.1A. Confirm exact engine identifier, ECU label and software.",
+      "provenance": {
+        "source_name": "Vauxhall owner manual; Dyno Files; Snap-on UK",
+        "source_url": "https://www.vauxhall.co.uk/content/dam/vauxhall/Home/PDFs/owners/owners-manuals/new-vivaro/vivaro-owners-manual-june-2020.pdf",
+        "source_license": "Reference summaries only; no proprietary files copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "uk-vauxhall-vivaro-c-2019-20-turbo-d-177-dcm71a",
+      "kind": "van",
+      "make_id": "vauxhall",
+      "make": "Vauxhall",
+      "model": "Vivaro",
+      "generation": "Vivaro C (2019)",
+      "year_from": 2019,
+      "year_to": 2025,
+      "body_type": "Light commercial van",
+      "engine_code": "D20DTR",
+      "manufacturer_engine_identifiers": [
+        "D20DTR",
+        "F20DTR"
+      ],
+      "engine_label": "2.0L Turbo D (177 HP)",
+      "fuel_type": "Diesel",
+      "displacement_cc": 1997,
+      "cylinders": 4,
+      "power_hp": 177,
+      "torque_nm": 400,
+      "transmission": null,
+      "drivetrain": null,
+      "stock_specs": {
+        "zero_to_100_s": null,
+        "top_speed_kmh": null,
+        "fuel_economy_combined_l100": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null,
+        "curb_weight_kg": null
+      },
+      "tuning": {
+        "stage1_hp": null,
+        "stage1_nm": null,
+        "stage2_hp": null,
+        "stage2_nm": null,
+        "status": "not-yet-sourced"
+      },
+      "market_validation_status": "UK model candidate · VIN/ECU confirmation required",
+      "market_scope": "Vauxhall manual lists D20DTR/F20DTR 2.0 Turbo at 130 kW; Dyno Files lists Vivaro 2.0d 177 hp with Delphi DCM7.1A. Confirm exact engine identifier, ECU label and software.",
+      "provenance": {
+        "source_name": "Vauxhall owner manual; Dyno Files; Snap-on UK",
+        "source_url": "https://www.vauxhall.co.uk/content/dam/vauxhall/Home/PDFs/owners/owners-manuals/new-vivaro/vivaro-owners-manual-june-2020.pdf",
+        "source_license": "Reference summaries only; no proprietary files copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
     }
-  ]
+  ],
+  "generated_at": "2026-12-17T20:10:00+00:00"
 }
