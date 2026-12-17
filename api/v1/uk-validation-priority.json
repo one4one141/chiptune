@@ -157,7 +157,18 @@
           "make": "Ford",
           "model": "Transit",
           "registered_vehicles_2025": 495971,
-          "validation_status": "not-started"
+          "validation_status": "evidence-found-needs-ECU-variant-confirmation",
+          "research_note": "Added 2019–2022 Transit IV facelift 2.0 EcoBlue 170 and 185 hp candidate rows. ECUFILES lists MD1CS027 / SID211 / SID212 EVO / SID213 alternatives for 170 hp and SID212 for 185 hp. Do not apply Transit Custom listings to Transit without exact model confirmation; validate VIN and ECU label.",
+          "sources": [
+            {
+              "title": "ECUFILES — Ford Transit 2.0 EcoBlue ECU applications",
+              "url": "https://ecufiles.com/chip-tuning/solutions/dpf-opf-gpf-off/ford/transit/"
+            },
+            {
+              "title": "Wayside Performance — Ford Transit remapping and SID212",
+              "url": "https://wayside-performance.co.uk/pages/ford-transit-remapping"
+            }
+          ]
         },
         {
           "rank": 3,
