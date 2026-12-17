@@ -3,6 +3,8 @@ name: Refresh vehicle catalogue
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'api/v1/**'
   workflow_dispatch:
   schedule:
     - cron: "17 5 * * 1"
