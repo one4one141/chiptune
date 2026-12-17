@@ -7253,8 +7253,8 @@
         "year_from": 2015,
         "year_to": 2020,
         "engine_code": null,
-        "engine_label": null,
-        "fuel_type": "2.0 TD4 (177 HP)"
+        "engine_label": "2.0 TD4 (177 HP)",
+        "fuel_type": "Diesel"
       },
       "ecu": {
         "manufacturer": "Bosch",
@@ -7270,13 +7270,12 @@
       "evidence_summary": "Celtic Tuning UK lists Discovery Sport 2.0 TD4 177 bhp with Bosch EDC17CP55.",
       "sources": [
         {
-          "title": 177,
-          "url": "Celtic Tuning UK — Discovery Sport 2.0 TD4 177",
+          "title": "https://www.celtictuning.co.uk/services/performance-stats/land-rover/discovery-sport-2015/diesel/2-0-td4-177-bhp-2015-ECU-remap-chiptuning/eco",
+          "url": "UK listing identifies Discovery Sport 2.0 TD4 177 bhp, 1999 cc and Bosch EDC17CP55.",
           "source_type": "UK_vehicle_application_listing",
           "accessed_at": "2026-12-17"
         }
-      ],
-      "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/land-rover/discovery-sport-2015/diesel/2-0-td4-177-bhp-2015-ECU-remap-chiptuning/eco"
+      ]
     },
     {
       "id": "uk-dacia-duster-2018-26-15dci-110-edc17c84-ecu",
