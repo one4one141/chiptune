@@ -327,7 +327,18 @@
           "make": "Renault",
           "model": "Trafic",
           "registered_vehicles_2025": 165658,
-          "validation_status": "not-started"
+          "validation_status": "evidence-found-needs-UK-confirmation",
+          "research_note": "Added four Trafic III facelift 2.0 Blue dCi candidates (120/145/170/190 hp) with Bosch MD1CS006 source-listed ECU references. The 170 hp application has alternative ECU references in some coverage data; confirm full ECU label, VIN and calibration. Earlier 1.6 dCi generations remain to be researched.",
+          "sources": [
+            {
+              "title": "AutoTuner Bosch MD1CS006 Renault Trafic application list",
+              "url": "https://us.autotuner.com/pages/ecu/bosch-md1cs006-tc298"
+            },
+            {
+              "title": "ECUFILES Renault Trafic ECU application list",
+              "url": "https://ecufiles.com/chip-tuning/cars/renault/trafic/"
+            }
+          ]
         },
         {
           "rank": 10,
