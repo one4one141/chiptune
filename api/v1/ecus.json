@@ -1,7 +1,369 @@
 {
   "schema_version": "1.0.0",
   "generated_at": "2026-12-17",
-  "data_status": "awaiting-enrichment",
-  "count": 0,
-  "data": []
+  "data_status": "reference-families-added_vehicle_fitment_not_yet_verified",
+  "count": 14,
+  "note": "Family-level identification references only. A family name is not proof of exact ECU identity or vehicle compatibility. Confirm the full ECU label, OEM part number, hardware number and software/calibration ID before selecting files or procedures.",
+  "data": [
+    {
+      "id": "bosch-edc15",
+      "manufacturer": "Bosch",
+      "family": "EDC15",
+      "fuel_type": "Diesel",
+      "description": "Older-generation diesel engine management family. Many hardware and software variants exist.",
+      "example_variants": [
+        "EDC15 variants"
+      ],
+      "identification_fields": [
+        "Full ECU label",
+        "ECU manufacturer part number",
+        "Vehicle OEM part number",
+        "Hardware number (HW)",
+        "Software/calibration number (SW)"
+      ],
+      "compatibility_status": "not-mapped",
+      "provenance": {
+        "source_name": "Public technical ECU family reference",
+        "source_url": "https://www.ecutunefiles.com/en/ecu-families",
+        "source_license": "Referenced factual summary; no source database copied",
+        "retrieved_at": "2026-12-17T18:05:00Z",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "bosch-edc16",
+      "manufacturer": "Bosch",
+      "family": "EDC16",
+      "fuel_type": "Diesel",
+      "description": "Diesel engine management family succeeding earlier EDC generations; exact suffix and hardware reference matter.",
+      "example_variants": [
+        "EDC16C34",
+        "EDC16CP34"
+      ],
+      "identification_fields": [
+        "Full ECU label",
+        "ECU manufacturer part number",
+        "Vehicle OEM part number",
+        "Hardware number (HW)",
+        "Software/calibration number (SW)"
+      ],
+      "compatibility_status": "not-mapped",
+      "provenance": {
+        "source_name": "Public technical ECU family reference",
+        "source_url": "https://www.ecutunefiles.com/en/ecu-families",
+        "source_license": "Referenced factual summary; no source database copied",
+        "retrieved_at": "2026-12-17T18:05:00Z",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "bosch-edc17",
+      "manufacturer": "Bosch",
+      "family": "EDC17",
+      "fuel_type": "Diesel",
+      "description": "Diesel engine management family with numerous distinct controller variants. Do not treat suffix variants as interchangeable.",
+      "example_variants": [
+        "EDC17C06",
+        "EDC17CP02",
+        "EDC17C46"
+      ],
+      "identification_fields": [
+        "Full ECU label",
+        "ECU manufacturer part number",
+        "Vehicle OEM part number",
+        "Hardware number (HW)",
+        "Software/calibration number (SW)"
+      ],
+      "compatibility_status": "not-mapped",
+      "provenance": {
+        "source_name": "Public technical ECU family reference",
+        "source_url": "https://www.ecutunefiles.com/en/ecu-families",
+        "source_license": "Referenced factual summary; no source database copied",
+        "retrieved_at": "2026-12-17T18:05:00Z",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "bosch-me7",
+      "manufacturer": "Bosch",
+      "family": "ME7",
+      "fuel_type": "Petrol",
+      "description": "Petrol engine management family. Confirm the complete variant and ECU part number.",
+      "example_variants": [
+        "ME7 variants"
+      ],
+      "identification_fields": [
+        "Full ECU label",
+        "ECU manufacturer part number",
+        "Vehicle OEM part number",
+        "Hardware number (HW)",
+        "Software/calibration number (SW)"
+      ],
+      "compatibility_status": "not-mapped",
+      "provenance": {
+        "source_name": "Public technical ECU family reference",
+        "source_url": "https://ecupinouts.com/en/bosch-pinouts/",
+        "source_license": "Referenced factual summary; no source database copied",
+        "retrieved_at": "2026-12-17T18:05:00Z",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "bosch-me9",
+      "manufacturer": "Bosch",
+      "family": "ME9",
+      "fuel_type": "Petrol",
+      "description": "Petrol engine management family; the complete hardware and software identifiers are needed for exact matching.",
+      "example_variants": [
+        "ME9 variants"
+      ],
+      "identification_fields": [
+        "Full ECU label",
+        "ECU manufacturer part number",
+        "Vehicle OEM part number",
+        "Hardware number (HW)",
+        "Software/calibration number (SW)"
+      ],
+      "compatibility_status": "not-mapped",
+      "provenance": {
+        "source_name": "Public technical ECU family reference",
+        "source_url": "https://ecupinouts.com/en/bosch-pinouts/",
+        "source_license": "Referenced factual summary; no source database copied",
+        "retrieved_at": "2026-12-17T18:05:00Z",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "bosch-med17",
+      "manufacturer": "Bosch",
+      "family": "MED17",
+      "fuel_type": "Petrol",
+      "description": "Petrol direct-injection engine management family with multiple hardware and software variants.",
+      "example_variants": [
+        "MED17.5",
+        "MED17.7.2"
+      ],
+      "identification_fields": [
+        "Full ECU label",
+        "ECU manufacturer part number",
+        "Vehicle OEM part number",
+        "Hardware number (HW)",
+        "Software/calibration number (SW)"
+      ],
+      "compatibility_status": "not-mapped",
+      "provenance": {
+        "source_name": "Public technical ECU family reference",
+        "source_url": "https://www.ecutunefiles.com/en/ecu-families",
+        "source_license": "Referenced factual summary; no source database copied",
+        "retrieved_at": "2026-12-17T18:05:00Z",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "bosch-md1",
+      "manufacturer": "Bosch",
+      "family": "MD1",
+      "fuel_type": "Diesel",
+      "description": "Modern diesel engine-control family. Exact suffix and OEM identifiers are required.",
+      "example_variants": [
+        "MD1 variants"
+      ],
+      "identification_fields": [
+        "Full ECU label",
+        "ECU manufacturer part number",
+        "Vehicle OEM part number",
+        "Hardware number (HW)",
+        "Software/calibration number (SW)"
+      ],
+      "compatibility_status": "not-mapped",
+      "provenance": {
+        "source_name": "Public technical ECU family reference",
+        "source_url": "https://axionautomotive.co.uk/repair-guides/bosch-edc17-md1-mg1-continental-sid-simos-and-delphi-dcm-identify-your-ecu/",
+        "source_license": "Referenced factual summary; no source database copied",
+        "retrieved_at": "2026-12-17T18:05:00Z",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "bosch-mg1",
+      "manufacturer": "Bosch",
+      "family": "MG1",
+      "fuel_type": "Petrol",
+      "description": "Modern petrol engine-control family. Exact suffix and OEM identifiers are required.",
+      "example_variants": [
+        "MG1 variants"
+      ],
+      "identification_fields": [
+        "Full ECU label",
+        "ECU manufacturer part number",
+        "Vehicle OEM part number",
+        "Hardware number (HW)",
+        "Software/calibration number (SW)"
+      ],
+      "compatibility_status": "not-mapped",
+      "provenance": {
+        "source_name": "Public technical ECU family reference",
+        "source_url": "https://axionautomotive.co.uk/repair-guides/bosch-edc17-md1-mg1-continental-sid-simos-and-delphi-dcm-identify-your-ecu/",
+        "source_license": "Referenced factual summary; no source database copied",
+        "retrieved_at": "2026-12-17T18:05:00Z",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "continental-sid",
+      "manufacturer": "Continental / Siemens",
+      "family": "SID",
+      "fuel_type": "Diesel",
+      "description": "Diesel engine ECU family. SID sub-families are distinct; verify the complete designation and part numbers.",
+      "example_variants": [
+        "SID803A",
+        "SID807",
+        "SID307"
+      ],
+      "identification_fields": [
+        "Full ECU label",
+        "ECU manufacturer part number",
+        "Vehicle OEM part number",
+        "Hardware number (HW)",
+        "Software/calibration number (SW)"
+      ],
+      "compatibility_status": "not-mapped",
+      "provenance": {
+        "source_name": "Public technical ECU family reference",
+        "source_url": "https://ecupinouts.com/en/continental-pinouts/",
+        "source_license": "Referenced factual summary; no source database copied",
+        "retrieved_at": "2026-12-17T18:05:00Z",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "continental-simos",
+      "manufacturer": "Continental / Siemens",
+      "family": "SIMOS",
+      "fuel_type": "Petrol",
+      "description": "Petrol engine ECU family used across multiple generations and variants. The full SIMOS version is essential.",
+      "example_variants": [
+        "Simos 18.1",
+        "PCR2.1 (related VAG diesel reference)"
+      ],
+      "identification_fields": [
+        "Full ECU label",
+        "ECU manufacturer part number",
+        "Vehicle OEM part number",
+        "Hardware number (HW)",
+        "Software/calibration number (SW)"
+      ],
+      "compatibility_status": "not-mapped",
+      "provenance": {
+        "source_name": "Public technical ECU family reference",
+        "source_url": "https://auto24parts.com/en/continental",
+        "source_license": "Referenced factual summary; no source database copied",
+        "retrieved_at": "2026-12-17T18:05:00Z",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "continental-ems",
+      "manufacturer": "Continental",
+      "family": "EMS",
+      "fuel_type": "Petrol / diesel",
+      "description": "Engine management system family designation used across different applications. Confirm the exact EMS number and OEM part reference.",
+      "example_variants": [
+        "EMS31xx",
+        "EMS22xx"
+      ],
+      "identification_fields": [
+        "Full ECU label",
+        "ECU manufacturer part number",
+        "Vehicle OEM part number",
+        "Hardware number (HW)",
+        "Software/calibration number (SW)"
+      ],
+      "compatibility_status": "not-mapped",
+      "provenance": {
+        "source_name": "Public technical ECU family reference",
+        "source_url": "https://ecupinouts.com/en/continental-pinouts/",
+        "source_license": "Referenced factual summary; no source database copied",
+        "retrieved_at": "2026-12-17T18:05:00Z",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "delphi-dcm",
+      "manufacturer": "Delphi",
+      "family": "DCM",
+      "fuel_type": "Diesel",
+      "description": "Diesel common-rail engine ECU family. The numeric suffix identifies a specific variant and must be recorded.",
+      "example_variants": [
+        "DCM1.2",
+        "DCM3.x",
+        "DCM6.x"
+      ],
+      "identification_fields": [
+        "Full ECU label",
+        "ECU manufacturer part number",
+        "Vehicle OEM part number",
+        "Hardware number (HW)",
+        "Software/calibration number (SW)"
+      ],
+      "compatibility_status": "not-mapped",
+      "provenance": {
+        "source_name": "Public technical ECU family reference",
+        "source_url": "https://www.ecutunefiles.com/en/ecu-families",
+        "source_license": "Referenced factual summary; no source database copied",
+        "retrieved_at": "2026-12-17T18:05:00Z",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "magneti-marelli-mjd",
+      "manufacturer": "Magneti Marelli",
+      "family": "MJD",
+      "fuel_type": "Diesel",
+      "description": "Diesel engine ECU family designation. Exact controller and OEM references are required.",
+      "example_variants": [
+        "MJD variants"
+      ],
+      "identification_fields": [
+        "Full ECU label",
+        "ECU manufacturer part number",
+        "Vehicle OEM part number",
+        "Hardware number (HW)",
+        "Software/calibration number (SW)"
+      ],
+      "compatibility_status": "not-mapped",
+      "provenance": {
+        "source_name": "Public technical ECU family reference",
+        "source_url": "https://kat.karazajac.io/ecu_catalog.html",
+        "source_license": "Referenced factual summary; no source database copied",
+        "retrieved_at": "2026-12-17T18:05:00Z",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "magneti-marelli-iaw",
+      "manufacturer": "Magneti Marelli",
+      "family": "IAW",
+      "fuel_type": "Petrol",
+      "description": "Petrol engine management family designation covering multiple distinct variants.",
+      "example_variants": [
+        "IAW variants"
+      ],
+      "identification_fields": [
+        "Full ECU label",
+        "ECU manufacturer part number",
+        "Vehicle OEM part number",
+        "Hardware number (HW)",
+        "Software/calibration number (SW)"
+      ],
+      "compatibility_status": "not-mapped",
+      "provenance": {
+        "source_name": "Public technical ECU family reference",
+        "source_url": "https://kat.karazajac.io/ecu_catalog.html",
+        "source_license": "Referenced factual summary; no source database copied",
+        "retrieved_at": "2026-12-17T18:05:00Z",
+        "verification_status": "source-listed"
+      }
+    }
+  ]
 }
