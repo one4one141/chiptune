@@ -60,20 +60,12 @@
           "make": "Ford",
           "model": "Focus",
           "registered_vehicles_2025": 948212,
-          "validation_status": "evidence-found-needs-catalogue-review",
-          "research_note": "Created a separate UK Focus supplement for MkIII facelift 1.5 TDCi 95/120 hp and MkIV 1.5 EcoBlue 95/120 hp. ECU candidates are source-listed (EDC17C70 / MD1CS005); engine-code pairings and all year/build variations require VIN-level validation. This supplement is not a complete Focus catalogue.",
+          "validation_status": "evidence-found-needs-UK-confirmation",
+          "research_note": "Expanded Focus MkIV with 1.0 EcoBoost 100/125 hp (Bosch MEDG17.0) and 2.0 TDCi 150 hp candidate. The 2.0 TDCi listing does not specify ECU, so no ECU match is asserted.",
           "sources": [
             {
-              "title": "Haynes UK — Ford Focus engine codes and model coverage",
-              "url": "https://uk.haynes.com/pages/odb-fault-codes-car-ford-focus"
-            },
-            {
-              "title": "Celtic Tuning — Ford Focus 1.5 TDCi 120 bhp",
-              "url": "https://www.celtictuning.co.uk/services/performance-stats/ford/focus-2011/diesel/1-5-tdci-120-bhp-2015-ECU-remap-chiptuning/economy"
-            },
-            {
-              "title": "Rapid Racing — Ford 1.5 EcoBlue applications",
-              "url": "https://www.rapidracing.pro/supported-tunes/ford/engine/1-5-ecoblue"
+              "title": "AutoTuner Focus MkIV vehicle list",
+              "url": "https://proremaps.co.uk/wp-content/uploads/2020/11/Autotuner_Vehicle_List_04_2020.pdf"
             }
           ]
         },
@@ -125,11 +117,11 @@
           "model": "Astra",
           "registered_vehicles_2025": 608488,
           "validation_status": "evidence-found-needs-UK-confirmation",
-          "research_note": "Expanded Astra K with 1.6 CDTi 110/136 hp (AC Delco E98) and 1.5 HDi 100 hp (Bosch MD1CS003), in addition to Astra J entries.",
+          "research_note": "Added Astra K 1.4 Turbo 150 hp (B14XFT) with AC Delco E80, extending current 1.6 CDTi and 1.5 HDi coverage.",
           "sources": [
             {
-              "title": "EcoPower Remaps Vauxhall Astra applications",
-              "url": "https://www.ecopower-remaps.co.uk/product/639/vauxhall-astra-ecu-chip-tuning"
+              "title": "EcoPower Remaps Astra K 1.4T 150",
+              "url": "https://ecopower-remaps.co.uk/product/639/vauxhall-astra-ecu-chip-tuning"
             }
           ]
         },
@@ -153,11 +145,11 @@
           "model": "A3",
           "registered_vehicles_2025": 527930,
           "validation_status": "evidence-found-needs-UK-confirmation",
-          "research_note": "Added Audi A3 8V 2.0 TDI 150 hp, 1968 cc, Bosch EDC17C64 from UK tuning application listing. This is not a complete A3 engine catalogue.",
+          "research_note": "Added Audi A3 8Y facelift 2024-on 2.0 TDI 150 hp with Bosch MD1CS104 source-listed reference. Confirm exact ECU label and software before compatibility decisions.",
           "sources": [
             {
-              "title": "Celtic Tuning Audi A3 8V 2.0 TDI 150",
-              "url": "https://www.celtictuning.co.uk/services/performance-stats/audi/a3-8v-2012-2019/diesel/2-0-tdi-150-bhp-2012-ECU-remap-chiptuning/stage-1"
+              "title": "DC Remapping UK Audi/VW ECU coverage",
+              "url": "https://www.dcremappinguk.com/audi-vw-ecu-unlocking"
             }
           ]
         }
