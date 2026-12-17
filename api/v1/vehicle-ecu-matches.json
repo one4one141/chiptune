@@ -7487,6 +7487,76 @@
         }
       ],
       "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/alfa-romeo/giulia-2016/diesel/2-2-multijet-ii-180-bhp-2016-ECU-remap-chiptuning/stage-1"
+    },
+    {
+      "id": "uk-porsche-macan-95b-2014-18-30tdi-258-edc17cp44-ecu",
+      "vehicle": {
+        "make_id": "porsche",
+        "make": "Porsche",
+        "model": "Macan",
+        "generation": "Macan 95B",
+        "year_from": 2014,
+        "year_to": 2018,
+        "engine_code": null,
+        "engine_label": null,
+        "fuel_type": "3.0 V6 TDI S (258 HP)"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17CP44",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "EcoPower Remaps lists Macan 95B 3.0 TDI 258 hp MCT.BA with Bosch EDC17CP44.",
+      "sources": [
+        {
+          "title": 258,
+          "url": "EcoPower Remaps — Porsche Macan 3.0 TDI 258",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "https://www.ecopower-remaps.co.uk/product/797/porsche-macan-ecu-chip-tuning"
+    },
+    {
+      "id": "uk-subaru-forester-sh-2008-17-20d-147-ecu",
+      "vehicle": {
+        "make_id": "subaru",
+        "make": "Subaru",
+        "model": "Forester",
+        "generation": "Forester SH/SJ",
+        "year_from": 2008,
+        "year_to": 2017,
+        "engine_code": null,
+        "engine_label": null,
+        "fuel_type": "2.0 D Boxer (147 HP)"
+      },
+      "ecu": {
+        "manufacturer": "Denso",
+        "family": "Denso diesel ECU",
+        "variant": "Denso KS / DT / SH7058 / SH7059 / SH72543 / 275700-0101 (source-listed alternatives)",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Pendle Performance lists the Forester 2.0D 147 bhp 2008–2017 with six possible Denso ECU variants; the exact fitted unit must be read from the vehicle.",
+      "sources": [
+        {
+          "title": "Pendle Performance — Subaru Forester 2.0D 147",
+          "url": "https://pendleperformance.com/vehicle/subaru-forester-2-0-d-boxer-147hp2008-2017/",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK application listing identifies Forester 2.0D 147 bhp 2008–2017; ECU alternatives are not interchangeable and require label confirmation."
     }
   ]
 }
