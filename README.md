@@ -23,7 +23,11 @@ The upstream engine dataset is international and does not consistently identify 
 - Do not publish non-UK-only models or engine variants as UK applications. Where market applicability is unclear, leave it out or mark it unconfirmed.
 - Keep cars and light commercial vans; exclude heavy trucks, buses, motorcycles and agricultural vehicles.
 
-The UK make filter is a first scope-control step, not a claim that every engine row for those makes is UK-specific. Variant-level UK validation is an ongoing data task.
+The UK make filter is a first scope-control step, not a claim that every engine row for those makes is UK-specific. Every imported engine card is explicitly labelled **UK fitment not yet verified** until its exact variant is supported by UK evidence. Variant-level UK validation is an ongoing data task.
+
+### UK validation priorities
+
+`api/v1/uk-validation-priority.json` records the ten largest UK car and light-commercial-vehicle models by 2025 registered-vehicle parc, using SMMT Motorparc data. This is a prioritisation queue only; the registration totals are not used to infer engine or ECU compatibility. Work through these models first when collecting UK-specific engine codes, year ranges, drivetrain details and ECU hardware/software references.
 
 ## Data integrity
 Stock specifications and tuning claims are stored separately. Unknown values remain null; estimated or unverified tuning figures must be clearly labelled. Never present generated figures as verified results.
