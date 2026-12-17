@@ -7568,8 +7568,8 @@
         "year_from": 2015,
         "year_to": 2018,
         "engine_code": null,
-        "engine_label": null,
-        "fuel_type": "1.6 Multijet (118 HP)"
+        "engine_label": "1.6 Multijet (118 HP)",
+        "fuel_type": "Diesel"
       },
       "ecu": {
         "manufacturer": "Bosch",
@@ -7582,16 +7582,16 @@
       },
       "match_status": "source-listed",
       "confidence": "medium",
-      "evidence_summary": "Celtic Tuning UK lists Renegade 1.6 Multijet 118 bhp with Bosch EDC17C69.",
+      "evidence_summary": "UK listing identifies Renegade 1.6 Multijet 118 bhp, 1598 cc and Bosch EDC17C69.",
       "sources": [
         {
-          "title": 118,
-          "url": "Celtic Tuning UK — Jeep Renegade 1.6 Multijet 118",
+          "title": "Celtic Tuning UK — Jeep Renegade 1.6 Multijet 118",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/jeep/renegade-2015/diesel/1-6-multijet-118-bhp-2015-ECU-remap-chiptuning/stage-1",
           "source_type": "UK_vehicle_application_listing",
           "accessed_at": "2026-12-17"
         }
       ],
-      "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/jeep/renegade-2015/diesel/1-6-multijet-118-bhp-2015-ECU-remap-chiptuning/stage-1"
+      "market_scope": "UK listing identifies Renegade 1.6 Multijet 118 bhp, 1598 cc and Bosch EDC17C69."
     },
     {
       "id": "uk-jeep-renegade-2015-18-20mjet-140-edc17c69-ecu",
@@ -7603,8 +7603,8 @@
         "year_from": 2015,
         "year_to": 2018,
         "engine_code": null,
-        "engine_label": null,
-        "fuel_type": "2.0 Multijet (140 HP)"
+        "engine_label": "2.0 Multijet (140 HP)",
+        "fuel_type": "Diesel"
       },
       "ecu": {
         "manufacturer": "Bosch",
@@ -7617,16 +7617,16 @@
       },
       "match_status": "source-listed",
       "confidence": "medium",
-      "evidence_summary": "E-Maps UK lists Renegade 2.0 Multijet 140 hp with Bosch EDC17C69.",
+      "evidence_summary": "UK tuning application lists Renegade 2.0 Multijet 140 hp with Bosch EDC17C69.",
       "sources": [
         {
-          "title": 140,
-          "url": "E-Maps UK — Jeep Renegade 2.0 Multijet 140",
+          "title": "E-Maps UK — Jeep Renegade 2.0 Multijet 140",
+          "url": "https://www.e-maps.co.uk/jeep-listings/",
           "source_type": "UK_vehicle_application_listing",
           "accessed_at": "2026-12-17"
         }
       ],
-      "market_scope": "https://www.e-maps.co.uk/jeep-listings/"
+      "market_scope": "UK tuning application lists Renegade 2.0 Multijet 140 hp with Bosch EDC17C69."
     },
     {
       "id": "uk-mg-zs-2017-25-10tgdi-111-med17-ecu",
@@ -7638,8 +7638,8 @@
         "year_from": 2017,
         "year_to": 2025,
         "engine_code": null,
-        "engine_label": null,
-        "fuel_type": "1.0 T-GDI (111 HP)"
+        "engine_label": "1.0 T-GDI (111 HP)",
+        "fuel_type": "Petrol"
       },
       "ecu": {
         "manufacturer": "Bosch",
@@ -7652,16 +7652,16 @@
       },
       "match_status": "source-listed",
       "confidence": "medium",
-      "evidence_summary": "UK MG ZS 1.0 T-GDI 111 hp application lists Bosch MED17.0 / MED17.8.10 alternatives. Confirm the exact ECU label.",
+      "evidence_summary": "UK-market MG ZS 1.0 T-GDI 111 hp; source lists Bosch MED17.0 / MED17.8.10 alternatives. Confirm model year and ECU label.",
       "sources": [
         {
-          "title": 111,
-          "url": "MG ZS UK tuning application and ECU reference",
+          "title": "MG ZS UK tuning application and ECU reference",
+          "url": "https://www.ecumap.com/page/vehicle-list/mg/zs-2001/8868-10-t-gdi-111hp",
           "source_type": "UK_vehicle_application_listing",
           "accessed_at": "2026-12-17"
         }
       ],
-      "market_scope": "https://www.ecumap.com/page/vehicle-list/mg/zs-2001/8868-10-t-gdi-111hp"
+      "market_scope": "UK-market MG ZS 1.0 T-GDI 111 hp; source lists Bosch MED17.0 / MED17.8.10 alternatives. Confirm model year and ECU label."
     },
     {
       "id": "uk-jeep-renegade-2015-18-20mjet-170-edc17c69-ecu",
