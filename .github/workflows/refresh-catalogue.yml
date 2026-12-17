@@ -1,0 +1,37 @@
+name: Refresh vehicle catalogue
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 5 * * 1"
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download upstream engine dataset
+        run: curl -fL --retry 3 https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/csv/engines.csv -o /tmp/engines.csv
+      - name: Filter and normalize cars and vans
+        run: python3 scripts/import_engine_csv.py /tmp/engines.csv api/v1
+      - name: Keep tuning and ECU endpoints valid
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          for name in ("ecus", "tuning"):
+              p = Path("api/v1") / f"{name}.json"
+              if not p.exists():
+                  p.write_text(json.dumps({"schema_version":"1.0.0","generated_at":"auto-import","count":0,"data":[]}, indent=2)+"\\n")
+          PY
+      - name: Commit refreshed catalogue
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add api/v1
+          if git diff --cached --quiet; then echo "Catalogue unchanged"; exit 0; fi
+          git commit -m "Refresh filtered car and van engine catalogue"
+          git push
