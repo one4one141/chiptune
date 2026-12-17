@@ -7742,9 +7742,9 @@
         "generation": "D-Max III",
         "year_from": 2020,
         "year_to": 2026,
-        "engine_code": null,
-        "engine_label": "RZ4E-TC",
-        "fuel_type": "1.9 D (164 HP)"
+        "engine_code": "RZ4E-TC",
+        "engine_label": "1.9 D (164 HP)",
+        "fuel_type": "Diesel"
       },
       "ecu": {
         "manufacturer": "Bosch",
@@ -7757,16 +7757,16 @@
       },
       "match_status": "source-listed",
       "confidence": "medium",
-      "evidence_summary": "Yorkshire Remaps identifies the D-Max 1.9 TDI EU6 164 hp with Bosch EDC17C83.",
+      "evidence_summary": "UK remap source identifies D-Max 1.9 TDI EU6 164 hp with Bosch EDC17C83.",
       "sources": [
         {
-          "title": 164,
-          "url": "Yorkshire Remaps — D-Max 1.9 TDI EU6 164",
+          "title": "Yorkshire Remaps — D-Max 1.9 TDI EU6 164",
+          "url": "https://www.yorkshireremaps.co.uk/isuzu-d-max-1-9-tdi-eu6-164-bhp-custom-remap/",
           "source_type": "UK_vehicle_application_listing",
           "accessed_at": "2026-12-17"
         }
       ],
-      "market_scope": "https://www.yorkshireremaps.co.uk/isuzu-d-max-1-9-tdi-eu6-164-bhp-custom-remap/"
+      "market_scope": "UK remap source identifies D-Max 1.9 TDI EU6 164 hp with Bosch EDC17C83."
     },
     {
       "id": "uk-lexus-is-2005-12-220d-174-denso-ecu",
@@ -7777,9 +7777,9 @@
         "generation": "IS XE20",
         "year_from": 2005,
         "year_to": 2012,
-        "engine_code": null,
-        "engine_label": "2AD-FHV",
-        "fuel_type": "220d 2.2 (174 HP)"
+        "engine_code": "2AD-FHV",
+        "engine_label": "220d 2.2 (174 HP)",
+        "fuel_type": "Diesel"
       },
       "ecu": {
         "manufacturer": "Denso",
@@ -7792,16 +7792,16 @@
       },
       "match_status": "source-listed",
       "confidence": "medium",
-      "evidence_summary": "Celtic Tuning UK lists the IS 220d 174 bhp with a Denso ECU; exact Denso hardware variant is not published.",
+      "evidence_summary": "UK listing identifies IS 220d 174 bhp, 2231 cc and Denso ECU.",
       "sources": [
         {
-          "title": 174,
-          "url": "Celtic Tuning UK — Lexus IS 220d 174",
+          "title": "Celtic Tuning UK — Lexus IS 220d 174",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/lexus/is-2005-2012/diesel/220d-174-bhp-2005-2012-ECU-remap-chiptuning/stage-1",
           "source_type": "UK_vehicle_application_listing",
           "accessed_at": "2026-12-17"
         }
       ],
-      "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/lexus/is-2005-2012/diesel/220d-174-bhp-2005-2012-ECU-remap-chiptuning/stage-1"
+      "market_scope": "UK listing identifies IS 220d 174 bhp, 2231 cc and Denso ECU."
     },
     {
       "id": "uk-smart-fortwo-2014-20-09turbo-90-bosch-ecu",
@@ -7813,8 +7813,8 @@
         "year_from": 2014,
         "year_to": 2020,
         "engine_code": null,
-        "engine_label": null,
-        "fuel_type": "0.9 Turbo (90 HP)"
+        "engine_label": "0.9 Turbo (90 HP)",
+        "fuel_type": "Petrol"
       },
       "ecu": {
         "manufacturer": "Bosch",
@@ -7827,16 +7827,16 @@
       },
       "match_status": "source-listed",
       "confidence": "low",
-      "evidence_summary": "Pendle Performance lists two Bosch ECU versions for this Fortwo engine but does not publish the exact ECU variant. Confirm the full label before identification.",
+      "evidence_summary": "UK tuning application identifies Fortwo 0.9 Turbo 90 hp; Pendle lists Bosch ECU versions but exact ECU variant is not disclosed.",
       "sources": [
         {
-          "title": "Pendle Performance — Smart Fortwo 0.9 Turbo 90",
-          "url": "https://pendleperformance.com/vehicle/smart-fortwo-0-9-turbo-90hp-2014/",
+          "title": "JR Tuning UK — Smart Fortwo 0.9 Turbo 90",
+          "url": "https://jrtuning.co.uk/tuning-files/smart/fortwo/2014/0-9-turbo-90hp/",
           "source_type": "UK_vehicle_application_listing",
           "accessed_at": "2026-12-17"
         }
       ],
-      "market_scope": "UK tuning application identifies Fortwo 0.9 Turbo 90 hp; Bosch manufacturer family is listed, but exact ECU variant is not disclosed."
+      "market_scope": "UK tuning application identifies Fortwo 0.9 Turbo 90 hp; Pendle lists Bosch ECU versions but exact ECU variant is not disclosed."
     },
     {
       "id": "uk-fiat-doblo-2015-26-16mjet2-105-edc17c49-ecu",
@@ -7883,8 +7883,8 @@
         "year_from": 2019,
         "year_to": 2026,
         "engine_code": null,
-        "engine_label": null,
-        "fuel_type": "2.0 BlueHDi (150 HP)"
+        "engine_label": "2.0 BlueHDi (150 HP)",
+        "fuel_type": "Diesel"
       },
       "ecu": {
         "manufacturer": "Delphi",
@@ -7897,16 +7897,16 @@
       },
       "match_status": "source-listed",
       "confidence": "medium",
-      "evidence_summary": "https://www.celtictuning.co.uk/services/performance-stats/citroen/dispatch-2019/diesel/2-0-bluehdi-150-bhp-2019-ECU-remap-chiptuning/stage-1",
+      "evidence_summary": "UK listing identifies Dispatch 2.0 BlueHDi 150 bhp, 1997 cc, Delphi DCM7.1.",
       "sources": [
         {
-          "title": 150,
-          "url": "Celtic Tuning UK — Dispatch 2.0 BlueHDi 150",
+          "title": "Celtic Tuning UK — Dispatch 2.0 BlueHDi 150",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/citroen/dispatch-2019/diesel/2-0-bluehdi-150-bhp-2019-ECU-remap-chiptuning/stage-1",
           "source_type": "UK_vehicle_application_listing",
           "accessed_at": "2026-12-17"
         }
       ],
-      "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/citroen/dispatch-2019/diesel/2-0-bluehdi-150-bhp-2019-ECU-remap-chiptuning/stage-1"
+      "market_scope": "UK listing identifies Dispatch 2.0 BlueHDi 150 bhp, 1997 cc, Delphi DCM7.1."
     },
     {
       "id": "uk-vauxhall-combo-2012-17-16cdti-105-edc16c39-ecu",
@@ -7918,8 +7918,8 @@
         "year_from": 2012,
         "year_to": 2017,
         "engine_code": null,
-        "engine_label": null,
-        "fuel_type": "1.6 CDTi (105 HP)"
+        "engine_label": "1.6 CDTi (105 HP)",
+        "fuel_type": "Diesel"
       },
       "ecu": {
         "manufacturer": "Bosch",
@@ -7932,16 +7932,16 @@
       },
       "match_status": "source-listed",
       "confidence": "medium",
-      "evidence_summary": "https://www.celtictuning.co.uk/services/performance-stats/vauxhall/combo-2012-2017/diesel/1-6-cdti-105-bhp-2012-2017-ECU-remap-chiptuning/stage-1",
+      "evidence_summary": "UK listing identifies Combo 1.6 CDTi 105 bhp, 1598 cc, Bosch EDC16C39.",
       "sources": [
         {
-          "title": 105,
-          "url": "Celtic Tuning UK — Combo 1.6 CDTi 105",
+          "title": "Celtic Tuning UK — Combo 1.6 CDTi 105",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/vauxhall/combo-2012-2017/diesel/1-6-cdti-105-bhp-2012-2017-ECU-remap-chiptuning/stage-1",
           "source_type": "UK_vehicle_application_listing",
           "accessed_at": "2026-12-17"
         }
       ],
-      "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/vauxhall/combo-2012-2017/diesel/1-6-cdti-105-bhp-2012-2017-ECU-remap-chiptuning/stage-1"
+      "market_scope": "UK listing identifies Combo 1.6 CDTi 105 bhp, 1598 cc, Bosch EDC16C39."
     },
     {
       "id": "uk-citroen-dispatch-2019-26-15bluehdi-118-md1cs003-ecu",
@@ -7953,8 +7953,8 @@
         "year_from": 2019,
         "year_to": 2026,
         "engine_code": null,
-        "engine_label": null,
-        "fuel_type": "1.5 BlueHDi (118 HP)"
+        "engine_label": "1.5 BlueHDi (118 HP)",
+        "fuel_type": "Diesel"
       },
       "ecu": {
         "manufacturer": "Bosch",
@@ -7967,16 +7967,16 @@
       },
       "match_status": "source-listed",
       "confidence": "medium",
-      "evidence_summary": "https://www.celtictuning.co.uk/services/performance-stats/citroen/dispatch-2019/diesel/1-5-bluehdi-118-bhp-2019-ECU-remap-chiptuning/stage-1",
+      "evidence_summary": "UK listing identifies Dispatch 1.5 BlueHDi 118 bhp, 1499 cc and Bosch MD1CS003.",
       "sources": [
         {
-          "title": 118,
-          "url": "Celtic Tuning UK — Dispatch 1.5 BlueHDi 118",
+          "title": "Celtic Tuning UK — Dispatch 1.5 BlueHDi 118",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/citroen/dispatch-2019/diesel/1-5-bluehdi-118-bhp-2019-ECU-remap-chiptuning/stage-1",
           "source_type": "UK_vehicle_application_listing",
           "accessed_at": "2026-12-17"
         }
       ],
-      "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/citroen/dispatch-2019/diesel/1-5-bluehdi-118-bhp-2019-ECU-remap-chiptuning/stage-1"
+      "market_scope": "UK listing identifies Dispatch 1.5 BlueHDi 118 bhp, 1499 cc and Bosch MD1CS003."
     },
     {
       "id": "uk-peugeot-expert-2018-26-15bluehdi-118-md1cs003-ecu",
@@ -7988,8 +7988,8 @@
         "year_from": 2018,
         "year_to": 2026,
         "engine_code": null,
-        "engine_label": null,
-        "fuel_type": "1.5 BlueHDi (118 HP)"
+        "engine_label": "1.5 BlueHDi (118 HP)",
+        "fuel_type": "Diesel"
       },
       "ecu": {
         "manufacturer": "Bosch",
@@ -8002,16 +8002,16 @@
       },
       "match_status": "source-listed",
       "confidence": "medium",
-      "evidence_summary": "https://www.celtictuning.co.uk/services/performance-stats/peugeot/expert-2016/diesel/1-5-bluehdi-118-bhp-2018-ECU-remap-chiptuning/stage-1",
+      "evidence_summary": "UK listing identifies Expert 1.5 BlueHDi 118 bhp, 1499 cc and Bosch MD1CS003.",
       "sources": [
         {
-          "title": 118,
-          "url": "Celtic Tuning UK — Expert 1.5 BlueHDi 118",
+          "title": "Celtic Tuning UK — Expert 1.5 BlueHDi 118",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/peugeot/expert-2016/diesel/1-5-bluehdi-118-bhp-2018-ECU-remap-chiptuning/stage-1",
           "source_type": "UK_vehicle_application_listing",
           "accessed_at": "2026-12-17"
         }
       ],
-      "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/peugeot/expert-2016/diesel/1-5-bluehdi-118-bhp-2018-ECU-remap-chiptuning/stage-1"
+      "market_scope": "UK listing identifies Expert 1.5 BlueHDi 118 bhp, 1499 cc and Bosch MD1CS003."
     },
     {
       "id": "uk-renault-trafic-2016-19-16dci-biturbo-125-edc17c84-ecu",
@@ -8023,8 +8023,8 @@
         "year_from": 2016,
         "year_to": 2019,
         "engine_code": null,
-        "engine_label": null,
-        "fuel_type": "1.6 dCi Bi-Turbo (125 HP)"
+        "engine_label": "1.6 dCi Bi-Turbo (125 HP)",
+        "fuel_type": "Diesel"
       },
       "ecu": {
         "manufacturer": "Bosch",
@@ -8037,16 +8037,16 @@
       },
       "match_status": "source-listed",
       "confidence": "medium",
-      "evidence_summary": "https://www.celtictuning.co.uk/services/performance-stats/renault/traffic-2014/diesel/1-6-dci-bi-turbo-eu6-125-bhp-2016-ECU-remap-chiptuning/stage-2",
+      "evidence_summary": "UK listing identifies Trafic III 1.6 dCi Bi-Turbo 125 bhp, 1598 cc and Bosch EDC17C84.",
       "sources": [
         {
-          "title": 125,
-          "url": "Celtic Tuning UK — Trafic 1.6 dCi Bi-Turbo 125",
+          "title": "Celtic Tuning UK — Trafic 1.6 dCi Bi-Turbo 125",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/renault/traffic-2014/diesel/1-6-dci-bi-turbo-eu6-125-bhp-2016-ECU-remap-chiptuning/stage-2",
           "source_type": "UK_vehicle_application_listing",
           "accessed_at": "2026-12-17"
         }
       ],
-      "market_scope": "https://www.celtictuning.co.uk/services/performance-stats/renault/traffic-2014/diesel/1-6-dci-bi-turbo-eu6-125-bhp-2016-ECU-remap-chiptuning/stage-2"
+      "market_scope": "UK listing identifies Trafic III 1.6 dCi Bi-Turbo 125 bhp, 1598 cc and Bosch EDC17C84."
     }
   ]
 }
