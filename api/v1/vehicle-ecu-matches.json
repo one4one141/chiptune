@@ -6098,6 +6098,146 @@
         }
       ],
       "market_scope": "UK/European Sportage application record lists 1.6 T-GDi 177 hp with Bosch MED17.1.4. Verify UK VIN and build."
+    },
+    {
+      "id": "uk-ford-fiesta-mk8-facelift-2021-10-ecoboost-100-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Fiesta",
+        "generation": "Fiesta Mk VIII facelift",
+        "year_from": 2021,
+        "year_to": 2023,
+        "engine_code": null,
+        "engine_label": "1.0 EcoBoost (100 HP)",
+        "fuel_type": "Petrol"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MED17 / MEDG17",
+        "variant": "MED17.0.7 / MEDG17.0",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ECUFILES lists Fiesta VIII facelift 2021–2023 1.0 EcoBoost 100 hp with Bosch MED17.0.7 / MEDG17.0 alternatives. Confirm fitted ECU and software.",
+      "sources": [
+        {
+          "title": "ECUFILES Ford Fiesta applications",
+          "url": "https://ecufiles.com/chip-tuning/solutions/stage-1/ford/fiesta/",
+          "source_type": "vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "ECUFILES lists Fiesta VIII facelift 2021–2023 1.0T EcoBoost 100 hp with Bosch MED17.0.7 / MEDG17.0."
+    },
+    {
+      "id": "uk-ford-fiesta-mk8-facelift-2021-10-ecoboost-125-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Fiesta",
+        "generation": "Fiesta Mk VIII facelift",
+        "year_from": 2021,
+        "year_to": 2023,
+        "engine_code": null,
+        "engine_label": "1.0 EcoBoost (125 HP)",
+        "fuel_type": "Petrol"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MED17 / MG1",
+        "variant": "MED17.0.7 / MG1CS016",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ECUFILES lists Fiesta VIII facelift 2021–2023 1.0 EcoBoost 125 hp with Bosch MED17.0.7 / MG1CS016 alternatives. Confirm exact calibration.",
+      "sources": [
+        {
+          "title": "ECUFILES Ford Fiesta applications",
+          "url": "https://ecufiles.com/chip-tuning/solutions/stage-1/ford/fiesta/",
+          "source_type": "vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "ECUFILES lists Fiesta VIII facelift 2021–2023 1.0T EcoBoost 125 hp with Bosch MED17.0.7 / MG1CS016 alternatives."
+    },
+    {
+      "id": "uk-ford-fiesta-mk8-facelift-2021-10-ecoboost-mhev-155-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Fiesta",
+        "generation": "Fiesta Mk VIII facelift mild hybrid",
+        "year_from": 2021,
+        "year_to": 2023,
+        "engine_code": null,
+        "engine_label": "1.0 EcoBoost mHEV (155 HP)",
+        "fuel_type": "Petrol hybrid"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MEDG17 / MG1",
+        "variant": "MEDG17.0 / MG1CS016 / MG1CS017",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ECUFILES lists Fiesta VIII facelift mild-hybrid 155 hp with these Bosch ECU alternatives. Do not assume they are interchangeable; confirm label and software.",
+      "sources": [
+        {
+          "title": "ECUFILES Ford Fiesta applications",
+          "url": "https://ecufiles.com/chip-tuning/solutions/stage-1/ford/fiesta/",
+          "source_type": "vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "ECUFILES lists Fiesta VIII facelift 1.0 EcoBoost mild hybrid 155 hp with Bosch MEDG17.0 / MG1CS016 / MG1CS017 alternatives."
+    },
+    {
+      "id": "uk-ford-puma-2020-10-ecoboost-mhev-155-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Puma",
+        "generation": "Puma Mk I mild hybrid",
+        "year_from": 2020,
+        "year_to": 2026,
+        "engine_code": null,
+        "engine_label": "1.0 EcoBoost mHEV (155 HP)",
+        "fuel_type": "Petrol hybrid"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MEDG17 / MG1",
+        "variant": "MEDG17.0 / MG1CS017",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "AutoTuner list identifies Ford Puma 1.0 EcoBoost mHEV 155 hp with Bosch MEDG17.0 / MG1CS017. Confirm the fitted ECU and calibration.",
+      "sources": [
+        {
+          "title": "AutoTuner vehicle list — Ford Puma 1.0 EcoBoost mHEV",
+          "url": "https://proremaps.co.uk/wp-content/uploads/2020/11/Autotuner_Vehicle_List_04_2020.pdf",
+          "source_type": "vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "Vehicle application list identifies 2020 Ford Puma 1.0 EcoBoost mHEV 155 hp with Bosch MEDG17.0 / MG1CS017 alternatives."
     }
   ]
 }
