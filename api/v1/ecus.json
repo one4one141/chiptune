@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "generated_at": "2026-12-17",
   "data_status": "reference-families-added_vehicle_fitment_not_yet_verified",
-  "count": 14,
+  "count": 22,
   "note": "Family-level identification references only. A family name is not proof of exact ECU identity or vehicle compatibility. Confirm the full ECU label, OEM part number, hardware number and software/calibration ID before selecting files or procedures.",
   "data": [
     {
@@ -362,6 +362,214 @@
         "source_url": "https://kat.karazajac.io/ecu_catalog.html",
         "source_license": "Referenced factual summary; no source database copied",
         "retrieved_at": "2026-12-17T18:05:00Z",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "bosch-med9",
+      "manufacturer": "Bosch",
+      "family": "MED9",
+      "fuel_type": "Petrol",
+      "description": "Bosch petrol direct-injection engine management family. Exact suffix and ECU identifiers are required.",
+      "example_variants": [
+        "MED9.1",
+        "MED9.5.10"
+      ],
+      "identification_fields": [
+        "Full ECU label",
+        "ECU manufacturer part number",
+        "Vehicle OEM part number",
+        "Hardware number (HW)",
+        "Software/calibration number (SW)"
+      ],
+      "compatibility_status": "not-mapped",
+      "provenance": {
+        "source_name": "Public technical ECU family reference",
+        "source_url": "https://www.ecutunefiles.com/en/ecu-families",
+        "source_license": "Referenced factual summary; no source database copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "bosch-me17",
+      "manufacturer": "Bosch",
+      "family": "ME17",
+      "fuel_type": "Petrol",
+      "description": "Bosch petrol engine management family. Do not infer compatibility from ME17 alone; record the full suffix and hardware/software references.",
+      "example_variants": [
+        "ME17.5.20",
+        "ME17.9.11"
+      ],
+      "identification_fields": [
+        "Full ECU label",
+        "ECU manufacturer part number",
+        "Vehicle OEM part number",
+        "Hardware number (HW)",
+        "Software/calibration number (SW)"
+      ],
+      "compatibility_status": "not-mapped",
+      "provenance": {
+        "source_name": "Public technical ECU family reference",
+        "source_url": "https://www.ecutunefiles.com/en/ecu-families",
+        "source_license": "Referenced factual summary; no source database copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "bosch-mevd17",
+      "manufacturer": "Bosch",
+      "family": "MEVD17",
+      "fuel_type": "Petrol",
+      "description": "Bosch petrol engine management designation seen across multiple applications. Full suffix and part numbers are essential.",
+      "example_variants": [
+        "MEVD17.2",
+        "MEVD17.2.3"
+      ],
+      "identification_fields": [
+        "Full ECU label",
+        "ECU manufacturer part number",
+        "Vehicle OEM part number",
+        "Hardware number (HW)",
+        "Software/calibration number (SW)"
+      ],
+      "compatibility_status": "not-mapped",
+      "provenance": {
+        "source_name": "Public technical ECU family reference",
+        "source_url": "https://www.ecutunefiles.com/en/ecu-families",
+        "source_license": "Referenced factual summary; no source database copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "continental-pcr",
+      "manufacturer": "Continental / Siemens",
+      "family": "PCR",
+      "fuel_type": "Diesel",
+      "description": "Continental/Siemens PCR family reference, including VAG common-rail applications. Confirm the exact PCR designation and identifiers.",
+      "example_variants": [
+        "PCR2.1"
+      ],
+      "identification_fields": [
+        "Full ECU label",
+        "ECU manufacturer part number",
+        "Vehicle OEM part number",
+        "Hardware number (HW)",
+        "Software/calibration number (SW)"
+      ],
+      "compatibility_status": "not-mapped",
+      "provenance": {
+        "source_name": "Public technical ECU family reference",
+        "source_url": "https://www.ecutunefiles.com/en/ecu-families",
+        "source_license": "Referenced factual summary; no source database copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "continental-ms",
+      "manufacturer": "Continental / Siemens",
+      "family": "MS / MSV",
+      "fuel_type": "Petrol",
+      "description": "BMW-related Continental/Siemens controller designations. Exact MS/MSV suffix and OEM part number are required.",
+      "example_variants": [
+        "MS43",
+        "MSV70",
+        "MSV80"
+      ],
+      "identification_fields": [
+        "Full ECU label",
+        "ECU manufacturer part number",
+        "Vehicle OEM part number",
+        "Hardware number (HW)",
+        "Software/calibration number (SW)"
+      ],
+      "compatibility_status": "not-mapped",
+      "provenance": {
+        "source_name": "Public technical ECU family reference",
+        "source_url": "https://ecupinouts.com/en/continental-pinouts/",
+        "source_license": "Referenced factual summary; no source database copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "delphi-crd",
+      "manufacturer": "Delphi",
+      "family": "CRD",
+      "fuel_type": "Diesel",
+      "description": "Delphi common-rail diesel ECU designation used in multiple Mercedes applications. Record the full CRD suffix and part numbers.",
+      "example_variants": [
+        "CRD2.x",
+        "CRD3.x"
+      ],
+      "identification_fields": [
+        "Full ECU label",
+        "ECU manufacturer part number",
+        "Vehicle OEM part number",
+        "Hardware number (HW)",
+        "Software/calibration number (SW)"
+      ],
+      "compatibility_status": "not-mapped",
+      "provenance": {
+        "source_name": "Public technical ECU family reference",
+        "source_url": "https://www.ecutunefiles.com/en/ecu-families",
+        "source_license": "Referenced factual summary; no source database copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "denso-engine",
+      "manufacturer": "Denso",
+      "family": "Denso engine ECU",
+      "fuel_type": "Petrol / diesel",
+      "description": "Denso engine controllers often rely on the complete Denso and vehicle OEM part numbers for identification; a generic Denso label is not a unique family.",
+      "example_variants": [
+        "Denso 275…",
+        "Toyota 89661-…"
+      ],
+      "identification_fields": [
+        "Full ECU label",
+        "ECU manufacturer part number",
+        "Vehicle OEM part number",
+        "Hardware number (HW)",
+        "Software/calibration number (SW)"
+      ],
+      "compatibility_status": "not-mapped",
+      "provenance": {
+        "source_name": "Public technical ECU family reference",
+        "source_url": "https://ecupinouts.com/en/poradnik-identyfikacja/",
+        "source_license": "Referenced factual summary; no source database copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
+    },
+    {
+      "id": "marelli-8gmf",
+      "manufacturer": "Magneti Marelli",
+      "family": "8GMF / 6F3",
+      "fuel_type": "Petrol / diesel",
+      "description": "Magneti Marelli controller codes used across different engine applications. Treat each full controller code as a distinct reference.",
+      "example_variants": [
+        "8GMF",
+        "6F3"
+      ],
+      "identification_fields": [
+        "Full ECU label",
+        "ECU manufacturer part number",
+        "Vehicle OEM part number",
+        "Hardware number (HW)",
+        "Software/calibration number (SW)"
+      ],
+      "compatibility_status": "not-mapped",
+      "provenance": {
+        "source_name": "Public technical ECU family reference",
+        "source_url": "https://kat.karazajac.io/ecu_catalog.html",
+        "source_license": "Referenced factual summary; no source database copied",
+        "retrieved_at": "2026-12-17",
         "verification_status": "source-listed"
       }
     }
