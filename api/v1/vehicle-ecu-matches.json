@@ -164,13 +164,13 @@
         "family": "EDC16U1",
         "variant": "EDC16U1",
         "oem_part_number": "03G906016DN",
-        "manufacturer_part_number": "0281011956",
+        "manufacturer_part_number": "0281012077",
         "hardware_number": null,
         "software_number": null
       },
       "match_status": "source-listed",
       "confidence": "medium",
-      "evidence_summary": "ATC Drivetrain lists this Golf 2.0-litre TDI BKD application with Bosch EDC16U1 and the corresponding Bosch/OE reference. This is a source-listed application, not proof that every BKD vehicle or replacement ECU is interchangeable.",
+      "evidence_summary": "ATC Drivetrain lists this Golf 2.0-litre TDI BKD application with Bosch EDC16U1 and the corresponding Bosch/OE reference (0281012077 / 03G906016DN). This is a source-listed application, not proof that every BKD vehicle or replacement ECU is interchangeable.",
       "sources": [
         {
           "title": "ATC Drivetrain — VW Golf Diesel ECU",
