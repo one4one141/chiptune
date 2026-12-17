@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "generated_at": "2026-12-17",
   "data_status": "curated_source_listed_fitments",
-  "count": 34,
+  "count": 36,
   "note": "Source-listed applications are not interchangeable-part guarantees. Confirm VIN, ECU label, OEM part number, Bosch number, HW and SW identifiers before programming, cloning or replacing an ECU. Engine code is required only where the source establishes it; null means the cited source did not specify one.",
   "match_status_values": [
     "verified",
@@ -1218,6 +1218,74 @@
       "sources": [
         {
           "title": "KESS/KTAG supported vehicle list — BMW F30 320i (2012)",
+          "url": "https://www.scribd.com/document/348189494/ksuite-list-pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-f30-335i-2012-n55b30a-mevd17-2-g-6mt",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2012)",
+        "year_from": 2012,
+        "year_to": 2016,
+        "engine_code": "N55B30A",
+        "engine_label": "335i 6MT RWD (306 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MEVD17.2.G",
+        "variant": "MEVD17.2.G",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The KESS vehicle support list identifies the 2012 BMW 3-Series F30 335i with the N55B30A petrol engine and Bosch MEVD17.2.G. The source does not distinguish transmission; this entry is linked to the matching rear-wheel-drive catalogue variant and must be confirmed against the ECU label.",
+      "sources": [
+        {
+          "title": "KESS/KTAG supported vehicle list — BMW F30 applications",
+          "url": "https://www.scribd.com/document/348189494/ksuite-list-pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-f30-335i-2012-n55b30a-mevd17-2-g-8at",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2012)",
+        "year_from": 2012,
+        "year_to": 2016,
+        "engine_code": "N55B30A",
+        "engine_label": "335i 8AT RWD (306 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MEVD17.2.G",
+        "variant": "MEVD17.2.G",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The KESS vehicle support list identifies the 2012 BMW 3-Series F30 335i with the N55B30A petrol engine and Bosch MEVD17.2.G. The source does not distinguish transmission; this entry is linked to the matching rear-wheel-drive catalogue variant and must be confirmed against the ECU label.",
+      "sources": [
+        {
+          "title": "KESS/KTAG supported vehicle list — BMW F30 applications",
           "url": "https://www.scribd.com/document/348189494/ksuite-list-pdf",
           "source_type": "other",
           "accessed_at": "2026-12-17"
