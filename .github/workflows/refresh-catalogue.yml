@@ -19,16 +19,6 @@ jobs:
         run: curl -fL --retry 3 https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/csv/engines.csv -o /tmp/engines.csv
       - name: Filter and normalize cars and vans
         run: python3 scripts/import_engine_csv.py /tmp/engines.csv api/v1
-      - name: Keep tuning and ECU endpoints valid
-        run: |
-          python3 - <<'PY'
-          import json
-          from pathlib import Path
-          for name in ("ecus", "tuning"):
-              p = Path("api/v1") / f"{name}.json"
-              if not p.exists():
-          p.write_text(json.dumps({"schema_version":"1.0.0","generated_at":"auto-import","count":0,"data":[]}, indent=2) + chr(10))
-          PY
       - name: Commit refreshed catalogue
         run: |
           git config user.name "github-actions[bot]"
