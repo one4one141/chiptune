@@ -7137,6 +7137,110 @@
         }
       ],
       "market_scope": "UK listing identifies Sportage 1.6T GDi 174 bhp, 1591 cc and Bosch ME17.9.8."
+    },
+    {
+      "id": "uk-skoda-octavia-5e-2013-20-20tdi-150-edc17c64-ecu",
+      "vehicle": {
+        "make": "Škoda",
+        "model": "Octavia",
+        "generation": "Octavia III (5E)",
+        "year_from": 2013,
+        "year_to": 2020,
+        "engine_code": null,
+        "engine_label": "2.0 TDI (150 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C64",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning UK lists Octavia 5E 2.0 TDI 150 hp with Bosch EDC17C64.",
+      "sources": [
+        {
+          "title": "Celtic Tuning UK — Octavia 5E 2.0 TDI 150",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/skoda/octavia-5e-2013-2020/diesel/2-0-tdi-150-bhp-2013-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK Celtic Tuning listing identifies Octavia 5E 2.0 TDI 150 hp, 1968 cc, Bosch EDC17C64."
+    },
+    {
+      "id": "uk-seat-leon-5f-2013-20-20tdi-150-edc17c64-ecu",
+      "vehicle": {
+        "make_id": "seat",
+        "make": "SEAT",
+        "model": "Leon",
+        "generation": "Leon III (5F)",
+        "year_from": 2013,
+        "year_to": 2020,
+        "engine_code": null,
+        "engine_label": "2.0 TDI (150 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C64",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning UK lists Leon 5F 2.0 TDI 150 hp with Bosch EDC17C64.",
+      "sources": [
+        {
+          "title": "Celtic Tuning UK — Leon 5F 2.0 TDI 150",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/seat/leon-5f-2017-2020/diesel/2-0-tdi-150-bhp-2013-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK Celtic Tuning listing identifies Leon 5F 2.0 TDI 150 hp, 1968 cc, Bosch EDC17C64."
+    },
+    {
+      "id": "uk-bmw-3series-g20-2019-26-320d-mhev-187-md1cs001-ecu",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series G20",
+        "year_from": 2019,
+        "year_to": 2026,
+        "engine_code": null,
+        "engine_label": "320d mild hybrid (187 HP)",
+        "fuel_type": "Diesel mild hybrid"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MD1",
+        "variant": "MD1CS001",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning UK lists BMW G20 320d mild hybrid 187 hp with Bosch MD1CS001.",
+      "sources": [
+        {
+          "title": "Celtic Tuning UK — BMW 3 Series G20 320d MH 187",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/bmw/3-series-g20-2019/diesel/320d-mh-187-bhp-2019-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK Celtic Tuning listing identifies G20 320d mild hybrid 187 bhp, 1995 cc, Bosch MD1CS001."
     }
   ]
 }
