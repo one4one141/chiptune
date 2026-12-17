@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "generated_at": "2026-12-17",
   "data_status": "curated_source_listed_fitments",
-  "count": 36,
+  "count": 41,
   "note": "Source-listed applications are not interchangeable-part guarantees. Confirm VIN, ECU label, OEM part number, Bosch number, HW and SW identifiers before programming, cloning or replacing an ECU. Engine code is required only where the source establishes it; null means the cited source did not specify one.",
   "match_status_values": [
     "verified",
@@ -1287,6 +1287,212 @@
         {
           "title": "KESS/KTAG supported vehicle list — BMW F30 applications",
           "url": "https://www.scribd.com/document/348189494/ksuite-list-pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "mb-cw204-200cgi-2007-sim271de2",
+      "vehicle": {
+        "make_id": "mercedes-benz",
+        "make": "Mercedes-Benz",
+        "model": "MERCEDES BENZ C-Klasse and predecessors",
+        "generation": "MERCEDES BENZ C-Klasse and predecessors (2007)",
+        "year_from": 2007,
+        "year_to": 2011,
+        "engine_code": "M271.820",
+        "engine_label": "200 CGI 5AT RWD (184 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Continental",
+        "family": "SIM271DE2.0",
+        "variant": "SIM271DE2.0",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The W204 ECU support list identifies C 200 CGI with Continental SIM271DE2.0 (FID 209). The 2007-generation 5AT catalogue variant is matched by model, engine designation and output; verify the ECU label because the same application is also listed with a Siemens alternative.",
+      "sources": [
+        {
+          "title": "BitBox vehicle ECU support list — Mercedes C-Class W204",
+          "url": "https://www.mk3.com/uploads/files/products/product/MK22875/bitbox-carList-2024-04-24.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "FC200 ECU support list — Mercedes C-Class W204 engine/ECU table",
+          "url": "https://www.key4.com/uploads/files/products/key_programming_devices/PD-CGD-FC200/gallery/ECU_Support_list-FC200.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "mb-cw204-200cgi-2007-sim271ke2",
+      "vehicle": {
+        "make_id": "mercedes-benz",
+        "make": "Mercedes-Benz",
+        "model": "MERCEDES BENZ C-Klasse and predecessors",
+        "generation": "MERCEDES BENZ C-Klasse and predecessors (2007)",
+        "year_from": 2007,
+        "year_to": 2011,
+        "engine_code": "M271.820",
+        "engine_label": "200 CGI 5AT RWD (184 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Siemens",
+        "family": "SIM271KE2.0",
+        "variant": "SIM271KE2.0",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The W204 ECU support list identifies C 200 CGI with Siemens SIM271KE2.0 (FID 213) as an alternative ECU. Confirm the actual ECU manufacturer and label before treating this as the fitted unit.",
+      "sources": [
+        {
+          "title": "BitBox vehicle ECU support list — Mercedes C-Class W204",
+          "url": "https://www.mk3.com/uploads/files/products/product/MK22875/bitbox-carList-2024-04-24.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "FC200 ECU support list — Mercedes C-Class W204 engine/ECU table",
+          "url": "https://www.key4.com/uploads/files/products/key_programming_devices/PD-CGD-FC200/gallery/ECU_Support_list-FC200.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "mb-cw204-200cgi-2007-sim271de2-mt",
+      "vehicle": {
+        "make_id": "mercedes-benz",
+        "make": "Mercedes-Benz",
+        "model": "MERCEDES BENZ C-Klasse and predecessors",
+        "generation": "MERCEDES BENZ C-Klasse and predecessors (2007)",
+        "year_from": 2007,
+        "year_to": 2011,
+        "engine_code": "M271.820",
+        "engine_label": "200 CGI 6MT RWD (184 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Continental",
+        "family": "SIM271DE2.0",
+        "variant": "SIM271DE2.0",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The W204 ECU support list identifies C 200 CGI with Continental SIM271DE2.0 (FID 209). The catalogue's manual variant is a matching C 200 CGI engine application; gearbox does not independently identify which ECU hardware is fitted.",
+      "sources": [
+        {
+          "title": "BitBox vehicle ECU support list — Mercedes C-Class W204",
+          "url": "https://www.mk3.com/uploads/files/products/product/MK22875/bitbox-carList-2024-04-24.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "FC200 ECU support list — Mercedes C-Class W204 engine/ECU table",
+          "url": "https://www.key4.com/uploads/files/products/key_programming_devices/PD-CGD-FC200/gallery/ECU_Support_list-FC200.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "mb-cw204-200cgi-2007-sim271ke2-mt",
+      "vehicle": {
+        "make_id": "mercedes-benz",
+        "make": "Mercedes-Benz",
+        "model": "MERCEDES BENZ C-Klasse and predecessors",
+        "generation": "MERCEDES BENZ C-Klasse and predecessors (2007)",
+        "year_from": 2007,
+        "year_to": 2011,
+        "engine_code": "M271.820",
+        "engine_label": "200 CGI 6MT RWD (184 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Siemens",
+        "family": "SIM271KE2.0",
+        "variant": "SIM271KE2.0",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The W204 ECU support list identifies C 200 CGI with Siemens SIM271KE2.0 (FID 213) as an alternative ECU. Confirm the actual ECU manufacturer and label before treating this as the fitted unit.",
+      "sources": [
+        {
+          "title": "BitBox vehicle ECU support list — Mercedes C-Class W204",
+          "url": "https://www.mk3.com/uploads/files/products/product/MK22875/bitbox-carList-2024-04-24.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "FC200 ECU support list — Mercedes C-Class W204 engine/ECU table",
+          "url": "https://www.key4.com/uploads/files/products/key_programming_devices/PD-CGD-FC200/gallery/ECU_Support_list-FC200.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "mb-cw204-350cdi-2011-edc17cp46",
+      "vehicle": {
+        "make_id": "mercedes-benz",
+        "make": "Mercedes-Benz",
+        "model": "MERCEDES BENZ C-Klasse and predecessors",
+        "generation": "MERCEDES BENZ C-Klasse and predecessors (2011)",
+        "year_from": 2011,
+        "year_to": 2013,
+        "engine_code": "OM642",
+        "engine_label": "C 350 CDI 7AT RWD (265 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17CP46",
+        "variant": "EDC17CP46",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The W204 support list identifies the C 350 CDI 3.0 V6 diesel with Bosch EDC17CP46. A separate ECU application listing specifies the W204 C 350 CDI 265 hp application. Confirm ECU label and software number; other years and power outputs use different EDC17 variants.",
+      "sources": [
+        {
+          "title": "BitBox vehicle ECU support list — Mercedes C-Class W204",
+          "url": "https://www.mk3.com/uploads/files/products/product/MK22875/bitbox-carList-2024-04-24.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "FC200 ECU support list — Mercedes C-Class W204 engine/ECU table",
+          "url": "https://www.key4.com/uploads/files/products/key_programming_devices/PD-CGD-FC200/gallery/ECU_Support_list-FC200.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "RaceTune — Bosch EDC17CP46 applications",
+          "url": "https://www.racetunefiles.com/ecu/edc17cp46",
           "source_type": "other",
           "accessed_at": "2026-12-17"
         }
