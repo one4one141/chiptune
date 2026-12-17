@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "generated_at": "2026-12-17",
   "data_status": "curated_source_listed_fitments",
-  "count": 41,
+  "count": 49,
   "note": "Source-listed applications are not interchangeable-part guarantees. Confirm VIN, ECU label, OEM part number, Bosch number, HW and SW identifiers before programming, cloning or replacing an ECU. Engine code is required only where the source establishes it; null means the cited source did not specify one.",
   "match_status_values": [
     "verified",
@@ -1493,6 +1493,278 @@
         {
           "title": "RaceTune — Bosch EDC17CP46 applications",
           "url": "https://www.racetunefiles.com/ecu/edc17cp46",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-e90-320i-150-n46b20b-me9-2-6at",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2005)",
+        "year_from": 2005,
+        "year_to": 2008,
+        "engine_code": "N46B20B",
+        "engine_label": "320i 6AT RWD (150 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "ME9.2",
+        "variant": "ME9.2",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The E90 support list identifies the 150 hp 320i with N46B20B and Bosch ME9.2. The catalogue row matches the E90 320i 150 hp automatic variant; verify the ECU label because the same engine is also listed with MEV17.2.1.",
+      "sources": [
+        {
+          "title": "AutoEVParts — BMW E90 ECU support list",
+          "url": "https://autoevparts.com/wp-content/uploads/2025/06/Vehicle_list-2024-07-04-1.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-e90-320i-150-n46b20b-mev17-2-1-6at",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2005)",
+        "year_from": 2005,
+        "year_to": 2008,
+        "engine_code": "N46B20B",
+        "engine_label": "320i 6AT RWD (150 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MEV17.2.1",
+        "variant": "MEV17.2.1",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The E90 support list identifies the 150 hp 320i with N46B20B and Bosch MEV17.2.1 as an alternative ECU. Confirm the fitted hardware from the ECU label.",
+      "sources": [
+        {
+          "title": "AutoEVParts — BMW E90 ECU support list",
+          "url": "https://autoevparts.com/wp-content/uploads/2025/06/Vehicle_list-2024-07-04-1.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-e90-320i-150-n46b20b-me9-2-6mt",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2005)",
+        "year_from": 2005,
+        "year_to": 2008,
+        "engine_code": "N46B20B",
+        "engine_label": "320i 6MT RWD (150 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "ME9.2",
+        "variant": "ME9.2",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The E90 support list identifies the 150 hp 320i with N46B20B and Bosch ME9.2. The catalogue row matches the E90 320i 150 hp manual variant; verify the ECU label because the same engine is also listed with MEV17.2.1.",
+      "sources": [
+        {
+          "title": "AutoEVParts — BMW E90 ECU support list",
+          "url": "https://autoevparts.com/wp-content/uploads/2025/06/Vehicle_list-2024-07-04-1.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-e90-320i-150-n46b20b-mev17-2-1-6mt",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2005)",
+        "year_from": 2005,
+        "year_to": 2008,
+        "engine_code": "N46B20B",
+        "engine_label": "320i 6MT RWD (150 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MEV17.2.1",
+        "variant": "MEV17.2.1",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The E90 support list identifies the 150 hp 320i with N46B20B and Bosch MEV17.2.1 as an alternative ECU. Confirm the fitted hardware from the ECU label.",
+      "sources": [
+        {
+          "title": "AutoEVParts — BMW E90 ECU support list",
+          "url": "https://autoevparts.com/wp-content/uploads/2025/06/Vehicle_list-2024-07-04-1.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-e90-320i-170-n43b20a-msd81-6at",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2005)",
+        "year_from": 2005,
+        "year_to": 2008,
+        "engine_code": "N43B20A",
+        "engine_label": "320i 6AT RWD (170 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Continental/Siemens",
+        "family": "MSD81",
+        "variant": "MSD81",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The E90 support list identifies the 170 hp 320i with N43B20A and Continental/Siemens MSD81. The catalogue row matches the 170 hp automatic variant.",
+      "sources": [
+        {
+          "title": "AutoEVParts — BMW E90 ECU support list",
+          "url": "https://autoevparts.com/wp-content/uploads/2025/06/Vehicle_list-2024-07-04-1.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-e90-320i-170-n43b20a-msd81-6mt",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2005)",
+        "year_from": 2005,
+        "year_to": 2008,
+        "engine_code": "N43B20A",
+        "engine_label": "320i 6MT RWD (170 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Continental/Siemens",
+        "family": "MSD81",
+        "variant": "MSD81",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The E90 support list identifies the 170 hp 320i with N43B20A and Continental/Siemens MSD81. The catalogue row matches the 170 hp manual variant.",
+      "sources": [
+        {
+          "title": "AutoEVParts — BMW E90 ECU support list",
+          "url": "https://autoevparts.com/wp-content/uploads/2025/06/Vehicle_list-2024-07-04-1.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-e90-320d-163-m47d20d2-edc16c35-6mt",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2005)",
+        "year_from": 2005,
+        "year_to": 2008,
+        "engine_code": "M47D20D2",
+        "engine_label": "320d 6MT RWD (163 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16C35",
+        "variant": "EDC16C35",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech's E90 compatibility table lists the 2005–2006 320d 6MT, M47D20D2, 163 hp with Bosch EDC16C35. This is matched only to the catalogue's 163 hp manual E90 variant.",
+      "sources": [
+        {
+          "title": "Alientech Powergate3+ compatibility list — BMW E90 320d",
+          "url": "https://www.alientech-tools.com/docs/powergate3_list.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-e90-320d-177-n47d2000-edc17cp02-6mt",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2005)",
+        "year_from": 2005,
+        "year_to": 2008,
+        "engine_code": "N47D2000",
+        "engine_label": "320d 6MT RWD (177 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17CP02",
+        "variant": "EDC17CP02",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech's E90 compatibility table lists the 2007 320d 6MT, N47D2000, 177 hp with Bosch EDC17CP02. This is matched only to the catalogue's 177 hp manual E90 variant.",
+      "sources": [
+        {
+          "title": "Alientech Powergate3+ compatibility list — BMW E90 320d",
+          "url": "https://www.alientech-tools.com/docs/powergate3_list.pdf",
           "source_type": "other",
           "accessed_at": "2026-12-17"
         }
