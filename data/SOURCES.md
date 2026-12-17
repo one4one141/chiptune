@@ -33,3 +33,12 @@ The initial ECU family index is a curated family-level reference, not a vehicle-
 - DENSO Engine ECU product information — https://www.denso.com/global/en/products/lineup/pick-up/e-ecu/
 
 For exact identification, collect the full ECU label, ECU and vehicle OEM part numbers, hardware number and software/calibration ID. Do not infer vehicle compatibility, file interchangeability or programming method from the family name alone.
+
+## Additional ECU family references
+The ECU reference index also includes Bosch MED9, ME17 and MEVD17; Continental/Siemens PCR and MS/MSV; Delphi CRD; Denso engine ECU label conventions; and Magneti Marelli 8GMF/6F3. These remain family-level references only, with no asserted vehicle fitment:
+- ECU Tune Files family overview — https://www.ecutunefiles.com/en/ecu-families
+- ECU Pinouts ECU label identification guide — https://ecupinouts.com/en/poradnik-identyfikacja/
+- ECU Pinouts Continental reference — https://ecupinouts.com/en/continental-pinouts/
+- KAT ECU family catalogue — https://kat.karazajac.io/ecu_catalog.html
+
+The UI search accepts ECU family designations and example variant text. It does not decode OEM part numbers or confirm donor compatibility.
