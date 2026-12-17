@@ -47,11 +47,15 @@
           "model": "Golf",
           "registered_vehicles_2025": 981882,
           "validation_status": "evidence-found-needs-UK-confirmation",
-          "research_note": "Added Golf Mk7 2.0 TDI 150 hp and GTD 181 hp with source-listed Bosch EDC17C64. Other Golf generations and petrol/diesel variants remain separate applications.",
+          "research_note": "Added UK source-listed Mk7 2.0 TDI 150 (EDC17C64), Mk7 1.5 TSI Evo 150 candidate, Mk8 2.0 TDI 150 (MD1CS004/104) and Mk8 facelift 1.5 TSI 150 (MG1CS211). Exact ECU variants remain VIN/label dependent.",
           "sources": [
             {
-              "title": "Celtic Tuning Golf Mk7 diesel applications",
+              "title": "Celtic Tuning Golf Mk7 2.0 TDI 150",
               "url": "https://www.celtictuning.co.uk/services/performance-stats/volkswagen/golf-mk7-5g-2013-2020/diesel/2-0-tdi-150-bhp-2013-ECU-remap-chiptuning/stage-1"
+            },
+            {
+              "title": "ECUFILES Golf Stage 1 applications",
+              "url": "https://ecufiles.com/chip-tuning/solutions/stage-1/volkswagen/golf/"
             }
           ]
         },
@@ -97,10 +101,10 @@
           "model": "Polo",
           "registered_vehicles_2025": 716513,
           "validation_status": "evidence-found-needs-UK-confirmation",
-          "research_note": "Added Polo 6R facelift 1.0 TSI 95/108/110 hp variants with Bosch MED17.5.21 source references. Diesel and AW-generation applications require separate evidence.",
+          "research_note": "Added Polo 6C 1.0 TSI 95/108 hp, both listed by Celtic Tuning UK with Bosch MED17.5.21. This is a partial Polo coverage expansion, not a complete engine range.",
           "sources": [
             {
-              "title": "Celtic Tuning Polo 1.0 TSI applications",
+              "title": "Celtic Tuning Polo 1.0 TSI 95",
               "url": "https://www.celtictuning.co.uk/services/performance-stats/volkswagen/polo-6r-2009/petrol/1-0-tsi-95-bhp-2015-ECU-remap-chiptuning/stage-1"
             }
           ]
@@ -111,11 +115,11 @@
           "model": "MINI",
           "registered_vehicles_2025": 657110,
           "validation_status": "evidence-found-needs-UK-confirmation",
-          "research_note": "Added Cooper F56 1.5 D 116 hp pre- and post-LCI candidates with EDC17C50 / MD1CS001 alternatives. Petrol Cooper variants require separate application verification.",
+          "research_note": "Added F55/F56 Cooper 1.5 Turbo 136 hp (B38A15M0 / MEVD17.2), F56 Cooper S 2.0 189 hp (MEVD17.2.3), and JCW 2.0 231 hp (MG1CS201 / MEVD17.2.3 alternatives). Exact hardware remains to be checked.",
           "sources": [
             {
-              "title": "ECUFILES MINI Cooper applications",
-              "url": "https://ecufiles.com/chip-tuning/solutions/stage-1/mini/cooper/"
+              "title": "Ecopower Remaps MINI Hatch F55/F56",
+              "url": "https://www.ecopower-remaps.co.uk/product/925/mini-hatch-ecu-chip-tuning"
             }
           ]
         },
@@ -153,11 +157,11 @@
           "model": "A3",
           "registered_vehicles_2025": 527930,
           "validation_status": "evidence-found-needs-UK-confirmation",
-          "research_note": "Added A3 8V 1.6 TDI 116 hp and 2.0 TDI 150 hp candidates with multiple source-listed ECU alternatives. Exact hardware and software must be confirmed by VIN and label.",
+          "research_note": "Added Audi A3 8V 2.0 TDI 150 hp, 1968 cc, Bosch EDC17C64 from UK tuning application listing. This is not a complete A3 engine catalogue.",
           "sources": [
             {
-              "title": "ECUFILES Audi A3 EDC17C64 supported vehicles",
-              "url": "https://ecufiles.com/chip-tuning/ecu/bosch-edc17c64/"
+              "title": "Celtic Tuning Audi A3 8V 2.0 TDI 150",
+              "url": "https://www.celtictuning.co.uk/services/performance-stats/audi/a3-8v-2012-2019/diesel/2-0-tdi-150-bhp-2012-ECU-remap-chiptuning/stage-1"
             }
           ]
         }
