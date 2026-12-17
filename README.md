@@ -35,6 +35,11 @@ Stock specifications and tuning claims are stored separately. Unknown values rem
 ## API
 GitHub Pages can serve a versioned static JSON API without a server:
 - `/api/v1/makes.json`
+- `/api/v1/uk-market.json`
+- `/api/v1/uk-coverage.json` — make-by-make UK candidate/validation coverage and source-listed counts
+- `/api/v1/uk-validation-priority.json` — SMMT-prioritised car and van models
+- `/api/v1/uk-vehicle-overrides.json` — UK-sourced candidate engine variants
+- `/api/v1/vehicle-ecu-matches.json` — source-listed vehicle-to-ECU references
 - `/api/v1/vehicles.json`
 - `/api/v1/engines-index.json` — compact make index and record counts
 - `/api/v1/engines/{make-id}.json` — complete engine records for one make (loaded on demand)
