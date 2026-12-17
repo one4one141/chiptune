@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/import_engine_csv.py'
+      - 'scripts/validate_catalogue.py'
       - '.github/workflows/refresh-catalogue.yml'
   workflow_dispatch:
   schedule:
