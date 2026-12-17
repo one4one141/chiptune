@@ -5818,6 +5818,286 @@
         }
       ],
       "market_scope": "Reference records show Partner 1.6 BlueHDi 8V 120 hp with Bosch EDC17C60; generation/year and UK build require VIN confirmation."
+    },
+    {
+      "id": "uk-hyundai-tucson-tl-2015-17-crdi-114-edc17c57-ecu",
+      "vehicle": {
+        "make_id": "hyundai",
+        "make": "Hyundai",
+        "model": "Tucson",
+        "generation": "Tucson TL",
+        "year_from": 2015,
+        "year_to": 2018,
+        "engine_code": null,
+        "engine_label": "1.7 CRDi (114 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C57",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning lists Tucson 1.7 CRDi 114 hp with Bosch EDC17C57. Confirm full ECU label and calibration.",
+      "sources": [
+        {
+          "title": "Celtic Tuning — Tucson 1.7 CRDi 114",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/hyundai/tucson-2015/diesel/1-7-crdi-114-bhp-2015-ECU-remap-chiptuning/eco",
+          "source_type": "UK_vehicle_specific_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK vehicle-specific listing identifies Tucson 1.7 CRDi 114 hp, 1685 cc and Bosch EDC17C57."
+    },
+    {
+      "id": "uk-hyundai-tucson-tl-2016-17-crdi-139-edc17c57-ecu",
+      "vehicle": {
+        "make_id": "hyundai",
+        "make": "Hyundai",
+        "model": "Tucson",
+        "generation": "Tucson TL",
+        "year_from": 2016,
+        "year_to": 2018,
+        "engine_code": null,
+        "engine_label": "1.7 CRDi (139 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C57",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning lists Tucson 1.7 CRDi 139 hp with Bosch EDC17C57. Confirm full ECU label and calibration.",
+      "sources": [
+        {
+          "title": "Celtic Tuning — Tucson 1.7 CRDi 139",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/hyundai/tucson-2015/diesel/1-7-crdi-139-bhp-2016-ECU-remap-chiptuning/economy",
+          "source_type": "UK_vehicle_specific_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK vehicle-specific listing identifies Tucson 1.7 CRDi 139 hp, 1685 cc and Bosch EDC17C57."
+    },
+    {
+      "id": "uk-hyundai-tucson-tl-2018-16-crdi-114-sim2k305-ecu",
+      "vehicle": {
+        "make_id": "hyundai",
+        "make": "Hyundai",
+        "model": "Tucson",
+        "generation": "Tucson TL facelift",
+        "year_from": 2018,
+        "year_to": 2020,
+        "engine_code": null,
+        "engine_label": "1.6 CRDi (114 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Continental",
+        "family": "SIM2K",
+        "variant": "SIM2K-305",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning lists Tucson 1.6 CRDi 114 hp with Continental SIM2K-305. Confirm exact software and ECU label.",
+      "sources": [
+        {
+          "title": "Celtic Tuning — Tucson 1.6 CRDi 114",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/hyundai/tucson-2015/diesel/1-6-crdi-114-bhp-2018-ECU-remap-chiptuning/eco",
+          "source_type": "UK_vehicle_specific_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK vehicle-specific listing identifies Tucson 1.6 CRDi 114 hp, 1598 cc and Continental SIM2K-305."
+    },
+    {
+      "id": "uk-hyundai-tucson-tl-2018-16-crdi-134-sim2k305-ecu",
+      "vehicle": {
+        "make_id": "hyundai",
+        "make": "Hyundai",
+        "model": "Tucson",
+        "generation": "Tucson TL facelift",
+        "year_from": 2018,
+        "year_to": 2020,
+        "engine_code": null,
+        "engine_label": "1.6 CRDi (134 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Continental",
+        "family": "SIM2K",
+        "variant": "SIM2K-305",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning lists Tucson 1.6 CRDi 134 hp with Continental SIM2K-305. Confirm exact software and ECU label.",
+      "sources": [
+        {
+          "title": "Celtic Tuning — Tucson 1.6 CRDi 134",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/hyundai/tucson-2015/diesel/1-6-crdi-134-bhp-2018-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_specific_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK vehicle-specific listing identifies Tucson 1.6 CRDi 134 hp, 1598 cc and Continental SIM2K-305."
+    },
+    {
+      "id": "uk-hyundai-tucson-tl-2015-20-crdi-182-edc17c57-ecu",
+      "vehicle": {
+        "make_id": "hyundai",
+        "make": "Hyundai",
+        "model": "Tucson",
+        "generation": "Tucson TL",
+        "year_from": 2015,
+        "year_to": 2020,
+        "engine_code": null,
+        "engine_label": "2.0 CRDi (182 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C57",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning lists Tucson 2.0 CRDi 182 hp with Bosch EDC17C57. Confirm exact software and ECU label.",
+      "sources": [
+        {
+          "title": "Celtic Tuning — Tucson 2.0 CRDi 182",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/hyundai/tucson-2015/diesel/2-0-crdi-182-bhp-2015-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_specific_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK vehicle-specific listing identifies Tucson 2.0 CRDi 182 hp, 1995 cc and Bosch EDC17C57."
+    },
+    {
+      "id": "uk-vw-tiguan-2008-15-20tdi-150-edc17c64-ecu",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Tiguan",
+        "generation": "Tiguan I",
+        "year_from": 2008,
+        "year_to": 2015,
+        "engine_code": null,
+        "engine_label": "2.0 TDI (150 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C64",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning lists Tiguan 2.0 TDI 150 hp with Bosch EDC17C64. Confirm exact ECU label and software.",
+      "sources": [
+        {
+          "title": "Celtic Tuning — Tiguan 2.0 TDI 150",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/volkswagen/tiguan-2008-2015/diesel/2-0-tdi-150-bhp-2008-2015-ECU-remap-chiptuning/eco",
+          "source_type": "UK_vehicle_specific_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK vehicle-specific listing identifies Tiguan 2.0 TDI 150 hp, 1968 cc and Bosch EDC17C64."
+    },
+    {
+      "id": "uk-kia-sportage-sl-2010-15-17crdi-115-edc17c57-ecu",
+      "vehicle": {
+        "make_id": "kia",
+        "make": "Kia",
+        "model": "Sportage",
+        "generation": "Sportage SL",
+        "year_from": 2010,
+        "year_to": 2015,
+        "engine_code": null,
+        "engine_label": "1.7 CRDi (115 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C57",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ECU Performance lists Kia Sportage 1.7 CRDi 115 hp with Bosch EDC17C57. Confirm exact UK model year and ECU label.",
+      "sources": [
+        {
+          "title": "ECU Performance — Kia Sportage ECU applications",
+          "url": "https://www.ecuperformance.net/original_ecu_files.php?brand=&engine=&hwsw=&model=&page=2431",
+          "source_type": "UK_vehicle_specific_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK/European Sportage application record lists 1.7 CRDi 115 hp with Bosch EDC17C57. Verify UK VIN and build."
+    },
+    {
+      "id": "uk-kia-sportage-sl-2010-15-16tgdi-177-med1714-ecu",
+      "vehicle": {
+        "make_id": "kia",
+        "make": "Kia",
+        "model": "Sportage",
+        "generation": "Sportage SL",
+        "year_from": 2010,
+        "year_to": 2015,
+        "engine_code": null,
+        "engine_label": "1.6 T-GDi (177 HP)",
+        "fuel_type": "Petrol"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MED17",
+        "variant": "MED17.1.4",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ECU Performance lists Kia Sportage 1.6 T-GDi 177 hp with Bosch MED17.1.4. Confirm exact UK model year and ECU label.",
+      "sources": [
+        {
+          "title": "ECU Performance — Kia Sportage ECU applications",
+          "url": "https://www.ecuperformance.net/original_ecu_files.php?brand=&engine=&hwsw=&model=&page=2431",
+          "source_type": "UK_vehicle_specific_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK/European Sportage application record lists 1.6 T-GDi 177 hp with Bosch MED17.1.4. Verify UK VIN and build."
     }
   ]
 }
