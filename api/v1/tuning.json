@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "generated_at": "2026-12-17",
   "data_status": "source-listed-tuning-data-available",
-  "count": 9,
+  "count": 10,
   "data": [
     {
       "id": "uk-vw-golf-mk7-2013-20-tdi-150-edc17c64",
@@ -249,6 +249,33 @@
         "url": "https://www.celtictuning.co.uk/services/performance-stats/dacia/duster-2018/diesel/1-5-dci-110-bhp-2018-ECU-remap-chiptuning/stage-1"
       },
       "notes": "Published UK tuner Stage 1 figures. Torque converted from lb-ft to Nm; confirm exact ECU software and vehicle condition. Not independently verified."
+    },
+    {
+      "id": "uk-ford-transit-custom-2019-23-20ecoblue-170-sid212",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Transit Custom",
+        "generation": "Transit Custom V362",
+        "year_from": 2019,
+        "year_to": 2023,
+        "engine_label": "2.0 EcoBlue (170 HP)"
+      },
+      "stock": {
+        "power_hp": 170,
+        "torque_nm": 405
+      },
+      "stage1": {
+        "power_hp": 220,
+        "torque_nm": 487
+      },
+      "stage2": null,
+      "status": "source-listed",
+      "source": {
+        "name": "Celtic Tuning UK — Transit Custom 2.0 EcoBlue 170 Stage 1",
+        "url": "https://www.celtictuning.co.uk/services/performance-stats/ford/transit-custom-2019-2023/diesel/2-0-tdci-eu6-170-bhp-2019-2023-ECU-remap-chiptuning/stage-1"
+      },
+      "notes": "Published UK tuner Stage 1 figures. Torque converted from 299 lb-ft to Nm; confirm exact ECU software and vehicle condition. Not independently verified."
     }
   ],
   "note": "Tuning outputs are transcribed from linked UK tuner listings. They are source-listed reference figures, not guaranteed results or independently verified dyno results. Torque values shown in Nm are converted from source lb-ft where applicable."
