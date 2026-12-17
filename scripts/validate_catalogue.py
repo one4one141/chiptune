@@ -24,6 +24,7 @@ index = load("engines-index.json")
 overrides = load("uk-vehicle-overrides.json")
 matches = load("vehicle-ecu-matches.json")
 ecus = load("ecus.json")
+coverage = load("uk-coverage.json")
 
 make_ids = set(market.get("make_ids", []))
 index_ids = {x.get("id") for x in index.get("data", [])}
@@ -104,6 +105,15 @@ print(f"UK makes in scope: {len(make_ids)}")
 print(f"Supplemental vehicle variants: {len(override_rows)}")
 print(f"Vehicle-to-ECU references: {len(match_rows)}")
 print(f"ECU family references: {len(ecus.get('data', []))}")
+if coverage:
+    coverage_ids = {x.get("make_id") for x in coverage.get("data", [])}
+    if coverage_ids != make_ids:
+        errors.append("UK coverage report does not contain exactly the curated UK make list")
+    if coverage.get("uk_supplement", {}).get("vehicle_variants") != len(override_rows):
+        errors.append("UK coverage report supplement count is stale")
+    if coverage.get("uk_supplement", {}).get("ecu_match_references") != len(match_rows):
+        errors.append("UK coverage report ECU match count is stale")
+
 print(f"Warnings: {len(warnings)}")
 for item in warnings:
     print(f"WARNING: {item}")
