@@ -9312,6 +9312,57 @@
         "retrieved_at": "2026-12-17",
         "verification_status": "source-listed"
       }
+    },
+    {
+      "id": "uk-ford-transit-custom-2019-23-20ecoblue-170-sid212",
+      "kind": "van",
+      "make_id": "ford",
+      "make": "Ford",
+      "model": "Transit Custom",
+      "generation": "Transit Custom V362",
+      "year_from": 2019,
+      "year_to": 2023,
+      "body_type": "Light commercial van",
+      "engine_code": "YNFS",
+      "engine_label": "2.0 EcoBlue (170 HP)",
+      "fuel_type": "Diesel",
+      "displacement_cc": 1995,
+      "cylinders": 4,
+      "power_hp": 170,
+      "torque_nm": 405,
+      "transmission": null,
+      "drivetrain": null,
+      "stock_specs": {
+        "zero_to_100_s": null,
+        "top_speed_kmh": null,
+        "fuel_economy_combined_l100": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null,
+        "curb_weight_kg": null
+      },
+      "tuning": {
+        "status": "source-listed",
+        "stock_hp": 170,
+        "stock_nm": 405,
+        "stage1_hp": 220,
+        "stage1_nm": 487,
+        "stage2_hp": null,
+        "stage2_nm": null,
+        "source_name": "Celtic Tuning UK — Transit Custom 2.0 EcoBlue 170 Stage 1",
+        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/ford/transit-custom-2019-2023/diesel/2-0-tdci-eu6-170-bhp-2019-2023-ECU-remap-chiptuning/stage-1",
+        "verification_note": "Published UK tuner figures; torque converted from lb-ft to Nm. Confirm exact vehicle calibration and ECU software."
+      },
+      "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
+      "market_scope": "Celtic Tuning UK lists Transit Custom 2019–2023 2.0 TDCi EcoBlue 170 bhp, 1995 cc and Continental SID212.",
+      "provenance": {
+        "source_name": "Celtic Tuning UK — Transit Custom 2.0 EcoBlue 170",
+        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/ford/transit-custom-2019-2023/diesel/2-0-tdci-eu6-170-bhp-2019-2023-ECU-remap-chiptuning/stage-1",
+        "source_license": "Reference summaries only; no proprietary files copied",
+        "retrieved_at": "2026-12-17",
+        "verification_status": "source-listed"
+      }
     }
   ],
   "generated_at": "2026-12-17"
