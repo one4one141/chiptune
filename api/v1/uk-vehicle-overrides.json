@@ -5633,11 +5633,16 @@
         "curb_weight_kg": null
       },
       "tuning": {
-        "stage1_hp": null,
-        "stage1_nm": null,
+        "status": "source-listed",
+        "stock_hp": 187,
+        "stock_nm": 400,
+        "stage1_hp": 239,
+        "stage1_nm": 504,
         "stage2_hp": null,
         "stage2_nm": null,
-        "status": "not-yet-sourced"
+        "source_name": "Celtic Tuning UK — BMW G20 320d MH 187 Stage 1",
+        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/bmw/3-series-g20-2019/diesel/320d-mh-187-bhp-2019-ECU-remap-chiptuning/stage-1",
+        "verification_note": "Published UK tuner Stage 1 figures. Torque converted from lb-ft to Nm; not an independent guarantee of results."
       },
       "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
       "market_scope": "UK Celtic Tuning listing identifies G20 320d mild hybrid 187 bhp, 1995 cc, Bosch MD1CS001.",
@@ -5679,11 +5684,16 @@
         "curb_weight_kg": null
       },
       "tuning": {
-        "stage1_hp": null,
-        "stage1_nm": null,
+        "status": "source-listed",
+        "stock_hp": 177,
+        "stock_nm": 430,
+        "stage1_hp": 206,
+        "stage1_nm": 477,
         "stage2_hp": null,
         "stage2_nm": null,
-        "status": "not-yet-sourced"
+        "source_name": "Celtic Tuning UK — Discovery Sport 2.0 TD4 177 Stage 1",
+        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/land-rover/discovery-sport-2015/diesel/2-0-td4-177-bhp-2015-ECU-remap-chiptuning/stage-1",
+        "verification_note": "Published UK tuner Stage 1 figures. Torque converted from lb-ft to Nm; not an independent guarantee of results."
       },
       "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
       "market_scope": "UK listing identifies Discovery Sport 2.0 TD4 177 bhp, 1999 cc and Bosch EDC17CP55.",
@@ -5909,11 +5919,16 @@
         "curb_weight_kg": null
       },
       "tuning": {
-        "stage1_hp": null,
-        "stage1_nm": null,
+        "status": "source-listed",
+        "stock_hp": 110,
+        "stock_nm": 260,
+        "stage1_hp": 135,
+        "stage1_nm": 298,
         "stage2_hp": null,
         "stage2_nm": null,
-        "status": "not-yet-sourced"
+        "source_name": "Celtic Tuning UK — Dacia Duster 1.5 dCi 110 Stage 1",
+        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/dacia/duster-2018/diesel/1-5-dci-110-bhp-2018-ECU-remap-chiptuning/stage-1",
+        "verification_note": "Published UK tuner Stage 1 figures. Torque converted from lb-ft to Nm; not an independent guarantee of results."
       },
       "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
       "market_scope": "UK listing identifies Duster 2018-on 1.5 dCi 110 bhp, 1461 cc, Bosch EDC17C84.",
