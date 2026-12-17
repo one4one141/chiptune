@@ -202,7 +202,18 @@
           "make": "Mercedes-Benz",
           "model": "Sprinter",
           "registered_vehicles_2025": 258596,
-          "validation_status": "not-started"
+          "validation_status": "evidence-found-needs-UK-confirmation",
+          "research_note": "Added four W907/W910 2.0 CDI candidates (113, 148, 168 and 188 hp) with UK vehicle-specific Bosch MD1CP001 references from Celtic Tuning. Other Sprinter generations/outputs may use Delphi CRD3/CRD3P or other ECUs; do not generalise this match. Verify VIN and full ECU label.",
+          "sources": [
+            {
+              "title": "Celtic Tuning — Mercedes Sprinter W907/W910 2.0 CDI 113–188 bhp",
+              "url": "https://www.celtictuning.co.uk/services/performance-stats/mercedes-benz/sprinter-w907-910-2020/diesel/2-0-315-415-515-cdi-148-bhp-2020-ECU-remap-chiptuning/stage-1"
+            },
+            {
+              "title": "TurboFileService — Sprinter CRD3/CRD3P and MD1CP001 ECU overview",
+              "url": "https://turbofileservice.com/blog/mercedes-sprinter-crd3-md1cp001-adblue-dpf-egr-stage-1"
+            }
+          ]
         },
         {
           "rank": 6,
