@@ -8607,6 +8607,146 @@
         }
       ],
       "market_scope": "UK listing identifies Vivaro 1.6 CDTi EU6 120 bhp, 1598 cc and Bosch EDC17C84."
+    },
+    {
+      "id": "uk-ford-transit-mk7-2011-13-22tdci-100-dcu102-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Transit",
+        "generation": "Transit Mk7",
+        "year_from": 2011,
+        "year_to": 2013,
+        "engine_code": "DRRC",
+        "engine_label": "2.2 TDCi (100 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Visteon",
+        "family": "DCU",
+        "variant": "DCU102",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "UK application listing identifies Transit Mk7 2.2 TDCi 100 hp DRRC with Visteon DCU102.",
+      "sources": [
+        {
+          "title": "EcoPower Remaps UK — Transit Mk7 2.2 TDCi 100",
+          "url": "https://ecopower-remaps.co.uk/product/263/ford-transit-ecu-chip-tuning",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK application listing identifies Transit Mk7 2.2 TDCi 100 hp DRRC with Visteon DCU102."
+    },
+    {
+      "id": "uk-ford-transit-mk7-2008-13-22tdci-115-dcu102-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Transit",
+        "generation": "Transit Mk7",
+        "year_from": 2008,
+        "year_to": 2013,
+        "engine_code": "SRF",
+        "engine_label": "2.2 TDCi (115 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Visteon",
+        "family": "DCU",
+        "variant": "DCU102",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "UK application listing identifies Transit Mk7 2.2 TDCi 115 hp SRF with Visteon DCU102.",
+      "sources": [
+        {
+          "title": "EcoPower Remaps UK — Transit Mk7 2.2 TDCi 115",
+          "url": "https://ecopower-remaps.co.uk/product/263/ford-transit-ecu-chip-tuning",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK application listing identifies Transit Mk7 2.2 TDCi 115 hp SRF with Visteon DCU102."
+    },
+    {
+      "id": "uk-ford-transit-mk7-2007-13-22tdci-140-dcu102-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Transit",
+        "generation": "Transit Mk7",
+        "year_from": 2007,
+        "year_to": 2013,
+        "engine_code": "PGFA / UHFC",
+        "engine_label": "2.2 TDCi (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Visteon",
+        "family": "DCU",
+        "variant": "DCU102",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "UK application listing identifies Transit Mk7 2.2 TDCi 140 hp PGFA/UHFC with Visteon DCU102.",
+      "sources": [
+        {
+          "title": "EcoPower Remaps UK — Transit Mk7 2.2 TDCi 140",
+          "url": "https://ecopower-remaps.co.uk/product/263/ford-transit-ecu-chip-tuning",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK application listing identifies Transit Mk7 2.2 TDCi 140 hp PGFA/UHFC with Visteon DCU102."
+    },
+    {
+      "id": "uk-ford-transit-mk8-2014-26-20tdci-170-sid211-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Transit",
+        "generation": "Transit Mk8",
+        "year_from": 2014,
+        "year_to": 2026,
+        "engine_code": "YNR",
+        "engine_label": "2.0 TDCi (170 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Siemens/Continental",
+        "family": "SID",
+        "variant": "SID211",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "UK application listing identifies Transit Mk8 2.0 TDCi 170 hp YNR with Siemens SID211.",
+      "sources": [
+        {
+          "title": "EcoPower Remaps UK — Transit Mk8 2.0 TDCi 170",
+          "url": "https://ecopower-remaps.co.uk/product/263/ford-transit-ecu-chip-tuning",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK application listing identifies Transit Mk8 2.0 TDCi 170 hp YNR with Siemens SID211."
     }
   ]
 }
