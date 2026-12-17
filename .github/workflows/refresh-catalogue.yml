@@ -26,6 +26,8 @@ jobs:
         run: curl -fL --retry 3 https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/csv/engines.csv -o /tmp/engines.csv
       - name: Filter and normalize cars and vans
         run: python3 scripts/import_engine_csv.py /tmp/engines.csv api/v1
+      - name: Validate UK vehicle and ECU data
+        run: python3 scripts/validate_catalogue.py api/v1
       - name: Commit refreshed catalogue
         run: |
           git config user.name "github-actions[bot]"
