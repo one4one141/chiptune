@@ -10,6 +10,10 @@ on:
   schedule:
     - cron: "17 5 * * 1"
 
+concurrency:
+  group: sharp-motorsport-catalogue
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
