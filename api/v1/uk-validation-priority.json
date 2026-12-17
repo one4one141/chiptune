@@ -171,7 +171,22 @@
           "make": "Ford",
           "model": "Transit Connect",
           "registered_vehicles_2025": 187745,
-          "validation_status": "not-started"
+          "validation_status": "evidence-found-needs-UK-confirmation",
+          "research_note": "Added three UK-market candidate engine rows for Transit Connect: II facelift 1.5 EcoBlue 75 hp (BEGA) and 120 hp (ZTGA), both source-listed with Bosch MD1CS005; III 1.5 EcoBlue 100 hp (Z2GA), with MD1CS005/MD1CS025 alternatives. These are ECU catalogue references, not VIN-confirmed UK fitments.",
+          "sources": [
+            {
+              "title": "BRPROG — Ford Transit Connect ECU applications",
+              "url": "https://portal.brprog.fr/vehicles/ford/transit-connect?lang=en"
+            },
+            {
+              "title": "EUROSPORTS OBD Vehicle List 2026 — Ford Transit Connect",
+              "url": "https://www.eurosports.com.sg/shop/wp-content/uploads/2026/05/EUROSPORTS-OBD-Vehicle-list-2026.pdf"
+            },
+            {
+              "title": "Stefanel Performance — Ford Transit Connect 1.5 EcoBlue 75 hp, 2020",
+              "url": "https://stefanel-performance.com/en/pages/ori-ford-transit-connect-1-5-ecoblue-75hp-bosch-md1cs005-077666"
+            }
+          ]
         },
         {
           "rank": 7,
