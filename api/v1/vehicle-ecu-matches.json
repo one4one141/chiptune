@@ -4523,6 +4523,76 @@
         }
       ],
       "market_scope": "UK model family and 120 hp application are listed with Bosch MD1CS005; exact model year, engine code and ECU calibration must be checked against VIN."
+    },
+    {
+      "id": "uk-ford-transit-iv-facelift2-2019-20-ecoblue-170-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Transit",
+        "generation": "Transit IV facelift 2 (2019–2022)",
+        "year_from": 2019,
+        "year_to": 2022,
+        "engine_code": null,
+        "engine_label": "2.0 EcoBlue (170 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch / Siemens-Continental",
+        "family": "MD1 / SID",
+        "variant": "Bosch MD1CS027; Siemens/Continental SID211; SID212 EVO; SID213",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ECUFILES lists the specific Transit IV facelift 2 2019–2022 2.0 EcoBlue 170 hp application with Bosch MD1CS027 and several Continental SID alternatives. These are alternative candidates, not interchangeable units; identify the fitted ECU from VIN and full label.",
+      "sources": [
+        {
+          "title": "ECUFILES — Ford Transit IV facelift 2 2.0 EcoBlue 170 hp",
+          "url": "https://ecufiles.com/chip-tuning/solutions/dpf-opf-gpf-off/ford/transit/",
+          "source_type": "vehicle_specific_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "ECUFILES lists this specific Transit IV facelift 2 2019–2022 2.0 EcoBlue 170 hp application with multiple possible ECU families. UK van model is clear, but exact ECU is VIN/build dependent."
+    },
+    {
+      "id": "uk-ford-transit-iv-facelift2-2019-20-ecoblue-185-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Transit",
+        "generation": "Transit IV facelift 2 (2019–2022)",
+        "year_from": 2019,
+        "year_to": 2022,
+        "engine_code": null,
+        "engine_label": "2.0 EcoBlue (185 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch / Siemens-Continental",
+        "family": "SID",
+        "variant": "Siemens/Continental SID212",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ECUFILES lists the specific Transit IV facelift 2 2019–2022 2.0 EcoBlue 185 hp application with Siemens/Continental SID212. Verify full ECU label and software; do not infer SID212 for other outputs or build dates.",
+      "sources": [
+        {
+          "title": "ECUFILES — Ford Transit IV facelift 2 2.0 EcoBlue 185 hp",
+          "url": "https://ecufiles.com/chip-tuning/solutions/dpf-opf-gpf-off/ford/transit/",
+          "source_type": "vehicle_specific_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "ECUFILES lists this specific Transit IV facelift 2 2019–2022 2.0 EcoBlue 185 hp application with Siemens/Continental SID212. Confirm the full ECU label and calibration."
     }
   ]
 }
