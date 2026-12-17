@@ -7498,8 +7498,8 @@
         "year_from": 2014,
         "year_to": 2018,
         "engine_code": null,
-        "engine_label": null,
-        "fuel_type": "3.0 V6 TDI S (258 HP)"
+        "engine_label": "3.0 V6 TDI S (258 HP)",
+        "fuel_type": "Diesel"
       },
       "ecu": {
         "manufacturer": "Bosch",
@@ -7515,13 +7515,13 @@
       "evidence_summary": "EcoPower Remaps lists Macan 95B 3.0 TDI 258 hp MCT.BA with Bosch EDC17CP44.",
       "sources": [
         {
-          "title": 258,
-          "url": "EcoPower Remaps — Porsche Macan 3.0 TDI 258",
+          "title": "EcoPower Remaps — Porsche Macan 3.0 TDI 258",
+          "url": "https://www.ecopower-remaps.co.uk/product/797/porsche-macan-ecu-chip-tuning",
           "source_type": "UK_vehicle_application_listing",
           "accessed_at": "2026-12-17"
         }
       ],
-      "market_scope": "https://www.ecopower-remaps.co.uk/product/797/porsche-macan-ecu-chip-tuning"
+      "market_scope": "UK listing identifies Macan 95B 3.0 TDI 258 hp MCT.BA with Bosch EDC17CP44."
     },
     {
       "id": "uk-subaru-forester-sh-2008-17-20d-147-ecu",
@@ -7533,8 +7533,8 @@
         "year_from": 2008,
         "year_to": 2017,
         "engine_code": null,
-        "engine_label": null,
-        "fuel_type": "2.0 D Boxer (147 HP)"
+        "engine_label": "2.0 D Boxer (147 HP)",
+        "fuel_type": "Diesel"
       },
       "ecu": {
         "manufacturer": "Denso",
@@ -7547,7 +7547,7 @@
       },
       "match_status": "source-listed",
       "confidence": "medium",
-      "evidence_summary": "Pendle Performance lists the Forester 2.0D 147 bhp 2008–2017 with six possible Denso ECU variants; the exact fitted unit must be read from the vehicle.",
+      "evidence_summary": "Pendle Performance lists the Forester 2.0D 147 bhp 2008–2017 with six possible Denso ECU variants; exact fitted unit must be read from the vehicle.",
       "sources": [
         {
           "title": "Pendle Performance — Subaru Forester 2.0D 147",
@@ -7556,7 +7556,7 @@
           "accessed_at": "2026-12-17"
         }
       ],
-      "market_scope": "UK application listing identifies Forester 2.0D 147 bhp 2008–2017; ECU alternatives are not interchangeable and require label confirmation."
+      "market_scope": "UK application listing identifies Forester 2.0D 147 bhp 2008–2017; Denso ECU alternatives are listed and require label confirmation."
     }
   ]
 }
