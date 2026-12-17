@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "generated_at": "2026-12-17",
   "data_status": "curated_source_listed_fitments",
-  "count": 28,
+  "count": 34,
   "note": "Source-listed applications are not interchangeable-part guarantees. Confirm VIN, ECU label, OEM part number, Bosch number, HW and SW identifiers before programming, cloning or replacing an ECU. Engine code is required only where the source establishes it; null means the cited source did not specify one.",
   "match_status_values": [
     "verified",
@@ -1015,6 +1015,210 @@
         {
           "title": "Turmax — KESS/KTAG supported vehicles list, BMW F30 applications",
           "url": "https://www.turmax.com/alientech/files/img_news/ksuite-list_2.41.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-f30-316i-2012-n13b16u0-med17-2-5-6mt",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2012)",
+        "year_from": 2012,
+        "year_to": 2016,
+        "engine_code": "N13B16U0",
+        "engine_label": "316i 6MT RWD (136 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MED17.2.5",
+        "variant": "MED17.2.5",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Viezu’s F30 2012 support list names the 316i 136 HP application, engine N13B16U0 and Bosch MED17.2.5. The source lists both BAT and GMT transmission-coded entries; this record is engine-level and the vehicle ECU label must still be checked.",
+      "sources": [
+        {
+          "title": "Viezu — Alientech supported vehicle list, BMW F30 applications (page 55)",
+          "url": "https://viezu.com/supportedvehiclelist/alientech-supported-vehicles.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-f30-316i-2012-n13b16u0-med17-2-5-8at",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2012)",
+        "year_from": 2012,
+        "year_to": 2016,
+        "engine_code": "N13B16U0",
+        "engine_label": "316i 8AT RWD (136 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MED17.2.5",
+        "variant": "MED17.2.5",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Viezu’s F30 2012 support list names the 316i 136 HP application, engine N13B16U0 and Bosch MED17.2.5. The source lists both BAT and GMT transmission-coded entries; this record is engine-level and the vehicle ECU label must still be checked.",
+      "sources": [
+        {
+          "title": "Viezu — Alientech supported vehicle list, BMW F30 applications (page 55)",
+          "url": "https://viezu.com/supportedvehiclelist/alientech-supported-vehicles.pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-f30-320i-2012-n20b20-mevd17-2-4-6mt",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2012)",
+        "year_from": 2012,
+        "year_to": 2016,
+        "engine_code": "N20B20",
+        "engine_label": "320i 6MT RWD (184 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MEVD17.2.4",
+        "variant": "MEVD17.2.4",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The KESS support list identifies the 2012 BMW F30 320i 184 HP with N20B20 and Bosch MEVD17.2.4. The source does not split this application by gearbox; confirm the ECU identification on the vehicle.",
+      "sources": [
+        {
+          "title": "KESS/KTAG supported vehicle list — BMW F30 320i (2012)",
+          "url": "https://www.scribd.com/document/348189494/ksuite-list-pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-f30-320i-2012-n20b20-mevd17-2-9-6mt",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2012)",
+        "year_from": 2012,
+        "year_to": 2016,
+        "engine_code": "N20B20",
+        "engine_label": "320i 6MT RWD (184 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MEVD17.2.9",
+        "variant": "MEVD17.2.9",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The KESS support list identifies the 2012 BMW F30 320i 184 HP with N20B20 and Bosch MEVD17.2.9. The source does not split this application by gearbox; confirm the ECU identification on the vehicle.",
+      "sources": [
+        {
+          "title": "KESS/KTAG supported vehicle list — BMW F30 320i (2012)",
+          "url": "https://www.scribd.com/document/348189494/ksuite-list-pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-f30-320i-2012-n20b20-mevd17-2-4-8at",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2012)",
+        "year_from": 2012,
+        "year_to": 2016,
+        "engine_code": "N20B20",
+        "engine_label": "320i 8AT RWD (184 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MEVD17.2.4",
+        "variant": "MEVD17.2.4",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The KESS support list identifies the 2012 BMW F30 320i 184 HP with N20B20 and Bosch MEVD17.2.4. The source does not split this application by gearbox; confirm the ECU identification on the vehicle.",
+      "sources": [
+        {
+          "title": "KESS/KTAG supported vehicle list — BMW F30 320i (2012)",
+          "url": "https://www.scribd.com/document/348189494/ksuite-list-pdf",
+          "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-f30-320i-2012-n20b20-mevd17-2-9-8at",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "3 Series",
+        "generation": "3 Series Sedan (2012)",
+        "year_from": 2012,
+        "year_to": 2016,
+        "engine_code": "N20B20",
+        "engine_label": "320i 8AT RWD (184 HP)",
+        "fuel_type": "Gasoline"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MEVD17.2.9",
+        "variant": "MEVD17.2.9",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "The KESS support list identifies the 2012 BMW F30 320i 184 HP with N20B20 and Bosch MEVD17.2.9. The source does not split this application by gearbox; confirm the ECU identification on the vehicle.",
+      "sources": [
+        {
+          "title": "KESS/KTAG supported vehicle list — BMW F30 320i (2012)",
+          "url": "https://www.scribd.com/document/348189494/ksuite-list-pdf",
           "source_type": "other",
           "accessed_at": "2026-12-17"
         }
