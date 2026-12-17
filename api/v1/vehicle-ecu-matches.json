@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "generated_at": "2026-12-17T18:45:00+00:00",
   "data_status": "curated_source_listed_fitments",
-  "count": 58,
+  "count": 62,
   "note": "Source-listed applications are not interchangeable-part guarantees. Confirm VIN, ECU label, OEM part number, Bosch number, HW and SW identifiers before programming, cloning or replacing an ECU. Engine code is required only where the source establishes it; null means the cited source did not specify one.",
   "match_status_values": [
     "verified",
@@ -2072,6 +2072,142 @@
           "title": "ATC Drivetrain — VW Golf Diesel ECU",
           "url": "https://www.atcdrivetrain.co.uk/c/vw-golf-diesel-ecu",
           "source_type": "reputable_repair_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-e61-520d-177-n47d20o0-edc17cp02-6mt",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "5 Series",
+        "generation": "5 Series Touring (2007)",
+        "year_from": 2007,
+        "year_to": 2010,
+        "engine_code": "N47D20O0",
+        "engine_label": "520d 6MT RWD (177 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17CP02",
+        "variant": "EDC17CP02",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech's E61 vehicle list identifies the 2007 520d 6MT with N47D20O0 and Bosch EDC17CP02. This is a source-listed application; confirm the ECU label and software/calibration on the vehicle before programming.",
+      "sources": [
+        {
+          "title": "Alientech K-Suite vehicle list 2.41 — BMW 5-Series E61",
+          "url": "https://www.turmax.com/alientech/files/img_news/ksuite-list_2.41.pdf#page=82",
+          "source_type": "tuning_tool_compatibility_list",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-e61-525d-197-m57d30u2-edc16cp35-6at",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "5 Series",
+        "generation": "5 Series Touring (2007)",
+        "year_from": 2007,
+        "year_to": 2010,
+        "engine_code": "M57D30U2",
+        "engine_label": "525d 6AT RWD (197 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16CP35",
+        "variant": "EDC16CP35",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech's E61 vehicle list identifies the 2007 525d 6AT with M57D30U2 and Bosch EDC16CP35. The list also shows other 525d engine/ECU combinations in different years, so this entry must not be generalized to every 525d.",
+      "sources": [
+        {
+          "title": "Alientech K-Suite vehicle list 2.41 — BMW 5-Series E61",
+          "url": "https://www.turmax.com/alientech/files/img_news/ksuite-list_2.41.pdf#page=82",
+          "source_type": "tuning_tool_compatibility_list",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-e61-530d-235-m57d30o2-edc16cp35-6mt",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "5 Series",
+        "generation": "5 Series Touring (2007)",
+        "year_from": 2007,
+        "year_to": 2010,
+        "engine_code": "M57D30O2",
+        "engine_label": "530d 6MT RWD (235 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16CP35",
+        "variant": "EDC16CP35",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech's E61 vehicle list identifies the 2007 530d 6MT with M57D30O2 and Bosch EDC16CP35. This confirms the listed application only; exact ECU hardware and software still need to be checked on the vehicle.",
+      "sources": [
+        {
+          "title": "Alientech K-Suite vehicle list 2.41 — BMW 5-Series E61",
+          "url": "https://www.turmax.com/alientech/files/img_news/ksuite-list_2.41.pdf#page=82",
+          "source_type": "tuning_tool_compatibility_list",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "bmw-e61-535d-286-m57d30t2-edc16cp35-6at",
+      "vehicle": {
+        "make_id": "bmw",
+        "make": "BMW",
+        "model": "5 Series",
+        "generation": "5 Series Touring (2007)",
+        "year_from": 2007,
+        "year_to": 2010,
+        "engine_code": "M57D30T2",
+        "engine_label": "535d 6AT RWD (286 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16CP35",
+        "variant": "EDC16CP35",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech's E61 vehicle list identifies the 2007 535d 6AT with M57D30T2 and Bosch EDC16CP35. Earlier 535d variants use different engine codes; confirm the fitted ECU identification before relying on this listing.",
+      "sources": [
+        {
+          "title": "Alientech Powergate3 vehicle list 1.90 — BMW 5-Series E61",
+          "url": "https://www.turmax.com/alientech/files/img_news/powergate3_list_1.90.pdf#page=132",
+          "source_type": "tuning_tool_compatibility_list",
           "accessed_at": "2026-12-17"
         }
       ]
