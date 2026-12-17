@@ -5538,6 +5538,286 @@
         }
       ],
       "market_scope": "ECUFILES lists Golf VII 1.6 TDI 110 hp with Bosch EDC17C64 / EDC17C74 and Delphi DCM6.2 / DCM6.2V alternatives."
+    },
+    {
+      "id": "uk-ford-ranger-mk3-fl-2016-22tdci-160-sid209-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Ranger",
+        "generation": "Ranger Mk III facelift",
+        "year_from": 2016,
+        "year_to": 2018,
+        "engine_code": null,
+        "engine_label": "2.2 TDCi (160 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Continental",
+        "family": "SID",
+        "variant": "SID209",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Application reference lists Ford Ranger 2016 facelift 2.2 TDCi 160 hp with Continental SID209. Confirm full ECU label, VIN and calibration.",
+      "sources": [
+        {
+          "title": "Canton-Tech Ford ECU applications",
+          "url": "https://www.presse-media.net/2026/12/02/fileservice-automatique-canton-tech/",
+          "source_type": "vehicle_application_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "Reference lists Ranger 2016 facelift 2.2 TDCi 160 hp with Continental SID209."
+    },
+    {
+      "id": "uk-ford-ranger-mk3-fl-2016-32tdci-200-sid209-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Ranger",
+        "generation": "Ranger Mk III facelift",
+        "year_from": 2016,
+        "year_to": 2018,
+        "engine_code": null,
+        "engine_label": "3.2 TDCi (200 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Continental",
+        "family": "SID",
+        "variant": "SID209",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Application reference lists Ford Ranger 2016 facelift 3.2 TDCi 200 hp with Continental SID209. Confirm full ECU label, VIN and calibration.",
+      "sources": [
+        {
+          "title": "Canton-Tech Ford ECU applications",
+          "url": "https://www.presse-media.net/2026/12/02/fileservice-automatique-canton-tech/",
+          "source_type": "vehicle_application_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "Reference lists Ranger 2016 facelift 3.2 TDCi 200 hp with Continental SID209."
+    },
+    {
+      "id": "uk-ford-ranger-mk4-2019-20ecoblue-170-sid212-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Ranger",
+        "generation": "Ranger Mk IV",
+        "year_from": 2019,
+        "year_to": 2022,
+        "engine_code": null,
+        "engine_label": "2.0 EcoBlue (170 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Continental",
+        "family": "SID",
+        "variant": "SID212",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Application reference lists Ford Ranger 2019 2.0 EcoBlue 170 hp with Continental SID212. Celtic Tuning also lists 2022-on 170 hp with SID213; year-specific ECU changes matter.",
+      "sources": [
+        {
+          "title": "Canton-Tech Ford ECU applications",
+          "url": "https://www.presse-media.net/2026/12/02/fileservice-automatique-canton-tech/",
+          "source_type": "vehicle_application_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "Reference lists Ranger 2019 2.0 EcoBlue 170 hp with Continental SID212."
+    },
+    {
+      "id": "uk-ford-ranger-mk4-2019-20ecoblue-213-dcu17pc43-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Ranger",
+        "generation": "Ranger Mk IV",
+        "year_from": 2019,
+        "year_to": 2022,
+        "engine_code": null,
+        "engine_label": "2.0 EcoBlue (213 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "DCU",
+        "variant": "DCU17PC43",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Application reference lists Ford Ranger 2019 2.0 EcoBlue 213 hp with Bosch DCU17PC43. Confirm ECU label and software.",
+      "sources": [
+        {
+          "title": "Canton-Tech Ford ECU applications",
+          "url": "https://www.presse-media.net/2026/12/02/fileservice-automatique-canton-tech/",
+          "source_type": "vehicle_application_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "Reference lists Ranger 2019 2.0 EcoBlue 213 hp with Bosch DCU17PC43."
+    },
+    {
+      "id": "uk-citroen-berlingo-b9-2015-16bluehdi-75-edc17c60-ecu",
+      "vehicle": {
+        "make_id": "citro-n",
+        "make": "Citroën",
+        "model": "Berlingo",
+        "generation": "Berlingo II (B9)",
+        "year_from": 2015,
+        "year_to": 2017,
+        "engine_code": null,
+        "engine_label": "1.6 BlueHDi (75 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C60",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Reference lists Berlingo 2015 1.6 BlueHDi 75 hp with Bosch EDC17C60. Confirm UK fitment and full ECU identifiers.",
+      "sources": [
+        {
+          "title": "Canton-Tech Citroën ECU applications",
+          "url": "https://canton-tech.org/server/fileservice/annuaire/citroen/?lang=en",
+          "source_type": "vehicle_application_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK/European model application reference lists 2015 Berlingo 1.6 BlueHDi 75 hp with Bosch EDC17C60; confirm UK trim/engine variant."
+    },
+    {
+      "id": "uk-citroen-berlingo-b9-2015-16bluehdi-120-edc17c60-ecu",
+      "vehicle": {
+        "make_id": "citro-n",
+        "make": "Citroën",
+        "model": "Berlingo",
+        "generation": "Berlingo II (B9)",
+        "year_from": 2015,
+        "year_to": 2017,
+        "engine_code": null,
+        "engine_label": "1.6 BlueHDi (120 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C60",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Reference lists Berlingo 2015 1.6 BlueHDi 120 hp with Bosch EDC17C60. Confirm UK fitment and full ECU identifiers.",
+      "sources": [
+        {
+          "title": "Canton-Tech Citroën ECU applications",
+          "url": "https://canton-tech.org/server/fileservice/annuaire/citroen/?lang=en",
+          "source_type": "vehicle_application_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "Reference lists 2015 Berlingo 1.6 BlueHDi 120 hp with Bosch EDC17C60; confirm UK trim/engine variant."
+    },
+    {
+      "id": "uk-peugeot-partner-b9-2015-16bluehdi-75-edc17c60-ecu",
+      "vehicle": {
+        "make_id": "peugeot",
+        "make": "Peugeot",
+        "model": "Partner",
+        "generation": "Partner II (B9)",
+        "year_from": 2015,
+        "year_to": 2017,
+        "engine_code": null,
+        "engine_label": "1.6 BlueHDi (75 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C10 / EDC17C60 / EDC17CP02",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ECUFILES lists Partner 1.6 BlueHDi 75 hp with several Bosch ECU alternatives. Confirm fitted ECU and calibration.",
+      "sources": [
+        {
+          "title": "ECUFILES Peugeot Partner applications",
+          "url": "https://ecufiles.com/chip-tuning/solutions/stage-2-base/peugeot/partner/",
+          "source_type": "vehicle_application_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "ECUFILES lists Partner 1.6 BlueHDi 75 hp with EDC17C10 / EDC17C60 / EDC17CP02 alternatives."
+    },
+    {
+      "id": "uk-peugeot-partner-b9-2015-16bluehdi-120-edc17c60-ecu",
+      "vehicle": {
+        "make_id": "peugeot",
+        "make": "Peugeot",
+        "model": "Partner",
+        "generation": "Partner II (B9)",
+        "year_from": 2015,
+        "year_to": 2017,
+        "engine_code": null,
+        "engine_label": "1.6 BlueHDi (120 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C60",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "ECUDetectV2 records Partner 1.6 BlueHDi 120 hp with Bosch EDC17C60. Confirm exact generation, VIN and calibration.",
+      "sources": [
+        {
+          "title": "ECUDetectV2 Peugeot Partner ECU records",
+          "url": "https://yusufdemirkiran.com/database?page=74040&q=",
+          "source_type": "vehicle_application_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "Reference records show Partner 1.6 BlueHDi 8V 120 hp with Bosch EDC17C60; generation/year and UK build require VIN confirmation."
     }
   ]
 }
