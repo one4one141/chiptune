@@ -309,14 +309,26 @@
           "make": "Ford",
           "model": "Ranger",
           "registered_vehicles_2025": 183357,
-          "validation_status": "not-started"
+          "validation_status": "evidence-found-needs-UK-confirmation",
+          "research_note": "Added 2016 MkIII facelift 2.2 TDCi 160 / 3.2 TDCi 200 (Continental SID209) and 2019 MkIV 2.0 EcoBlue 170 (SID212) / 213 hp (Bosch DCU17PC43) candidates. 2022-on 170 hp is separately listed with SID213; do not conflate model years.",
+          "sources": [
+            {
+              "title": "Canton-Tech Ford ECU application records",
+              "url": "https://www.presse-media.net/2026/12/02/fileservice-automatique-canton-tech/"
+            },
+            {
+              "title": "Celtic Tuning Ranger 2022 2.0 EcoBlue 170",
+              "url": "https://www.celtictuning.co.uk/services/performance-stats/ford/ranger-2022/diesel/2-0-tdci-ecoblue-170-bhp-2022-ECU-remap-chiptuning/eco"
+            }
+          ]
         },
         {
           "rank": 8,
           "make": "Citroën",
           "model": "Berlingo",
           "registered_vehicles_2025": 176582,
-          "validation_status": "not-started"
+          "validation_status": "evidence-found-needs-UK-confirmation",
+          "research_note": " Added older B9 1.6 BlueHDi 75/120 hp candidates with Bosch EDC17 references. Exact UK specification and ECU must be checked by VIN."
         },
         {
           "rank": 9,
@@ -330,7 +342,8 @@
           "make": "Peugeot",
           "model": "Partner",
           "registered_vehicles_2025": 165329,
-          "validation_status": "not-started"
+          "validation_status": "evidence-found-needs-UK-confirmation",
+          "research_note": " Added older B9 1.6 BlueHDi 75/120 hp candidates with Bosch EDC17 references. Exact UK specification and ECU must be checked by VIN."
         }
       ]
     }
