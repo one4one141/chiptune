@@ -7,7 +7,7 @@ A modern vehicle, engine, ECU and tuning reference database for **Sharp Motorspo
 - Make → model → generation → year → engine variant
 - Engine specs: fuel, displacement, cylinders, engine code, stock power/torque, gearbox and drivetrain
 - ECU identification: manufacturer, family, hardware/software numbers, processor and read/write notes
-- Tuning records: stage, verified power/torque targets, fuel/gearbox notes, source, confidence and revision history
+- Tuning records: stage, source-listed or independently verified power/torque figures, fuel/gearbox notes, source, confidence and revision history
 - File metadata and compatibility references; actual binary files are not published in the public catalogue
 
 ## UK market scope
@@ -18,6 +18,7 @@ The upstream engine dataset is international and does not consistently identify 
 
 - The public frontend filters the make selector to the curated UK-market make list.
 - An engine record from the upstream catalogue is a candidate reference, not proof that the exact variant was sold in the UK.
+- Tuning figures are published tuner references, not guaranteed results or independent dyno verification; confirm the exact ECU software and vehicle condition.
 - ECU compatibility records are source-listed references only. They carry an explicit UK-fitment verification warning until confirmed against UK-market documentation, VIN/application data and the ECU label.
 - Do not add a fitment solely because a European or global vehicle shares a model name or engine.
 - Do not publish non-UK-only models or engine variants as UK applications. Where market applicability is unclear, leave it out or mark it unconfirmed.
