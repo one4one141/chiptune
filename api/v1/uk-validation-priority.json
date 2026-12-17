@@ -68,8 +68,22 @@
           "make": "Ford",
           "model": "Focus",
           "registered_vehicles_2025": 948212,
-          "validation_status": "blocked-catalogue-coverage-gap",
-          "research_note": "ECU references have been found for Focus MkII/MkIII applications, but the current upstream Ford engine shard contains no standard Ford Focus model rows (only Focus CC, RS, ST and US-labelled entries). No vehicle-to-ECU records have been added because the UK Focus model/engine catalogue mapping cannot currently be made safely. Add a separately sourced UK Focus catalogue dataset before publishing fitment matches."
+          "validation_status": "evidence-found-needs-catalogue-review",
+          "research_note": "Created a separate UK Focus supplement for MkIII facelift 1.5 TDCi 95/120 hp and MkIV 1.5 EcoBlue 95/120 hp. ECU candidates are source-listed (EDC17C70 / MD1CS005); engine-code pairings and all year/build variations require VIN-level validation. This supplement is not a complete Focus catalogue.",
+          "sources": [
+            {
+              "title": "Haynes UK — Ford Focus engine codes and model coverage",
+              "url": "https://uk.haynes.com/pages/odb-fault-codes-car-ford-focus"
+            },
+            {
+              "title": "Celtic Tuning — Ford Focus 1.5 TDCi 120 bhp",
+              "url": "https://www.celtictuning.co.uk/services/performance-stats/ford/focus-2011/diesel/1-5-tdci-120-bhp-2015-ECU-remap-chiptuning/economy"
+            },
+            {
+              "title": "Rapid Racing — Ford 1.5 EcoBlue applications",
+              "url": "https://www.rapidracing.pro/supported-tunes/ford/engine/1-5-ecoblue"
+            }
+          ]
         },
         {
           "rank": 5,
