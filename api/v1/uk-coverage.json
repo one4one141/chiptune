@@ -10,8 +10,8 @@
     "uk_market_makes": 63
   },
   "uk_supplement": {
-    "vehicle_variants": 105,
-    "ecu_match_references": 185,
+    "vehicle_variants": 112,
+    "ecu_match_references": 190,
     "makes_with_source_candidates": 13
   },
   "coverage_policy": "This is a progress and transparency report, not a UK homologation register. Candidate catalogue counts are not UK sales/fitment counts. Source-listed records require VIN and ECU-label confirmation.",
@@ -423,8 +423,8 @@
       "make_id": "nissan",
       "make": "Nissan",
       "candidate_engine_variants": 711,
-      "uk_sourced_vehicle_variants": 12,
-      "source_listed_ecu_references": 8,
+      "uk_sourced_vehicle_variants": 17,
+      "source_listed_ecu_references": 13,
       "priority_model": "Qashqai",
       "priority_type": "car",
       "priority_rank": 5,
@@ -631,7 +631,7 @@
       "make_id": "vauxhall",
       "make": "Vauxhall",
       "candidate_engine_variants": 390,
-      "uk_sourced_vehicle_variants": 17,
+      "uk_sourced_vehicle_variants": 19,
       "source_listed_ecu_references": 19,
       "priority_model": "Vivaro",
       "priority_type": "van",
