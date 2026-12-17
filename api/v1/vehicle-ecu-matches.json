@@ -6623,6 +6623,111 @@
         }
       ],
       "market_scope": "UK tuning catalogue application; confirm exact VIN, engine and ECU software."
+    },
+    {
+      "id": "uk-ford-ranger-2019-23-20ecoblue-170-sid212-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Ranger",
+        "generation": "Ranger Mk3 facelift",
+        "year_from": 2019,
+        "year_to": 2023,
+        "engine_code": null,
+        "engine_label": "2.0 EcoBlue (170 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Continental",
+        "family": "SID",
+        "variant": "SID212",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning UK identifies Ranger 2019–2023 2.0 EcoBlue 170 hp with Continental SID212.",
+      "sources": [
+        {
+          "title": "Celtic Tuning UK — Ranger 2.0 EcoBlue 170",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/ford/ranger-2016-2023/diesel/2-0-tdci-ecoblue-170-bhp-2019-2023-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK Ranger 2019–2023 2.0 EcoBlue 170 hp, 1995 cc, Continental SID212."
+    },
+    {
+      "id": "uk-ford-ranger-2019-23-20ecoblue-213-dcu17pc43-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Ranger",
+        "generation": "Ranger Mk3 facelift",
+        "year_from": 2019,
+        "year_to": 2023,
+        "engine_code": null,
+        "engine_label": "2.0 EcoBlue (213 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "DCU",
+        "variant": "DCU17PC43",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Canton-Tech directory lists Ranger 2019 2.0 EcoBlue 213 hp with Bosch DCU17PC43. Verify vehicle-specific calibration and market fitment.",
+      "sources": [
+        {
+          "title": "Canton-Tech Ford Ranger ECU directory",
+          "url": "https://canton-tech.org/server/fileservice/annuaire/ford/ranger/?lang=en",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "Directory lists 2019 Ford Ranger 2.0 EcoBlue 213 hp with Bosch DCU17PC43; exact UK build/ECU must be checked."
+    },
+    {
+      "id": "uk-vw-polo-aw-2018-21-16tdi-93-dcm62-ecu",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Polo",
+        "generation": "Polo AW",
+        "year_from": 2018,
+        "year_to": 2021,
+        "engine_code": null,
+        "engine_label": "1.6 TDI (93 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Delphi",
+        "family": "DCM",
+        "variant": "DCM6.2",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning UK lists Polo AW 1.6 TDI 93 hp with Delphi DCM6.2.",
+      "sources": [
+        {
+          "title": "Celtic Tuning UK — Polo AW 1.6 TDI 93",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/volkswagen/polo-aw-2018/diesel/1-6-tdi-93-bhp-2018-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK tuning catalogue lists Polo AW 1.6 TDI 93 hp, 1598 cc and Delphi DCM6.2."
     }
   ]
 }
