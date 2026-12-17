@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-17T20:10:00+00:00",
+  "generated_at": "2026-12-17T20:20:00+00:00",
   "data_status": "curated_source_listed_fitments",
-  "count": 102,
+  "count": 106,
   "note": "Source-listed applications are not interchangeable-part guarantees. Confirm VIN, ECU label, OEM part number, Bosch number, HW and SW identifiers before programming, cloning or replacing an ECU. Engine code is required only where the source establishes it; null means the cited source did not specify one.",
   "match_status_values": [
     "verified",
@@ -3781,6 +3781,188 @@
         }
       ],
       "market_scope": "Vauxhall manual lists D20DTR/F20DTR 2.0 Turbo at 130 kW; Dyno Files lists Vivaro 2.0d 177 hp with Delphi DCM7.1A. Confirm exact engine identifier, ECU label and software."
+    },
+    {
+      "id": "uk-volkswagen-transporter-t6-2015-20-tdi-150-cxfa-dcm62v-ecu",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Transporter",
+        "generation": "Transporter T6 (2015)",
+        "year_from": 2015,
+        "year_to": 2019,
+        "engine_code": "CXFA",
+        "engine_label": "2.0L TDI (150 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Delphi",
+        "family": "DCM",
+        "variant": "DCM6.2V",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "BRPROG lists the Transporter T6 2.0 TDI 150 hp CXFA with Delphi DCM6.2V; UK parts reference lists CXFA among T6 150 hp engine codes. Confirm exact ECU label and calibration.",
+      "sources": [
+        {
+          "title": "BRPROG — Volkswagen Transporter ECU applications",
+          "url": "https://portal.brprog.fr/vehicles/volkswagen/transporter?lang=en",
+          "source_type": "ECU_application_catalogue",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "VanPartPicker UK — VW Transporter engine codes",
+          "url": "https://vanpartpicker.co.uk/servicing",
+          "source_type": "UK_parts_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK vehicle candidate; ECU source-listed only. Confirm VIN, engine code, complete ECU label, HW and SW before programming."
+    },
+    {
+      "id": "uk-volkswagen-transporter-t61-2019-20-tdi-110-dnab-md1cs104-ecu",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Transporter",
+        "generation": "Transporter T6.1 (2019)",
+        "year_from": 2019,
+        "year_to": 2023,
+        "engine_code": "DNAB",
+        "engine_label": "2.0L TDI (110 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MD1",
+        "variant": "MD1CS104",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "UK parts reference lists the T6.1 engine code and output. Shiftech identifies MD1CS104 for T6.1 Transporter 2.0 TDI applications, while ECUFILES lists MD1CS104 and DCM6.2 alternatives across some T6 facelift variants. This record is a source-listed candidate, not a universal fitment; inspect ECU label and software.",
+      "sources": [
+        {
+          "title": "ECUFILES — Volkswagen Transporter engine and ECU applications",
+          "url": "https://ecufiles.com/chip-tuning/solutions/start-stop-system-off/volkswagen/transporter/",
+          "source_type": "vehicle_ECU_catalogue",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "VanPartPicker UK — VW Transporter engine codes",
+          "url": "https://vanpartpicker.co.uk/servicing",
+          "source_type": "UK_parts_reference",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "Shiftech — Bosch MD1CS104 on Volkswagen Transporter T6.1",
+          "url": "https://www.shiftech.eu/en/news/bosch-md1cs004-md1cs104-calculator-almost-all-vag-20-tdi-diesel-engines-can-finally-be-remapped",
+          "source_type": "vehicle_specific_tuning_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK vehicle candidate; ECU source-listed only. Confirm VIN, engine code, complete ECU label, HW and SW before programming."
+    },
+    {
+      "id": "uk-volkswagen-transporter-t61-2019-20-tdi-150-dnaa-md1cs104-ecu",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Transporter",
+        "generation": "Transporter T6.1 (2019)",
+        "year_from": 2019,
+        "year_to": 2023,
+        "engine_code": "DNAA",
+        "engine_label": "2.0L TDI (150 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MD1",
+        "variant": "MD1CS104",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "UK parts reference lists the T6.1 engine code and output. Shiftech identifies MD1CS104 for T6.1 Transporter 2.0 TDI applications, while ECUFILES lists MD1CS104 and DCM6.2 alternatives across some T6 facelift variants. This record is a source-listed candidate, not a universal fitment; inspect ECU label and software.",
+      "sources": [
+        {
+          "title": "ECUFILES — Volkswagen Transporter engine and ECU applications",
+          "url": "https://ecufiles.com/chip-tuning/solutions/start-stop-system-off/volkswagen/transporter/",
+          "source_type": "vehicle_ECU_catalogue",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "VanPartPicker UK — VW Transporter engine codes",
+          "url": "https://vanpartpicker.co.uk/servicing",
+          "source_type": "UK_parts_reference",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "Shiftech — Bosch MD1CS104 on Volkswagen Transporter T6.1",
+          "url": "https://www.shiftech.eu/en/news/bosch-md1cs004-md1cs104-calculator-almost-all-vag-20-tdi-diesel-engines-can-finally-be-remapped",
+          "source_type": "vehicle_specific_tuning_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK vehicle candidate; ECU source-listed only. Confirm VIN, engine code, complete ECU label, HW and SW before programming."
+    },
+    {
+      "id": "uk-volkswagen-transporter-t61-2019-20-bitdi-204-dmza-md1cs104-ecu",
+      "vehicle": {
+        "make_id": "volkswagen",
+        "make": "Volkswagen",
+        "model": "Transporter",
+        "generation": "Transporter T6.1 (2019)",
+        "year_from": 2019,
+        "year_to": 2023,
+        "engine_code": "DMZA",
+        "engine_label": "2.0 BiTDI (204 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "MD1",
+        "variant": "MD1CS104",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "UK parts reference lists the T6.1 engine code and output. Shiftech identifies MD1CS104 for T6.1 Transporter 2.0 TDI applications, while ECUFILES lists MD1CS104 and DCM6.2 alternatives across some T6 facelift variants. This record is a source-listed candidate, not a universal fitment; inspect ECU label and software.",
+      "sources": [
+        {
+          "title": "ECUFILES — Volkswagen Transporter engine and ECU applications",
+          "url": "https://ecufiles.com/chip-tuning/solutions/start-stop-system-off/volkswagen/transporter/",
+          "source_type": "vehicle_ECU_catalogue",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "VanPartPicker UK — VW Transporter engine codes",
+          "url": "https://vanpartpicker.co.uk/servicing",
+          "source_type": "UK_parts_reference",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "Shiftech — Bosch MD1CS104 on Volkswagen Transporter T6.1",
+          "url": "https://www.shiftech.eu/en/news/bosch-md1cs004-md1cs104-calculator-almost-all-vag-20-tdi-diesel-engines-can-finally-be-remapped",
+          "source_type": "vehicle_specific_tuning_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK vehicle candidate; ECU source-listed only. Confirm VIN, engine code, complete ECU label, HW and SW before programming."
     }
   ]
 }
