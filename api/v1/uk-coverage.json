@@ -10,10 +10,10 @@
     "uk_market_makes": 63
   },
   "uk_supplement": {
-    "vehicle_variants": 201,
-    "ecu_match_references": 253,
+    "vehicle_variants": 202,
+    "ecu_match_references": 254,
     "makes_with_source_candidates": 54,
-    "tuning_records": 6
+    "tuning_records": 10
   },
   "coverage_policy": "This is a progress and transparency report, not a UK homologation register. Candidate catalogue counts are not UK sales/fitment counts. Source-listed records require VIN and ECU-label confirmation.",
   "data": [
@@ -85,7 +85,7 @@
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
       "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
-      "source_listed_tuning_records": 0
+      "source_listed_tuning_records": 1
     },
     {
       "make_id": "byd",
@@ -141,7 +141,7 @@
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
       "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
-      "source_listed_tuning_records": 0
+      "source_listed_tuning_records": 1
     },
     {
       "make_id": "ds",
@@ -175,15 +175,15 @@
       "make_id": "ford",
       "make": "Ford",
       "candidate_engine_variants": 1626,
-      "uk_sourced_vehicle_variants": 34,
-      "source_listed_ecu_references": 36,
+      "uk_sourced_vehicle_variants": 35,
+      "source_listed_ecu_references": 37,
       "priority_model": "Ranger",
       "priority_type": "van",
       "priority_rank": 7,
       "priority_validation_status": "evidence-found-needs-UK-confirmation",
       "coverage_status": "uk-source-candidates-added",
       "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
-      "source_listed_tuning_records": 0
+      "source_listed_tuning_records": 1
     },
     {
       "make_id": "genesis",
@@ -337,7 +337,7 @@
       "priority_validation_status": null,
       "coverage_status": "uk-source-candidates-added",
       "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software.",
-      "source_listed_tuning_records": 0
+      "source_listed_tuning_records": 1
     },
     {
       "make_id": "lexus",
