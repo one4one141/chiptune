@@ -9132,6 +9132,41 @@
         }
       ],
       "market_scope": "UK listings identify Rover 75 2.0 CDTi 129/131 bhp, 1951 cc and Bosch DDE4.0."
+    },
+    {
+      "id": "uk-ford-transit-custom-2019-23-20ecoblue-170-sid212-ecu",
+      "vehicle": {
+        "make_id": "ford",
+        "make": "Ford",
+        "model": "Transit Custom",
+        "generation": "Transit Custom V362",
+        "year_from": 2019,
+        "year_to": 2023,
+        "engine_code": "YNFS",
+        "engine_label": "2.0 EcoBlue (170 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Continental",
+        "family": "SID",
+        "variant": "SID212",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning UK lists Transit Custom 2019–2023 2.0 TDCi EcoBlue 170 bhp, 1995 cc and Continental SID212.",
+      "sources": [
+        {
+          "title": "Celtic Tuning UK — Transit Custom 2.0 EcoBlue 170",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/ford/transit-custom-2019-2023/diesel/2-0-tdci-eu6-170-bhp-2019-2023-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_application_listing",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "Celtic Tuning UK lists Transit Custom 2019–2023 2.0 TDCi EcoBlue 170 bhp, 1995 cc and Continental SID212."
     }
   ]
 }
