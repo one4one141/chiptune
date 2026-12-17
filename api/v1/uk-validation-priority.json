@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "title": "UK vehicle validation priority list",
+  "market": "United Kingdom",
+  "purpose": "Prioritise future UK-market engine and ECU validation work using the SMMT 2025 registered-vehicle parc. This is a research queue only, not a compatibility or fitment dataset.",
+  "vehicle_types": {
+    "car": {
+      "source_year": 2025,
+      "source_title": "SMMT Motorparc — UK registered vehicles in use by car model",
+      "source_url": "https://www.smmt.co.uk/vehicle-data/motorparc-vehicles-in-use-uk/",
+      "models": [
+        {
+          "rank": 1,
+          "make": "Ford",
+          "model": "Fiesta",
+          "registered_vehicles_2025": 1368335,
+          "validation_status": "not-started"
+        },
+        {
+          "rank": 2,
+          "make": "Vauxhall",
+          "model": "Corsa",
+          "registered_vehicles_2025": 992919,
+          "validation_status": "not-started"
+        },
+        {
+          "rank": 3,
+          "make": "Volkswagen",
+          "model": "Golf",
+          "registered_vehicles_2025": 981882,
+          "validation_status": "not-started"
+        },
+        {
+          "rank": 4,
+          "make": "Ford",
+          "model": "Focus",
+          "registered_vehicles_2025": 948212,
+          "validation_status": "not-started"
+        },
+        {
+          "rank": 5,
+          "make": "Nissan",
+          "model": "Qashqai",
+          "registered_vehicles_2025": 725575,
+          "validation_status": "not-started"
+        },
+        {
+          "rank": 6,
+          "make": "Volkswagen",
+          "model": "Polo",
+          "registered_vehicles_2025": 716513,
+          "validation_status": "not-started"
+        },
+        {
+          "rank": 7,
+          "make": "MINI",
+          "model": "MINI",
+          "registered_vehicles_2025": 657110,
+          "validation_status": "not-started"
+        },
+        {
+          "rank": 8,
+          "make": "Vauxhall",
+          "model": "Astra",
+          "registered_vehicles_2025": 608488,
+          "validation_status": "not-started"
+        },
+        {
+          "rank": 9,
+          "make": "Toyota",
+          "model": "Yaris",
+          "registered_vehicles_2025": 535551,
+          "validation_status": "not-started"
+        },
+        {
+          "rank": 10,
+          "make": "Audi",
+          "model": "A3",
+          "registered_vehicles_2025": 527930,
+          "validation_status": "not-started"
+        }
+      ]
+    },
+    "van": {
+      "source_year": 2025,
+      "source_title": "SMMT Motorparc — UK registered vehicles in use by LCV model",
+      "source_url": "https://www.smmt.co.uk/vehicle-data/motorparc-vehicles-in-use-uk/",
+      "models": [
+        {
+          "rank": 1,
+          "make": "Ford",
+          "model": "Transit Custom",
+          "registered_vehicles_2025": 554581,
+          "validation_status": "not-started"
+        },
+        {
+          "rank": 2,
+          "make": "Ford",
+          "model": "Transit",
+          "registered_vehicles_2025": 495971,
+          "validation_status": "not-started"
+        },
+        {
+          "rank": 3,
+          "make": "Volkswagen",
+          "model": "Transporter",
+          "registered_vehicles_2025": 379185,
+          "validation_status": "not-started"
+        },
+        {
+          "rank": 4,
+          "make": "Vauxhall",
+          "model": "Vivaro",
+          "registered_vehicles_2025": 280298,
+          "validation_status": "not-started"
+        },
+        {
+          "rank": 5,
+          "make": "Mercedes-Benz",
+          "model": "Sprinter",
+          "registered_vehicles_2025": 258596,
+          "validation_status": "not-started"
+        },
+        {
+          "rank": 6,
+          "make": "Ford",
+          "model": "Transit Connect",
+          "registered_vehicles_2025": 187745,
+          "validation_status": "not-started"
+        },
+        {
+          "rank": 7,
+          "make": "Ford",
+          "model": "Ranger",
+          "registered_vehicles_2025": 183357,
+          "validation_status": "not-started"
+        },
+        {
+          "rank": 8,
+          "make": "Citroën",
+          "model": "Berlingo",
+          "registered_vehicles_2025": 176582,
+          "validation_status": "not-started"
+        },
+        {
+          "rank": 9,
+          "make": "Renault",
+          "model": "Trafic",
+          "registered_vehicles_2025": 165658,
+          "validation_status": "not-started"
+        },
+        {
+          "rank": 10,
+          "make": "Peugeot",
+          "model": "Partner",
+          "registered_vehicles_2025": 165329,
+          "validation_status": "not-started"
+        }
+      ]
+    }
+  },
+  "record_policy": "Registered-vehicle totals indicate UK market importance only. They do not prove that an upstream engine variant or ECU reference applies to a UK vehicle. Every fitment still requires exact UK evidence, preferably VIN/application data and ECU hardware/software identification.",
+  "attribution": "Society of Motor Manufacturers and Traders (SMMT), Motorparc registered vehicles in use, 2025 data."
+}
