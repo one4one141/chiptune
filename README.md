@@ -1,6 +1,6 @@
-# Chiptune Vehicle Database
+# Sharp Motorsport
 
-An independent vehicle and tuning reference database for **cars and vans**, with a GitHub-hosted searchable frontend and JSON API.
+A modern vehicle, engine, ECU and tuning reference database for **Sharp Motorsport**, focused on cars and vans. Includes a searchable frontend and versioned JSON API.
 
 ## Scope
 - Cars and vans only (exclude motorcycles, trucks, buses and agricultural vehicles)
@@ -27,4 +27,4 @@ A browser or tuning website can fetch these files and filter/search client-side.
 Each imported record must retain source and license metadata. Review source licenses before redistributing data. See `data/SOURCES.md` and `data/ATTRIBUTION.md`.
 
 ## Project status
-Initial structure created. Next: import and filter openly licensed vehicle/engine datasets, normalize records, validate duplicates, then build the search interface and API exports.
+Initial catalogue structure and search frontend are in place. The frontend is branded Sharp Motorsport; next: complete the verified vehicle/engine import, validate records and expand ECU identification and sourced tuning data.
