@@ -14,7 +14,22 @@
           "make": "Ford",
           "model": "Fiesta",
           "registered_vehicles_2025": 1368335,
-          "validation_status": "not-started"
+          "validation_status": "evidence-found-needs-UK-confirmation",
+          "research_note": "Two candidate Fiesta 1.4 TDCi applications now have source-listed Bosch EDC17C10 references for 2005–2008 (68 hp) and 2008–2012 (70 hp). Alternative ECU families are listed for related applications; VIN and ECU label verification remains essential.",
+          "sources": [
+            {
+              "title": "ECUFILES — Ford Fiesta ECU applications",
+              "url": "https://ecufiles.com/chip-tuning/solutions/stage-1/ford/fiesta/"
+            },
+            {
+              "title": "Dyno-ChiptuningFiles — Original ECU files database",
+              "url": "https://www.dyno-chiptuningfiles.com/original-ecu-files-database/?producer=Ford"
+            },
+            {
+              "title": "ATFlash — Ford ECU & TCU tuning files",
+              "url": "https://www.atflash.co.uk/ford-tuning-files"
+            }
+          ]
         },
         {
           "rank": 2,
