@@ -4593,6 +4593,286 @@
         }
       ],
       "market_scope": "ECUFILES lists this specific Transit IV facelift 2 2019–2022 2.0 EcoBlue 185 hp application with Siemens/Continental SID212. Confirm the full ECU label and calibration."
+    },
+    {
+      "id": "uk-nissan-qashqai-j10-2007-15-dci-110-k9k-ecu",
+      "vehicle": {
+        "make_id": "nissan",
+        "make": "Nissan",
+        "model": "Qashqai",
+        "generation": "Qashqai J10",
+        "year_from": 2007,
+        "year_to": 2013,
+        "engine_code": "K9K",
+        "engine_label": "1.5 dCi (110 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Siemens",
+        "family": "SID",
+        "variant": "SID301",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "EcoPower Remaps lists the J10 Qashqai 1.5 dCi 110 hp K9K with Siemens SID301. Confirm exact ECU label, hardware and software against VIN.",
+      "sources": [
+        {
+          "title": "EcoPower Remaps — Qashqai 1.5 dCi 110 K9K",
+          "url": "https://www.ecopower-remaps.co.uk/product/467/nissan-qashqai-ecu-chip-tuning",
+          "source_type": "UK_vehicle_specific_tuning_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK remapping listing identifies J10 1.5 dCi 110 hp K9K with Siemens SID301."
+    },
+    {
+      "id": "uk-nissan-qashqai-j10-2007-20-dci-131-m9r-ecu",
+      "vehicle": {
+        "make_id": "nissan",
+        "make": "Nissan",
+        "model": "Qashqai",
+        "generation": "Qashqai J10",
+        "year_from": 2007,
+        "year_to": 2010,
+        "engine_code": "M9R",
+        "engine_label": "2.0 dCi (131 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16",
+        "variant": "EDC16CP33",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "EcoPower Remaps lists the J10 Qashqai 2.0 dCi 131 hp M9R with Bosch EDC16CP33. Confirm exact ECU label, hardware and software against VIN.",
+      "sources": [
+        {
+          "title": "EcoPower Remaps — Qashqai 2.0 dCi 131 M9R",
+          "url": "https://www.ecopower-remaps.co.uk/product/467/nissan-qashqai-ecu-chip-tuning",
+          "source_type": "UK_vehicle_specific_tuning_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK remapping listing identifies J10 2.0 dCi 131 hp M9R with Bosch EDC16CP33."
+    },
+    {
+      "id": "uk-nissan-qashqai-j10-2011-16-dci-128-r9m-ecu",
+      "vehicle": {
+        "make_id": "nissan",
+        "make": "Nissan",
+        "model": "Qashqai",
+        "generation": "Qashqai J10 facelift",
+        "year_from": 2011,
+        "year_to": 2013,
+        "engine_code": "R9M",
+        "engine_label": "1.6 dCi (128 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C42",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "E-Maps lists Qashqai 1.6 dCi 128 hp with Bosch EDC17C42. The source labels J10 2007–2013; vehicle code and exact production year need VIN confirmation.",
+      "sources": [
+        {
+          "title": "E-Maps — Qashqai 1.6 dCi 128 R9M",
+          "url": "https://www.e-maps.co.uk/nissan-listings/",
+          "source_type": "UK_vehicle_specific_tuning_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK tuning listing identifies Qashqai 1.6 dCi 128 hp and Bosch EDC17C42; model-year and engine-code association requires VIN confirmation."
+    },
+    {
+      "id": "uk-nissan-qashqai-j11-2014-15-dci-108-k9k-ecu",
+      "vehicle": {
+        "make_id": "nissan",
+        "make": "Nissan",
+        "model": "Qashqai",
+        "generation": "Qashqai J11",
+        "year_from": 2014,
+        "year_to": 2018,
+        "engine_code": "K9K",
+        "engine_label": "1.5 dCi (108 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Siemens",
+        "family": "SID",
+        "variant": "SID305",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "E-Maps lists Qashqai J11 1.5 dCi 108 hp with Siemens SID305. Confirm exact ECU label and software version.",
+      "sources": [
+        {
+          "title": "E-Maps — Qashqai 1.5 dCi 108 K9K",
+          "url": "https://www.e-maps.co.uk/nissan-listings/",
+          "source_type": "UK_vehicle_specific_tuning_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK tuning listing identifies J11 1.5 dCi 108 hp and Siemens SID305."
+    },
+    {
+      "id": "uk-nissan-qashqai-j11-2014-16-dci-128-r9m-ecu",
+      "vehicle": {
+        "make_id": "nissan",
+        "make": "Nissan",
+        "model": "Qashqai",
+        "generation": "Qashqai J11",
+        "year_from": 2014,
+        "year_to": 2018,
+        "engine_code": "R9M",
+        "engine_label": "1.6 dCi (128 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC17",
+        "variant": "EDC17C42",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Celtic Tuning lists Qashqai J11 1.6 dCi 128 hp, 1598 cc, Bosch EDC17C42. Confirm full ECU label and software.",
+      "sources": [
+        {
+          "title": "Celtic Tuning — Qashqai J11 1.6 dCi 128",
+          "url": "https://www.celtictuning.co.uk/services/performance-stats/nissan/qashqai-j11-2014/diesel/1-6-dci-128-bhp-2014-ECU-remap-chiptuning/stage-1",
+          "source_type": "UK_vehicle_specific_tuning_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK vehicle-specific listing identifies 1.6 dCi 128 hp, 1598 cc and Bosch EDC17C42."
+    },
+    {
+      "id": "uk-vauxhall-corsa-e-2015-14-turbo-100-a14nel-ecu",
+      "vehicle": {
+        "make_id": "vauxhall",
+        "make": "Vauxhall",
+        "model": "Corsa",
+        "generation": "Corsa E",
+        "year_from": 2015,
+        "year_to": 2019,
+        "engine_code": "A14NEL",
+        "engine_label": "1.4 Turbo (100 HP)",
+        "fuel_type": "Petrol"
+      },
+      "ecu": {
+        "manufacturer": "AC Delco",
+        "family": "E78",
+        "variant": "E78",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "EcoPower Remaps lists Corsa E 1.4 Turbo 100 hp A14NEL with AC Delco E78. Confirm ECU identifiers before selecting a calibration.",
+      "sources": [
+        {
+          "title": "EcoPower Remaps — Corsa E 1.4 Turbo A14NEL",
+          "url": "https://www.ecopower-remaps.co.uk/product/643/vauxhall-corsa-ecu-chip-tuning",
+          "source_type": "UK_vehicle_specific_tuning_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK application listing identifies Corsa E 1.4 Turbo 100 hp A14NEL with AC Delco E78."
+    },
+    {
+      "id": "uk-vauxhall-corsa-e-2015-14-turbo-150-b14neh-ecu",
+      "vehicle": {
+        "make_id": "vauxhall",
+        "make": "Vauxhall",
+        "model": "Corsa",
+        "generation": "Corsa E",
+        "year_from": 2015,
+        "year_to": 2019,
+        "engine_code": "B14NEH",
+        "engine_label": "1.4 Turbo (150 HP)",
+        "fuel_type": "Petrol"
+      },
+      "ecu": {
+        "manufacturer": "AC Delco",
+        "family": "E78",
+        "variant": "E78",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "EcoPower Remaps lists Corsa E 1.4 Turbo 150 hp B14NEH with AC Delco E78. Confirm ECU identifiers before selecting a calibration.",
+      "sources": [
+        {
+          "title": "EcoPower Remaps — Corsa E 1.4 Turbo B14NEH",
+          "url": "https://www.ecopower-remaps.co.uk/product/643/vauxhall-corsa-ecu-chip-tuning",
+          "source_type": "UK_vehicle_specific_tuning_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK application listing identifies Corsa E 1.4 Turbo 150 hp B14NEH with AC Delco E78."
+    },
+    {
+      "id": "uk-vauxhall-corsa-e-2015-16-turbo-207-b16ler-ecu",
+      "vehicle": {
+        "make_id": "vauxhall",
+        "make": "Vauxhall",
+        "model": "Corsa",
+        "generation": "Corsa E VXR",
+        "year_from": 2015,
+        "year_to": 2019,
+        "engine_code": "B16LER",
+        "engine_label": "1.6 Turbo (207 HP)",
+        "fuel_type": "Petrol"
+      },
+      "ecu": {
+        "manufacturer": "AC Delco",
+        "family": "E83",
+        "variant": "E83",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "EcoPower Remaps lists Corsa E 1.6 Turbo 207 hp B16LER with AC Delco E83. Confirm ECU identifiers before selecting a calibration.",
+      "sources": [
+        {
+          "title": "EcoPower Remaps — Corsa E 1.6 Turbo B16LER",
+          "url": "https://www.ecopower-remaps.co.uk/product/643/vauxhall-corsa-ecu-chip-tuning",
+          "source_type": "UK_vehicle_specific_tuning_reference",
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "market_scope": "UK application listing identifies Corsa E 1.6 Turbo 207 hp B16LER with AC Delco E83."
     }
   ]
 }
