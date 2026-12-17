@@ -150,7 +150,26 @@
           "make": "Volkswagen",
           "model": "Transporter",
           "registered_vehicles_2025": 379185,
-          "validation_status": "not-started"
+          "validation_status": "evidence-found-needs-UK-confirmation",
+          "research_note": "Added four UK-focused Transporter candidates: T6 2.0 TDI 150 hp CXFA / Delphi DCM6.2V; T6.1 2.0 TDI 110 hp DNAB, 150 hp DNAA and 2.0 BiTDI 204 hp DMZA / Bosch MD1CS104. T6.1 source lists show some ECU alternatives; exact fitment must be confirmed from the vehicle label and VIN.",
+          "sources": [
+            {
+              "title": "BRPROG — Volkswagen Transporter ECU applications",
+              "url": "https://portal.brprog.fr/vehicles/volkswagen/transporter?lang=en"
+            },
+            {
+              "title": "ECUFILES — Volkswagen Transporter engine and ECU applications",
+              "url": "https://ecufiles.com/chip-tuning/solutions/start-stop-system-off/volkswagen/transporter/"
+            },
+            {
+              "title": "VanPartPicker UK — VW Transporter engine codes",
+              "url": "https://vanpartpicker.co.uk/servicing"
+            },
+            {
+              "title": "Shiftech — Bosch MD1CS104 on Volkswagen Transporter T6.1",
+              "url": "https://www.shiftech.eu/en/news/bosch-md1cs004-md1cs104-calculator-almost-all-vag-20-tdi-diesel-engines-can-finally-be-remapped"
+            }
+          ]
         },
         {
           "rank": 4,
