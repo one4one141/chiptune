@@ -493,7 +493,7 @@
       "priority_model": "Trafic",
       "priority_type": "van",
       "priority_rank": 9,
-      "priority_validation_status": "not-started",
+      "priority_validation_status": "evidence-found-needs-UK-confirmation",
       "coverage_status": "uk-source-candidates-added",
       "fitment_note": "International candidate rows are not confirmed UK applications. Verify model, generation, engine, VIN, ECU label, hardware and software."
     },
