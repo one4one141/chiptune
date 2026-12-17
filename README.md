@@ -19,7 +19,7 @@ GitHub Pages can serve a versioned static JSON API without a server:
 - `/api/v1/vehicles.json`
 - `/api/v1/engines-index.json` — compact make index and record counts
 - `/api/v1/engines/{make-id}.json` — complete engine records for one make (loaded on demand)
-- `/api/v1/ecus.json`
+- `/api/v1/ecus.json` — curated ECU family references; exact vehicle compatibility is not yet mapped
 - `/api/v1/tuning.json`
 
 A browser or tuning website can fetch these files and filter/search client-side. A future hosted API can add authentication, private file access, rate limits and live queries.
