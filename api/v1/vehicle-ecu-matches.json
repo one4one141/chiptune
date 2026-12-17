@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "generated_at": "2026-12-17T19:20:00+00:00",
   "data_status": "curated_source_listed_fitments",
-  "count": 80,
+  "count": 82,
   "note": "Source-listed applications are not interchangeable-part guarantees. Confirm VIN, ECU label, OEM part number, Bosch number, HW and SW identifiers before programming, cloning or replacing an ECU. Engine code is required only where the source establishes it; null means the cited source did not specify one.",
   "match_status_values": [
     "verified",
@@ -2820,6 +2820,80 @@
           "title": "Alientech Powergate3+ Vehicle List 1.90 — Volkswagen Passat B6",
           "url": "https://www.alientech-tools.com/docs/powergate3_list.pdf#page=670",
           "source_type": "other",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "audi-a4-b7-20tdi-140-bre-edc16u31",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A4",
+        "generation": "A4 (2004)",
+        "year_from": 2004,
+        "year_to": 2007,
+        "engine_code": "BRE",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U31",
+        "variant": "EDC16U31",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "Alientech's vehicle compatibility list identifies the 2006 Audi A4 B7 2.0 TDI BRE at 140 HP with Bosch EDC16U31. The vehicle catalogue contains a matching 2.0L TDI 140 HP manual entry for the A4 (2004) generation range. Confirm the ECU label and software before relying on this application.",
+      "sources": [
+        {
+          "title": "Alientech Powergate3+ vehicle list — Audi A4 B7 (8E), page 50",
+          "url": "https://www.alientech-tools.com/docs/powergate3_list.pdf#page=50",
+          "source_type": "tuning_tool_compatibility_list",
+          "accessed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "audi-a4-b7-20tdi-140-bpw-edc16u31",
+      "vehicle": {
+        "make_id": "audi",
+        "make": "Audi",
+        "model": "A4",
+        "generation": "A4 (2004)",
+        "year_from": 2004,
+        "year_to": 2007,
+        "engine_code": "BPW",
+        "engine_label": "2.0L TDI 6MT FWD (140 HP)",
+        "fuel_type": "Diesel"
+      },
+      "ecu": {
+        "manufacturer": "Bosch",
+        "family": "EDC16U31",
+        "variant": "EDC16U31",
+        "oem_part_number": null,
+        "manufacturer_part_number": null,
+        "hardware_number": null,
+        "software_number": null
+      },
+      "match_status": "source-listed",
+      "confidence": "medium",
+      "evidence_summary": "A vehicle compatibility listing identifies the Audi A4 B7 2.0 TDI BPW at 140 HP with Bosch EDC16U31. The catalogue has a matching 2.0L TDI 140 HP manual entry. This is a tool-support listing, not confirmation of the exact ECU fitted to an individual vehicle; verify the ECU label and software.",
+      "sources": [
+        {
+          "title": "Flex ECU vehicle compatibility list — Audi A4 B7 (8E)",
+          "url": "https://www.scribd.com/document/453519054/Vehicle-List-Software-Flex-ECU-OBD-Bench-ver-4-3-0-0-1",
+          "source_type": "tuning_tool_compatibility_list",
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "title": "Rapid Racing — Audi A4 ECU support list",
+          "url": "https://www.rapidracing.pro/supported-tunes/audi/a4",
+          "source_type": "tuning_tool_compatibility_list",
           "accessed_at": "2026-12-17"
         }
       ]
