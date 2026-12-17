@@ -1439,7 +1439,7 @@
         "status": "not-yet-sourced"
       },
       "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
-      "market_scope": "UK remapping listing identifies J10 1.5 dCi 110 hp K9K with Siemens SID301.",
+      "market_scope": "UK remapping listings identify J10 1.5 dCi 110 hp K9K. ECU evidence conflicts: EcoPower lists SID301 while Celtic Tuning lists SID305; confirm ECU label before identification.",
       "provenance": {
         "source_name": "EcoPower Remaps — Nissan Qashqai diesel applications",
         "source_url": "https://www.ecopower-remaps.co.uk/product/467/nissan-qashqai-ecu-chip-tuning",
@@ -2083,7 +2083,7 @@
         "status": "not-yet-sourced"
       },
       "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
-      "market_scope": "UK vehicle-specific listing identifies Golf Mk7 2.0 TDI 150 hp, 1968 cc, Bosch EDC17C64.",
+      "market_scope": "Celtic Tuning UK lists Golf Mk7 2.0 TDI 150 hp, 1968 cc, Bosch EDC17C64; confirm exact vehicle ECU label.",
       "provenance": {
         "source_name": "Celtic Tuning — Golf Mk7 2.0 TDI 150",
         "source_url": "https://www.celtictuning.co.uk/services/performance-stats/volkswagen/golf-mk7-5g-2013-2020/diesel/2-0-tdi-150-bhp-2013-ECU-remap-chiptuning/stage-1",
@@ -2192,7 +2192,7 @@
       "model": "A3",
       "generation": "A3 8V",
       "year_from": 2012,
-      "year_to": 2016,
+      "year_to": 2019,
       "body_type": "Passenger car",
       "engine_code": null,
       "engine_label": "2.0 TDI (150 HP)",
@@ -2221,7 +2221,7 @@
         "status": "not-yet-sourced"
       },
       "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
-      "market_scope": "ECUFILES lists A3 8V 2.0 TDI 150 hp with EDC17C46 / EDC17C64 / EDC17C74 / MD1 alternatives.",
+      "market_scope": "Celtic Tuning UK lists A3 8V 2.0 TDI 150 hp, 1968 cc, Bosch EDC17C64; confirm exact vehicle ECU label and model year.",
       "provenance": {
         "source_name": "ECUFILES — Bosch EDC17C64 supported vehicles",
         "source_url": "https://ecufiles.com/chip-tuning/ecu/bosch-edc17c64/",
@@ -2744,7 +2744,7 @@
       "model": "Ranger",
       "generation": "Ranger Mk IV",
       "year_from": 2019,
-      "year_to": 2022,
+      "year_to": 2023,
       "body_type": "Light commercial van",
       "engine_code": null,
       "engine_label": "2.0 EcoBlue (170 HP)",
@@ -2773,7 +2773,7 @@
         "status": "not-yet-sourced"
       },
       "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
-      "market_scope": "Reference lists Ranger 2019 2.0 EcoBlue 170 hp with Continental SID212.",
+      "market_scope": "UK Ranger 2019–2023 2.0 EcoBlue 170 hp, Continental SID212; verify VIN and ECU label.",
       "provenance": {
         "source_name": "Canton-Tech Ford ECU applications",
         "source_url": "https://www.presse-media.net/2026/12/02/fileservice-automatique-canton-tech/",
@@ -2790,7 +2790,7 @@
       "model": "Ranger",
       "generation": "Ranger Mk IV",
       "year_from": 2019,
-      "year_to": 2022,
+      "year_to": 2023,
       "body_type": "Light commercial van",
       "engine_code": null,
       "engine_label": "2.0 EcoBlue (213 HP)",
@@ -2819,7 +2819,7 @@
         "status": "not-yet-sourced"
       },
       "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
-      "market_scope": "Reference lists Ranger 2019 2.0 EcoBlue 213 hp with Bosch DCU17PC43.",
+      "market_scope": "Ford Ranger 2019–2023 2.0 EcoBlue 213 hp Bosch DCU17PC43 candidate; verify UK build, VIN and ECU label.",
       "provenance": {
         "source_name": "Canton-Tech Ford ECU applications",
         "source_url": "https://www.presse-media.net/2026/12/02/fileservice-automatique-canton-tech/",
@@ -4163,52 +4163,6 @@
       }
     },
     {
-      "id": "uk-vw-golf-mk7-2013-19-20tdi-150-edc17c64",
-      "kind": "car",
-      "make_id": "volkswagen",
-      "make": "Volkswagen",
-      "model": "Golf",
-      "generation": "Golf VII (5G)",
-      "year_from": 2013,
-      "year_to": 2019,
-      "body_type": "Passenger car",
-      "engine_code": null,
-      "engine_label": "2.0 TDI (150 HP)",
-      "fuel_type": "Diesel",
-      "displacement_cc": 1968,
-      "cylinders": null,
-      "power_hp": 150,
-      "torque_nm": null,
-      "transmission": null,
-      "drivetrain": null,
-      "stock_specs": {
-        "zero_to_100_s": null,
-        "top_speed_kmh": null,
-        "fuel_economy_combined_l100": null,
-        "length_mm": null,
-        "width_mm": null,
-        "height_mm": null,
-        "wheelbase_mm": null,
-        "curb_weight_kg": null
-      },
-      "tuning": {
-        "stage1_hp": null,
-        "stage1_nm": null,
-        "stage2_hp": null,
-        "stage2_nm": null,
-        "status": "not-yet-sourced"
-      },
-      "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
-      "market_scope": "UK market candidate based on UK tuning catalogue and Volkswagen manufacturer model specifications; confirm exact VIN and ECU.",
-      "provenance": {
-        "source_name": "Celtic Tuning UK — Golf Mk7 2.0 TDI 150",
-        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/volkswagen/golf-mk7-5g-2013-2020/diesel/2-0-tdi-150-bhp-2013-ECU-remap-chiptuning/stage-1",
-        "source_license": "Reference summaries only; no proprietary files copied",
-        "retrieved_at": "2026-12-17",
-        "verification_status": "source-listed"
-      }
-    },
-    {
       "id": "uk-vw-golf-mk7-2017-19-15tsi-150",
       "kind": "car",
       "make_id": "volkswagen",
@@ -4341,144 +4295,6 @@
       "provenance": {
         "source_name": "ECUFILES Golf VIII facelift applications",
         "source_url": "https://ecufiles.com/chip-tuning/solutions/stage-1/volkswagen/golf/",
-        "source_license": "Reference summaries only; no proprietary files copied",
-        "retrieved_at": "2026-12-17",
-        "verification_status": "source-listed"
-      }
-    },
-    {
-      "id": "uk-vw-polo-6c-2015-18-10tsi-95-med17521",
-      "kind": "car",
-      "make_id": "volkswagen",
-      "make": "Volkswagen",
-      "model": "Polo",
-      "generation": "Polo 6C",
-      "year_from": 2015,
-      "year_to": 2018,
-      "body_type": "Passenger car",
-      "engine_code": null,
-      "engine_label": "1.0 TSI (95 HP)",
-      "fuel_type": "Petrol",
-      "displacement_cc": 999,
-      "cylinders": null,
-      "power_hp": 95,
-      "torque_nm": null,
-      "transmission": null,
-      "drivetrain": null,
-      "stock_specs": {
-        "zero_to_100_s": null,
-        "top_speed_kmh": null,
-        "fuel_economy_combined_l100": null,
-        "length_mm": null,
-        "width_mm": null,
-        "height_mm": null,
-        "wheelbase_mm": null,
-        "curb_weight_kg": null
-      },
-      "tuning": {
-        "stage1_hp": null,
-        "stage1_nm": null,
-        "stage2_hp": null,
-        "stage2_nm": null,
-        "status": "not-yet-sourced"
-      },
-      "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
-      "market_scope": "UK market candidate based on UK tuning catalogue and Volkswagen manufacturer model specifications; confirm exact VIN and ECU.",
-      "provenance": {
-        "source_name": "Celtic Tuning UK — Polo 1.0 TSI 95",
-        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/volkswagen/polo-6r-2009/petrol/1-0-tsi-95-bhp-2015-ECU-remap-chiptuning/stage-1",
-        "source_license": "Reference summaries only; no proprietary files copied",
-        "retrieved_at": "2026-12-17",
-        "verification_status": "source-listed"
-      }
-    },
-    {
-      "id": "uk-vw-polo-6c-2015-18-10tsi-108-med17521",
-      "kind": "car",
-      "make_id": "volkswagen",
-      "make": "Volkswagen",
-      "model": "Polo",
-      "generation": "Polo 6C",
-      "year_from": 2015,
-      "year_to": 2018,
-      "body_type": "Passenger car",
-      "engine_code": null,
-      "engine_label": "1.0 TSI (108 HP)",
-      "fuel_type": "Petrol",
-      "displacement_cc": 999,
-      "cylinders": null,
-      "power_hp": 108,
-      "torque_nm": null,
-      "transmission": null,
-      "drivetrain": null,
-      "stock_specs": {
-        "zero_to_100_s": null,
-        "top_speed_kmh": null,
-        "fuel_economy_combined_l100": null,
-        "length_mm": null,
-        "width_mm": null,
-        "height_mm": null,
-        "wheelbase_mm": null,
-        "curb_weight_kg": null
-      },
-      "tuning": {
-        "stage1_hp": null,
-        "stage1_nm": null,
-        "stage2_hp": null,
-        "stage2_nm": null,
-        "status": "not-yet-sourced"
-      },
-      "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
-      "market_scope": "UK market candidate based on UK tuning catalogue and Volkswagen manufacturer model specifications; confirm exact VIN and ECU.",
-      "provenance": {
-        "source_name": "Celtic Tuning UK — Polo 1.0 TSI 108",
-        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/volkswagen/polo-6r-2009/petrol/1-0-tsi-108-bhp-2015-ECU-remap-chiptuning/stage-1",
-        "source_license": "Reference summaries only; no proprietary files copied",
-        "retrieved_at": "2026-12-17",
-        "verification_status": "source-listed"
-      }
-    },
-    {
-      "id": "uk-audi-a3-8v-2012-19-20tdi-150-edc17c64",
-      "kind": "car",
-      "make_id": "audi",
-      "make": "Audi",
-      "model": "A3",
-      "generation": "A3 8V",
-      "year_from": 2012,
-      "year_to": 2019,
-      "body_type": "Passenger car",
-      "engine_code": null,
-      "engine_label": "2.0 TDI (150 HP)",
-      "fuel_type": "Diesel",
-      "displacement_cc": 1968,
-      "cylinders": null,
-      "power_hp": 150,
-      "torque_nm": null,
-      "transmission": null,
-      "drivetrain": null,
-      "stock_specs": {
-        "zero_to_100_s": null,
-        "top_speed_kmh": null,
-        "fuel_economy_combined_l100": null,
-        "length_mm": null,
-        "width_mm": null,
-        "height_mm": null,
-        "wheelbase_mm": null,
-        "curb_weight_kg": null
-      },
-      "tuning": {
-        "stage1_hp": null,
-        "stage1_nm": null,
-        "stage2_hp": null,
-        "stage2_nm": null,
-        "status": "not-yet-sourced"
-      },
-      "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
-      "market_scope": "UK tuning catalogue application; confirm exact VIN, build date and ECU software.",
-      "provenance": {
-        "source_name": "Celtic Tuning UK — Audi A3 8V 2.0 TDI 150",
-        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/audi/a3-8v-2012-2019/diesel/2-0-tdi-150-bhp-2012-ECU-remap-chiptuning/stage-1",
         "source_license": "Reference summaries only; no proprietary files copied",
         "retrieved_at": "2026-12-17",
         "verification_status": "source-listed"
@@ -4623,98 +4439,6 @@
       }
     },
     {
-      "id": "uk-ford-ranger-2019-23-20ecoblue-170-sid212",
-      "kind": "car",
-      "make_id": "ford",
-      "make": "Ford",
-      "model": "Ranger",
-      "generation": "Ranger Mk3 facelift",
-      "year_from": 2019,
-      "year_to": 2023,
-      "body_type": "Passenger car",
-      "engine_code": null,
-      "engine_label": "2.0 EcoBlue (170 HP)",
-      "fuel_type": "Diesel",
-      "displacement_cc": 1995,
-      "cylinders": null,
-      "power_hp": 170,
-      "torque_nm": null,
-      "transmission": null,
-      "drivetrain": null,
-      "stock_specs": {
-        "zero_to_100_s": null,
-        "top_speed_kmh": null,
-        "fuel_economy_combined_l100": null,
-        "length_mm": null,
-        "width_mm": null,
-        "height_mm": null,
-        "wheelbase_mm": null,
-        "curb_weight_kg": null
-      },
-      "tuning": {
-        "stage1_hp": null,
-        "stage1_nm": null,
-        "stage2_hp": null,
-        "stage2_nm": null,
-        "status": "not-yet-sourced"
-      },
-      "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
-      "market_scope": "UK Ranger 2019–2023 2.0 EcoBlue 170 hp, 1995 cc, Continental SID212.",
-      "provenance": {
-        "source_name": "Celtic Tuning UK — Ranger 2.0 EcoBlue 170",
-        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/ford/ranger-2016-2023/diesel/2-0-tdci-ecoblue-170-bhp-2019-2023-ECU-remap-chiptuning/stage-1",
-        "source_license": "Reference summaries only; no proprietary files copied",
-        "retrieved_at": "2026-12-17",
-        "verification_status": "source-listed"
-      }
-    },
-    {
-      "id": "uk-ford-ranger-2019-23-20ecoblue-213-dcu17pc43",
-      "kind": "car",
-      "make_id": "ford",
-      "make": "Ford",
-      "model": "Ranger",
-      "generation": "Ranger Mk3 facelift",
-      "year_from": 2019,
-      "year_to": 2023,
-      "body_type": "Passenger car",
-      "engine_code": null,
-      "engine_label": "2.0 EcoBlue (213 HP)",
-      "fuel_type": "Diesel",
-      "displacement_cc": 1995,
-      "cylinders": null,
-      "power_hp": 213,
-      "torque_nm": null,
-      "transmission": null,
-      "drivetrain": null,
-      "stock_specs": {
-        "zero_to_100_s": null,
-        "top_speed_kmh": null,
-        "fuel_economy_combined_l100": null,
-        "length_mm": null,
-        "width_mm": null,
-        "height_mm": null,
-        "wheelbase_mm": null,
-        "curb_weight_kg": null
-      },
-      "tuning": {
-        "stage1_hp": null,
-        "stage1_nm": null,
-        "stage2_hp": null,
-        "stage2_nm": null,
-        "status": "not-yet-sourced"
-      },
-      "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
-      "market_scope": "Directory lists 2019 Ford Ranger 2.0 EcoBlue 213 hp with Bosch DCU17PC43; exact UK build/ECU must be checked.",
-      "provenance": {
-        "source_name": "Canton-Tech Ford Ranger ECU directory",
-        "source_url": "https://canton-tech.org/server/fileservice/annuaire/ford/ranger/?lang=en",
-        "source_license": "Reference summaries only; no proprietary files copied",
-        "retrieved_at": "2026-12-17",
-        "verification_status": "source-listed"
-      }
-    },
-    {
       "id": "uk-vw-polo-aw-2018-21-16tdi-93-dcm62",
       "kind": "car",
       "make_id": "volkswagen",
@@ -4847,52 +4571,6 @@
       "provenance": {
         "source_name": "Toyota UK Yaris brochure",
         "source_url": "https://www.toyota.co.uk/content/dam/toyota/nmsc/united-kingdom/brochure-downloads/yaris-march.pdf",
-        "source_license": "Reference summaries only; no proprietary files copied",
-        "retrieved_at": "2026-12-17",
-        "verification_status": "source-listed"
-      }
-    },
-    {
-      "id": "uk-nissan-qashqai-j10-2007-13-15dci-110",
-      "kind": "car",
-      "make_id": "nissan",
-      "make": "Nissan",
-      "model": "Qashqai",
-      "generation": "Qashqai I (J10)",
-      "year_from": 2007,
-      "year_to": 2013,
-      "body_type": "Passenger car",
-      "engine_code": null,
-      "engine_label": "1.5 dCi (110 HP)",
-      "fuel_type": "Diesel",
-      "displacement_cc": 1461,
-      "cylinders": null,
-      "power_hp": 110,
-      "torque_nm": null,
-      "transmission": null,
-      "drivetrain": null,
-      "stock_specs": {
-        "zero_to_100_s": null,
-        "top_speed_kmh": null,
-        "fuel_economy_combined_l100": null,
-        "length_mm": null,
-        "width_mm": null,
-        "height_mm": null,
-        "wheelbase_mm": null,
-        "curb_weight_kg": null
-      },
-      "tuning": {
-        "stage1_hp": null,
-        "stage1_nm": null,
-        "stage2_hp": null,
-        "stage2_nm": null,
-        "status": "not-yet-sourced"
-      },
-      "market_validation_status": "UK application candidate · VIN/ECU confirmation required",
-      "market_scope": "UK Celtic Tuning listing identifies J10 1.5 dCi 110 hp, 1461 cc. Other UK tuner source lists SID301; Celtic lists SID305, so both are retained as candidates.",
-      "provenance": {
-        "source_name": "Celtic Tuning UK — Qashqai J10 1.5 dCi 110",
-        "source_url": "https://www.celtictuning.co.uk/services/performance-stats/nissan/qashqai-j10-2007-2013/diesel/1-5-dci-110-bhp-2007-2013-ECU-remap-chiptuning/stage-1",
         "source_license": "Reference summaries only; no proprietary files copied",
         "retrieved_at": "2026-12-17",
         "verification_status": "source-listed"
