@@ -48,3 +48,8 @@ Each imported record must retain source and license metadata. Review source lice
 
 ## Project status
 Initial catalogue structure and search frontend are in place. The frontend is branded Sharp Motorsport; next: complete the verified vehicle/engine import, validate records and expand ECU identification and sourced tuning data.
+
+
+### UK supplemental vehicle candidates
+
+The upstream international engine catalogue does not contain complete UK light-commercial-vehicle coverage. A separate `api/v1/uk-vehicle-overrides.json` file supplements it with explicitly labelled UK-market candidate rows where public ECU application evidence exists. The frontend loads these records in both the vehicle browser and vehicle-to-ECU matching selector. Initial Ford Transit Connect entries cover 1.5 EcoBlue 75 hp (BEGA), 120 hp (ZTGA), and 100 hp (Z2GA) candidates. ECU references remain source-listed and must be checked against the actual UK VIN, engine code, ECU label and HW/SW identifiers. Do not treat the supplement as proof of universal UK fitment.
